@@ -1,0 +1,381 @@
+[
+  {
+    "lab": 1,
+    "tag": "day-1",
+    "labTitle": "Setup, Git and GitHub Basics",
+    "parts": [
+      {
+        "part": "0",
+        "partTitle": "Accounts you will need this week",
+        "topic": "setup",
+        "anchor": "part-c"
+      },
+      {
+        "part": "1",
+        "partTitle": "Install the tools (Git, VS Code, Python, GitHub CLI)",
+        "topic": "setup",
+        "anchor": "part-b"
+      },
+      {
+        "part": "2",
+        "partTitle": "Tell Git who you are (git config)",
+        "topic": "setup",
+        "anchor": "part-b"
+      },
+      {
+        "part": "3",
+        "partTitle": "Your first repository, step by step",
+        "topic": "git-and-github",
+        "anchor": "build-first-repo"
+      },
+      {
+        "part": "4",
+        "partTitle": "Create your team's repository",
+        "topic": "git-and-github",
+        "anchor": "build-team-repo"
+      },
+      {
+        "part": "5",
+        "partTitle": "Branches and pull requests (REQUIREMENTS.md)",
+        "topic": "git-and-github",
+        "anchor": "build-branches-pr"
+      },
+      {
+        "part": "6",
+        "partTitle": "Git as your safety net with AI",
+        "topic": "git-and-github",
+        "anchor": "learn-safety-net"
+      },
+      {
+        "part": "7",
+        "partTitle": "Set up your AI model keys (.env and hello_groq.py)",
+        "topic": "secrets",
+        "anchor": "build-it"
+      }
+    ],
+    "doneWhen": [
+      "git --version, python --version (3.11+) and code work on your laptop.",
+      "Your git-practice repo is on your GitHub account with 2+ commits and no .env.",
+      "Your team repository exists, and every member is a collaborator.",
+      "REQUIREMENTS.md (5+ functional, 2+ non-functional, out of scope) is merged into main through a reviewed PR.",
+      "Every team member has at least one merged PR.",
+      "python scripts/hello_groq.py prints an answer on your laptop.",
+      "ollama list shows llama3.2:3b, qwen3.5:4b and gemma4:e2b, and each one answers.",
+      "You applied for the GitHub Student pack."
+    ]
+  },
+  {
+    "lab": 2,
+    "tag": "day-2",
+    "labTitle": "Prototyping, Requirements and Specs",
+    "parts": [
+      {
+        "part": "1",
+        "partTitle": "Build a throwaway prototype (Stitch, chat HTML, or paper)",
+        "topic": "requirements-and-specs",
+        "anchor": "build-it"
+      },
+      {
+        "part": "2",
+        "partTitle": "Test the prototype on a real user (think-aloud)",
+        "topic": "requirements-and-specs",
+        "anchor": "learn-user-testing"
+      },
+      {
+        "part": "3",
+        "partTitle": "How the spec, design and tasks fit together",
+        "topic": "requirements-and-specs",
+        "anchor": "learn-spec-design-tasks"
+      },
+      {
+        "part": "4",
+        "partTitle": "Write SPEC.md",
+        "topic": "requirements-and-specs",
+        "anchor": "build-it"
+      },
+      {
+        "part": "5",
+        "partTitle": "Write DESIGN.md (architecture diagram and API contract)",
+        "topic": "how-web-apps-work",
+        "anchor": "build-it"
+      },
+      {
+        "part": "6",
+        "partTitle": "Write TASKS.md",
+        "topic": "requirements-and-specs",
+        "anchor": "build-it"
+      },
+      {
+        "part": "7",
+        "partTitle": "Merge today's work through a pull request",
+        "topic": "git-and-github",
+        "anchor": "build-branches-pr"
+      }
+    ],
+    "doneWhen": [
+      "prototype/ holds your prototype (images, HTML or photos).",
+      "notes/user-test.md records at least 3 tasks you gave a tester, what happened and what you learned.",
+      "SPEC.md has user stories with Given/When/Then acceptance criteria, an out-of-scope list, and no technology names.",
+      "DESIGN.md has a text diagram and an API contract table that matches the spec.",
+      "TASKS.md has small numbered tasks, each with a Check.",
+      "All of it is merged into main through a reviewed PR."
+    ]
+  },
+  {
+    "lab": 3,
+    "tag": "day-3",
+    "labTitle": "Building the Web App with AI Coding Agents",
+    "parts": [
+      {
+        "part": "1",
+        "partTitle": "Set up the project folders and Day 3 libraries",
+        "topic": "context-and-skills",
+        "anchor": "build-it"
+      },
+      {
+        "part": "2",
+        "partTitle": "Give the agent its context (AGENTS.md and SKILL.md)",
+        "topic": "context-and-skills",
+        "anchor": "build-it"
+      },
+      {
+        "part": "3",
+        "partTitle": "Before and after: does the design skill matter?",
+        "topic": "ui-quality",
+        "anchor": "build-it"
+      },
+      {
+        "part": "4",
+        "partTitle": "Build the backend, one task at a time (FastAPI + SQLite)",
+        "topic": "how-web-apps-work",
+        "anchor": "build-it"
+      },
+      {
+        "part": "5",
+        "partTitle": "Build the frontend following the design-system skill",
+        "topic": "ui-quality",
+        "anchor": "build-it"
+      },
+      {
+        "part": "6",
+        "partTitle": "Tests from acceptance criteria (pytest)",
+        "topic": "testing-and-ci",
+        "anchor": "build-it"
+      },
+      {
+        "part": "7",
+        "partTitle": "Continuous integration with GitHub Actions",
+        "topic": "testing-and-ci",
+        "anchor": "build-it"
+      },
+      {
+        "part": "8",
+        "partTitle": "End-of-day setup check (scripts/check_setup.py)",
+        "topic": "setup",
+        "anchor": "part-d"
+      }
+    ],
+    "doneWhen": [
+      "AGENTS.md and two skills (design system, conventions) are in the repo.",
+      "screenshots/ has the without-skill and with-skill comparison.",
+      "http://localhost:8000 shows your form; the review dialog appears before submitting; Go back sends nothing.",
+      "The Track page shows a request's status by ID.",
+      "Everything works with the keyboard alone.",
+      "pytest -q passes locally, and the CI check is green on GitHub.",
+      "Tasks T1 to T8 are ticked in TASKS.md, with one commit per task (or close to it).",
+      "python scripts/check_setup.py shows no [FAIL]."
+    ]
+  },
+  {
+    "lab": 4,
+    "tag": "day-4",
+    "labTitle": "Adding an LLM, RAG and Voice",
+    "parts": [
+      {
+        "part": "1",
+        "partTitle": "Install Day 4 libraries (LangChain, ChromaDB)",
+        "topic": "llms-from-code",
+        "anchor": "build-it"
+      },
+      {
+        "part": "2",
+        "partTitle": "Local vs hosted models (scripts/compare_models.py)",
+        "topic": "llms-from-code",
+        "anchor": "build-it"
+      },
+      {
+        "part": "3",
+        "partTitle": "A raw API call, and what the settings do",
+        "topic": "llms-from-code",
+        "anchor": "learn-roles-temp"
+      },
+      {
+        "part": "4",
+        "partTitle": "Write the app's system prompt (app/prompts.py)",
+        "topic": "system-prompts",
+        "anchor": "build-it"
+      },
+      {
+        "part": "5",
+        "partTitle": "Structured output (CertificateRequest with Pydantic)",
+        "topic": "llms-from-code",
+        "anchor": "learn-structured-output"
+      },
+      {
+        "part": "6",
+        "partTitle": "RAG: answer from your own documents (app/rag.py)",
+        "topic": "rag",
+        "anchor": "build-it"
+      },
+      {
+        "part": "7",
+        "partTitle": "The chat route and the chat page",
+        "topic": "rag",
+        "anchor": "build-it"
+      },
+      {
+        "part": "8",
+        "partTitle": "Voice input and output (Whisper and speechSynthesis)",
+        "topic": "ai-ux",
+        "anchor": "build-it"
+      },
+      {
+        "part": "9",
+        "partTitle": "Tests, commit and PR",
+        "topic": "system-prompts",
+        "anchor": "build-it"
+      }
+    ],
+    "doneWhen": [
+      "NOTES.md has the Ollama vs Groq comparison and the weak vs good prompt comparison.",
+      "app/prompts.py has a SYSTEM_PROMPT with all five parts.",
+      "python scripts/extract_request.py prints extracted fields and the missing ones.",
+      "python scripts/build_index.py indexes your docs/.",
+      "The chat page answers from your documents and shows Sources; it says 'I don't know' for things not in them.",
+      "Voice input fills the question box.",
+      "pytest -q passes and CI is green; the work is merged through a PR."
+    ]
+  },
+  {
+    "lab": 5,
+    "tag": "day-5",
+    "labTitle": "Agents, Tools and MCP",
+    "parts": [
+      {
+        "part": "1",
+        "partTitle": "Set up Day 5 libraries (langgraph, mcp, langchain-mcp-adapters)",
+        "topic": "agents-and-tools",
+        "anchor": "build-it"
+      },
+      {
+        "part": "2",
+        "partTitle": "Tools and tool calling",
+        "topic": "agents-and-tools",
+        "anchor": "learn-tool-calling"
+      },
+      {
+        "part": "3",
+        "partTitle": "The MCP server (helpdesk_mcp.py and MCP Inspector)",
+        "topic": "mcp-and-safety",
+        "anchor": "build-it"
+      },
+      {
+        "part": "4",
+        "partTitle": "The agent's system prompt (AGENT_PROMPT)",
+        "topic": "system-prompts",
+        "anchor": "learn-agent-prompt"
+      },
+      {
+        "part": "5",
+        "partTitle": "Build the agent (app/agent.py, chat.py, chat.js)",
+        "topic": "agents-and-tools",
+        "anchor": "build-it"
+      },
+      {
+        "part": "6",
+        "partTitle": "Try the agent (conversational form-filling and navigation)",
+        "topic": "ai-ux",
+        "anchor": "build-it"
+      },
+      {
+        "part": "7",
+        "partTitle": "Prompt-injection test (notice-board.md)",
+        "topic": "mcp-and-safety",
+        "anchor": "build-it"
+      },
+      {
+        "part": "8",
+        "partTitle": "Commit and PR",
+        "topic": "git-and-github",
+        "anchor": "build-branches-pr"
+      }
+    ],
+    "doneWhen": [
+      "helpdesk_mcp.py has a read tool and a write tool, both working in MCP Inspector.",
+      "AGENT_PROMPT says when to use each tool and to ask for one missing field at a time.",
+      "Asking to apply makes the agent collect the details, then show the review dialog.",
+      "Go back submits nothing; Confirm submits through the MCP tool.",
+      "At least one AI-UX feature works: conversational form-filling, natural-language navigation, or voice.",
+      "NOTES.md records the prompt-injection test.",
+      "Tests pass, CI is green, work merged by PR."
+    ]
+  },
+  {
+    "lab": 6,
+    "tag": "day-6",
+    "labTitle": "Production Readiness and Deployment",
+    "parts": [
+      {
+        "part": "1",
+        "partTitle": "Accounts and keys (Gemini API key, Render, staff token)",
+        "topic": "deployment",
+        "anchor": "build-it"
+      },
+      {
+        "part": "2",
+        "partTitle": "Rate limits and a backup model (429 and Gemini fallback)",
+        "topic": "rate-limits-and-fallbacks",
+        "anchor": "build-it"
+      },
+      {
+        "part": "3",
+        "partTitle": "Protect staff actions with a token (X-Api-Token)",
+        "topic": "security",
+        "anchor": "build-it"
+      },
+      {
+        "part": "4",
+        "partTitle": "Evals: testing the AI's answers (promptfoo in CI)",
+        "topic": "evals",
+        "anchor": "build-it"
+      },
+      {
+        "part": "5",
+        "partTitle": "Deploy to Render",
+        "topic": "deployment",
+        "anchor": "build-it"
+      },
+      {
+        "part": "6",
+        "partTitle": "Peer user test and the bug list (BUGS.md)",
+        "topic": "security",
+        "anchor": "build-it"
+      },
+      {
+        "part": "7",
+        "partTitle": "Security checklist",
+        "topic": "security",
+        "anchor": "learn-checklist"
+      }
+    ],
+    "doneWhen": [
+      "The app is live at a public https://...onrender.com URL, and the URL is in README.md.",
+      "The live app submits and tracks requests, answers with sources, and the agent's confirm step works.",
+      "With a broken Groq key, the chat still answers (Gemini fallback).",
+      "PATCH /api/requests/{id} returns 401 without the staff token.",
+      "evals/promptfooconfig.yaml has 10 questions; the CI evals job runs and passes.",
+      "BUGS.md lists the peer-test bugs, and the top ones are fixed.",
+      "The security checklist is ticked, and git log -p | grep -i 'gsk_' finds nothing."
+    ]
+  }
+]

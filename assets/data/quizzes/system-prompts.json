@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What are the five parts of a strong system prompt taught in this course?",
+    "options": [
+      "Role, Scope, Rules, Style and Safety",
+      "Header, Body, Footer, Sidebar and Nav",
+      "GET, POST, PUT, PATCH and DELETE",
+      "Clone, Branch, Commit, Push and Merge"
+    ],
+    "answer": 0,
+    "explanation": "Covering all five parts tells the model who it is, what it may answer, how to cite, how to write and how to resist injection."
+  },
+  {
+    "question": "Why should prompts live in app/prompts.py rather than scattered across route handlers?",
+    "options": [
+      "They are easy to read, review in diffs, test and update in one place",
+      "Python forbids strings inside main.py",
+      "FastAPI only loads files named prompts.py",
+      "It hides prompts from Git"
+    ],
+    "answer": 0,
+    "explanation": "Centralising prompts treats them like real code that can be versioned and guarded by evals."
+  },
+  {
+    "question": "Why do we say 'a system prompt is a guide, not a lock'?",
+    "options": [
+      "Models can still be tricked by prompt injection, so code-level validation and confirmation are still required",
+      "System prompts are ignored by Groq",
+      "Users cannot see the prompt",
+      "Prompts expire after 24 hours"
+    ],
+    "answer": 0,
+    "explanation": "Prompt instructions reduce risk, but defence in depth requires code checks and human approval."
+  },
+  {
+    "question": "What special instruction does AGENT_PROMPT add for conversational form-filling?",
+    "options": [
+      "Ask for one missing field at a time and never guess values the student did not provide",
+      "Fill in fake register numbers automatically",
+      "Submit the form without asking",
+      "Ignore tool descriptions"
+    ],
+    "answer": 0,
+    "explanation": "Asking one field at a time feels natural and prevents fabricated student data."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Where should your pytest test cases come from?",
+    "options": [
+      "Directly from the Given/When/Then acceptance criteria in SPEC.md",
+      "Written only after deployment",
+      "Copied from unrelated websites",
+      "Only testing CSS colours"
+    ],
+    "answer": 0,
+    "explanation": "Turning each acceptance criterion into a test proves the app matches its spec."
+  },
+  {
+    "question": "What does a pytest fixture in tests/conftest.py provide?",
+    "options": [
+      "A clean, isolated test client and temporary database for each test run",
+      "A production Groq API key",
+      "A CSS stylesheet",
+      "A Render deployment link"
+    ],
+    "answer": 0,
+    "explanation": "Fixtures prevent tests from polluting your real SQLite file or depending on earlier tests."
+  },
+  {
+    "question": "When does the GitHub Actions CI workflow run?",
+    "options": [
+      "Automatically on every push and pull request",
+      "Only once a year",
+      "Only when a student clicks Deploy on Render",
+      "Only on Windows laptops"
+    ],
+    "answer": 0,
+    "explanation": "Running pytest automatically on every PR catches broken code before it merges to main."
+  },
+  {
+    "question": "What is the purpose of scripts/check_setup.py?",
+    "options": [
+      "Verifies your Python packages, .env Groq key and Ollama models before Day 4 labs",
+      "Deploys the app to Render",
+      "Deletes old Git branches",
+      "Generates HTML slides"
+    ],
+    "answer": 0,
+    "explanation": "Running check_setup.py catches missing keys or models early with clear [ OK ] / [FAIL] lines."
+  }
+]

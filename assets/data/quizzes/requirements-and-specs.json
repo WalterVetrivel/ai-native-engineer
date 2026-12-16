@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Which quick test tells a functional requirement from a non-functional requirement?",
+    "options": [
+      "If you can watch it happen on screen, it is functional; how fast, safe or accessible it is is non-functional",
+      "Functional requirements are always shorter than 10 words",
+      "Non-functional requirements only apply to databases",
+      "Functional requirements cannot be tested"
+    ],
+    "answer": 0,
+    "explanation": "Visible actions (submitting a form) are functional; qualities (only staff with a token can update status) are non-functional."
+  },
+  {
+    "question": "Why do we build a throwaway prototype before writing SPEC.md?",
+    "options": [
+      "To test assumptions with real users cheaply and throw away the rushed code before building properly",
+      "To ship the prototype straight to production",
+      "To skip writing tests",
+      "To avoid talking to users"
+    ],
+    "answer": 0,
+    "explanation": "A prototype is a question you ask users. Think-aloud testing exposes confusion before you invest in backend code."
+  },
+  {
+    "question": "What belongs in SPEC.md and what does NOT?",
+    "options": [
+      "User stories, Given/When/Then acceptance criteria and out-of-scope belong; technology names do not",
+      "Only Python code and SQL queries",
+      "Only CSS colour hex codes",
+      "API keys and deployment passwords"
+    ],
+    "answer": 0,
+    "explanation": "SPEC.md defines what and why; DESIGN.md defines how and which technologies are used."
+  },
+  {
+    "question": "During a think-aloud user test, what should the facilitator do when the tester hesitates?",
+    "options": [
+      "Stay quiet, observe and take notes without giving hints",
+      "Click the right button for them immediately",
+      "Defend why the layout makes sense",
+      "Stop the test"
+    ],
+    "answer": 0,
+    "explanation": "Where a tester hesitates is the most valuable feedback for improving your spec."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Which of these is one of the six AI-slop patterns taught in the course?",
+    "options": [
+      "Purple-to-blue gradients and emoji used as UI icons",
+      "High-contrast 4.5:1 text",
+      "Consistent spacing scale",
+      "Keyboard focus indicators"
+    ],
+    "answer": 0,
+    "explanation": "AI slop includes purple gradients, emoji icons, identical card grids, everything centred, glassmorphism everywhere and generic hero copy."
+  },
+  {
+    "question": "What is the minimum WCAG 2.2 AA contrast ratio for normal body text?",
+    "options": [
+      "4.5:1",
+      "1.5:1",
+      "2.0:1",
+      "10:1"
+    ],
+    "answer": 0,
+    "explanation": "Normal text requires at least 4.5:1 contrast against its background; large text and UI controls require 3:1."
+  },
+  {
+    "question": "What are the three UI states every data-driven view should handle explicitly?",
+    "options": [
+      "Empty, loading and error states",
+      "Draft, beta and alpha states",
+      "Dark, light and print states",
+      "Local, staging and global states"
+    ],
+    "answer": 0,
+    "explanation": "Good UI tells the user when nothing is there yet, when a request is in flight, and what to do if it fails."
+  },
+  {
+    "question": "How does a design-system SKILL.md prevent AI slop?",
+    "options": [
+      "It gives the agent exact colour tokens, spacing scale, typography and banned patterns before it writes UI code",
+      "It disables CSS in the browser",
+      "It automatically screenshots every page",
+      "It blocks JavaScript modules"
+    ],
+    "answer": 0,
+    "explanation": "Specific tokens and banned-pattern rules steer the agent away from generic defaults."
+  }
+]

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Git and GitHub &middot; AI-Native Engineer</title>
+  <meta name="description" content="Git mental model, branching, pull requests, diff review and safe undo with git restore.">
+  <script src="../../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/themes.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/diagrams.css">
+</head>
+<body id="top" data-root="../../">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- layout:header:start -->
+<header class="site-header">
+  <div class="header-left">
+    <button type="button" class="icon-btn" data-sidebar-toggle aria-label="Toggle navigation menu" aria-expanded="true">
+      <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-sidebar"></use></svg>
+    </button>
+    <a class="brand-link" href="../../">
+      <span class="brand-logo-wrap">
+        <img class="brand-logo" src="../../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
+      </span>
+      <span>AI-Native Engineer</span>
+    </a>
+  </div>
+  <div class="header-actions">
+    <form class="header-search-form" role="search" action="../../search/" method="get">
+      <label class="sr-only" for="top-search-q">Search site</label>
+      <input class="sr-only" id="top-search-q" name="q" type="search">
+      <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
+        <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-search"></use></svg>
+        <span class="search-label-text">Search</span>
+        <span class="search-kbd" aria-hidden="true">/</span>
+      </button>
+    </form>
+    <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
+      <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-moon"></use></svg>
+      <span class="toggle-label-text">Theme</span>
+    </button>
+    <button type="button" class="icon-btn" data-motion-toggle aria-pressed="false" aria-label="Toggle reduced motion">
+      <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-motion"></use></svg>
+      <span class="toggle-label-text">Motion</span>
+    </button>
+  </div>
+</header>
+<!-- layout:header:end -->
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+  <div class="site-shell">
+    <!-- layout:sidebar:start -->
+<div class="sidebar-backdrop" data-sidebar-backdrop></div>
+<aside class="site-sidebar" id="site-sidebar" aria-label="Course navigation">
+  <nav class="sidebar-nav">
+        <div class="sidebar-group">
+      <div class="sidebar-heading">Start</div>
+      <ul class="sidebar-list">
+        <li><a class="sidebar-link" href="../../">Home</a></li>
+        <li><a class="sidebar-link" href="../../setup/">Get set up</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-group">
+      <div class="sidebar-heading">AI-powered development</div>
+      <ul class="sidebar-list">
+        <li><a class="sidebar-link" href="../../topics/ai-native-engineer/">The AI-native engineer</a></li>
+        <li><a class="sidebar-link" href="../../topics/git-and-github/" aria-current="page">Git and GitHub</a></li>
+        <li><a class="sidebar-link" href="../../topics/secrets/">Keeping secrets safe</a></li>
+        <li><a class="sidebar-link" href="../../topics/requirements-and-specs/">Requirements, prototypes and specs</a></li>
+        <li><a class="sidebar-link" href="../../topics/how-web-apps-work/">How web apps work</a></li>
+        <li><a class="sidebar-link" href="../../topics/context-and-skills/">Context engineering and agent skills</a></li>
+        <li><a class="sidebar-link" href="../../topics/ui-quality/">UI quality and accessibility</a></li>
+        <li><a class="sidebar-link" href="../../topics/testing-and-ci/">Testing and CI</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-group">
+      <div class="sidebar-heading">Building AI-powered apps</div>
+      <ul class="sidebar-list">
+        <li><a class="sidebar-link" href="../../topics/llms-from-code/">LLMs from code</a></li>
+        <li><a class="sidebar-link" href="../../topics/system-prompts/">System prompts</a></li>
+        <li><a class="sidebar-link" href="../../topics/rag/">RAG: answers from your documents</a></li>
+        <li><a class="sidebar-link" href="../../topics/agents-and-tools/">Agents and tools</a></li>
+        <li><a class="sidebar-link" href="../../topics/mcp-and-safety/">MCP and safe agents</a></li>
+        <li><a class="sidebar-link" href="../../topics/ai-ux/">AI features users notice</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-group">
+      <div class="sidebar-heading">Production readiness</div>
+      <ul class="sidebar-list">
+        <li><a class="sidebar-link" href="../../topics/deployment/">Deploying your app</a></li>
+        <li><a class="sidebar-link" href="../../topics/rate-limits-and-fallbacks/">Rate limits and fallbacks</a></li>
+        <li><a class="sidebar-link" href="../../topics/evals/">Evals</a></li>
+        <li><a class="sidebar-link" href="../../topics/security/">Security checklist</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-group">
+      <div class="sidebar-heading">Reference</div>
+      <ul class="sidebar-list">
+        <li><a class="sidebar-link" href="../../labs/">Lab map</a></li>
+        <li><a class="sidebar-link" href="../../capstone/">Capstone</a></li>
+        <li><a class="sidebar-link" href="../../tools/">Tools</a></li>
+        <li><a class="sidebar-link" href="../../playground/">Playground</a></li>
+        <li><a class="sidebar-link" href="../../glossary/">Glossary</a></li>
+        <li><a class="sidebar-link" href="../../resources/">Resources</a></li>
+        <li><a class="sidebar-link" href="../../search/">Site index</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="sidebar-credits">
+    <strong>AI-Native Engineer</strong>
+    <div>Knowledge Institute of Technology (Autonomous), Salem</div>
+    <div class="sidebar-credits-links">
+      <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-github"></use></svg>
+        <span>GitHub</span>
+      </a>
+      <a class="credit-link" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-linkedin"></use></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a class="credit-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-globe"></use></svg>
+        <span>KIOT</span>
+      </a>
+    </div>
+  </div>
+</aside>
+<!-- layout:sidebar:end -->
+
+    <main id="main" class="site-main" tabindex="-1">
+      <header class="page-header">
+  <div class="page-header-meta">
+    <span class="badge badge-blue">AI-powered development</span>
+    <span class="badge badge-yellow">CO1</span>
+  </div>
+  <h1>Git and GitHub</h1>
+  <p class="page-goal">Use Git as a safety net for AI-assisted coding and collaborate with teammates through branches, pull requests and code reviews.</p>
+  <div class="able-to-box">
+    <strong>What you will be able to do</strong>
+    <ul>
+      <li>Create a repository, stage changes and write clear commit messages.</li>
+      <li>Work on feature branches and merge changes via reviewed pull requests.</li>
+      <li>Inspect AI edits with git diff and safely undo broken changes with git restore.</li>
+    </ul>
+  </div>
+</header>
+<section id="learn-mental-model" data-group="learn" data-keywords="git repository commit staging area github remote">
+  <h2>Git vs GitHub: the save-game model</h2>
+  <p>Think of <a href="../../glossary/#git" data-term="git">Git</a> as a save-game system on your laptop. Each <a href="../../glossary/#commit" data-term="commit">commit</a> is a named checkpoint you can return to at any time. <a href="../../glossary/#github" data-term="github">GitHub</a> is the shared cloud server where your team uploads checkpoints, reviews each other's changes and runs automated checks.</p>
+  <aside class="callout note" aria-label="Three areas in Git">
+  <p class="callout-title">Three areas in Git</p>
+  <p><strong>Working tree</strong> (files you edit) &rarr; <code>git add</code> &rarr; <strong>Staging area</strong> (files chosen for the next checkpoint) &rarr; <code>git commit</code> &rarr; <strong>Local history</strong> &rarr; <code>git push</code> &rarr; <strong>GitHub</strong>.</p>
+</aside>
+</section>
+
+<section id="learn-safety-net" data-group="learn" data-keywords="git diff git restore undo ai mistake safety net lab 1 part 6">
+  <h2>Git as your safety net with AI</h2>
+  <p><strong>Lab 1, Part 6.</strong> AI agents sometimes rewrite working code or edit the wrong file. Before you ask an agent for a big change, make a clean commit. Afterwards, run <code>git status</code> and <code>git diff</code> to inspect every line it touched.</p>
+  <pre data-copy data-lang="bash" data-file="Terminal"><code># Inspect what the AI agent changed
+git status
+git diff
+
+# Undo unstaged edits in one file cleanly
+git restore app/main.py
+
+# Undo all unstaged edits in the repository
+git restore .</code></pre>
+  <aside class="callout warn" aria-label="Avoid git push --force on shared branches">
+  <p class="callout-title">Avoid git push --force on shared branches</p>
+  <p>Force-pushing rewrites history that teammates already pulled. Stick to normal commits, branches and pull requests.</p>
+</aside>
+</section>
+
+<section id="branching-playground" data-group="learn" data-keywords="branch merge pull request conflict simulator">
+  <h2>Practise branching and pull requests</h2>
+  <p>Never code directly on <code>main</code> in a team project. Create a <a href="../../glossary/#branch" data-term="branch">branch</a> for each task, commit there, push the branch and open a <a href="../../glossary/#pull-request" data-term="pull-request">pull request</a> so a teammate reviews your work.</p>
+  <div class="playground-box" data-playground="git-branch">
+  <div class="playground-head">
+    <strong>Git Branching Visualiser</strong>
+    <span class="badge badge-simulated">Simulated</span>
+  </div>
+  <div class="card-footer">
+    <button type="button" class="btn btn-sm" data-gb-act="branch">Create branch</button>
+    <button type="button" class="btn btn-sm" data-gb-act="commit">Commit change</button>
+    <button type="button" class="btn btn-sm" data-gb-act="merge">Merge PR to main</button>
+    <button type="button" class="btn btn-sm" data-gb-act="conflict">Simulate conflict</button>
+    <button type="button" class="btn btn-sm" data-gb-act="reset">Reset</button>
+  </div>
+  <p data-gb="status">Current branch: main</p>
+  <div class="sim-log" data-gb="log"></div>
+</div>
+</section>
+
+<section id="build-first-repo" data-group="do" data-keywords="first repository git init add commit push lab 1 part 3">
+  <h2>Build it: your first repository (Lab 1, Part 3)</h2>
+  <pre data-copy data-lang="bash" data-file="Terminal"><code>mkdir hello-git
+cd hello-git
+git init
+echo &quot;# Hello Git&quot; &gt; README.md
+git status
+git add README.md
+git commit -m &quot;Add initial README&quot;</code></pre>
+</section>
+
+<section id="build-team-repo" data-group="do" data-keywords="team repository clone collaborators branch protection lab 1 part 4">
+  <h2>Build it: create your team repository (Lab 1, Part 4)</h2>
+  <p>One teammate creates the repository on GitHub (public or private with all teammates added under <strong>Settings &rarr; Collaborators</strong>) and turns on branch protection for <code>main</code> requiring pull requests. Everyone else clones it:</p>
+  <pre data-copy data-lang="bash" data-file="Terminal"><code>git clone https://github.com/YOUR-TEAM/your-project.git
+cd your-project</code></pre>
+</section>
+
+<section id="build-branches-pr" data-group="do" data-keywords="checkout -b pull request merge pr lab 1 part 5 lab 2 part 7 lab 5 part 8">
+  <h2>Build it: branches and pull requests (Lab 1, Part 5)</h2>
+  <pre data-copy data-lang="bash" data-file="Terminal"><code># Always start from an up-to-date main branch
+git checkout main
+git pull
+
+# Create a feature branch
+git checkout -b add-requirements
+
+# Edit REQUIREMENTS.md, then commit and push
+git add REQUIREMENTS.md
+git commit -m &quot;Add initial project requirements&quot;
+git push -u origin add-requirements</code></pre>
+  <p>Open the GitHub link printed in your terminal, create a Pull Request, ask one teammate to review the diff and click <strong>Merge pull request</strong> once checks pass.</p>
+</section>
+<section id="key-points" data-group="revise" data-keywords="summary key points revision">
+  <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-keypoints"></use></svg> Key points</h2>
+  <ul>
+    <li>Commit before asking an AI agent for large edits so you always have a clean rollback point.</li>
+    <li>Use git diff to inspect every line changed and git restore to discard unwanted edits.</li>
+    <li>Use feature branches and pull requests so every change to main is reviewed and tested.</li>
+  </ul>
+</section>
+
+<section id="quiz" data-group="revise" data-keywords="quiz check understanding test">
+  <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-quiz"></use></svg> Check your understanding</h2>
+  <div data-quiz="git-and-github">
+    <p>Enable JavaScript to take the interactive 4-question check for this topic.</p>
+  </div>
+</section>
+
+<section id="concepts" data-group="revise" data-keywords="concepts glossary terms vocabulary">
+  <h2>Concepts in this topic</h2>
+  <details>
+    <summary>Terms introduced on this page (7)</summary>
+    <div class="panel-body">
+      <ul>
+      <li><a href="../../glossary/#git" data-term="git">Git</a></li>
+      <li><a href="../../glossary/#github" data-term="github">GitHub</a></li>
+      <li><a href="../../glossary/#commit" data-term="commit">Commit</a></li>
+      <li><a href="../../glossary/#branch" data-term="branch">Branch</a></li>
+      <li><a href="../../glossary/#pull-request" data-term="pull-request">Pull request</a></li>
+      <li><a href="../../glossary/#merge-conflict" data-term="merge-conflict">Merge conflict</a></li>
+      <li><a href="../../glossary/#diff" data-term="diff">Diff</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+<section id="go-further" data-group="revise" data-keywords="bonus challenge go further">
+  <h2>Go further</h2>
+  <p>Optional challenges for students who finish early or want to push their capstone further.</p>
+  <p>Try using <code>git log --oneline --graph --all</code> to inspect your team's merge history, or install the GitHub CLI (<code>gh pr create</code>) to open pull requests straight from your terminal.</p>
+</section>
+      <!-- layout:prevnext:start -->
+<nav class="prev-next" aria-label="Previous and next pages">
+  <a class="prev-next-link" href="../../topics/ai-native-engineer/"><span class="prev-next-dir">Previous</span><span class="prev-next-title">The AI-native engineer</span></a>
+  <a class="prev-next-link is-next" href="../../topics/secrets/"><span class="prev-next-dir">Next</span><span class="prev-next-title">Keeping secrets safe</span></a>
+</nav>
+<!-- layout:prevnext:end -->
+    </main>
+    <aside class="on-this-page" aria-label="On this page"></aside>
+  </div>
+
+  <div class="floating-controls">
+    <button type="button" class="btn btn-sm mobile-toc-btn" data-mobile-toc-toggle aria-expanded="false">On this page</button>
+    <button type="button" class="btn btn-sm" data-back-to-top aria-label="Back to top">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-up"></use></svg>
+      <span>Top</span>
+    </button>
+  </div>
+
+  <!-- layout:footer:start -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-logo-wrap">
+        <img class="footer-logo" src="../../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="190" height="36" loading="lazy">
+      </span>
+      <div>
+        <strong>From Prompt to Production: Becoming an AI-Native Engineer</strong>
+        <div class="stat-source">Static companion site. No cookies, no trackers, no third-party requests.</div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-github"></use></svg>
+        <span>GitHub</span>
+      </a>
+      <a class="btn btn-sm" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-linkedin"></use></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a class="btn btn-sm" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-globe"></use></svg>
+        <span>kiot.ac.in</span>
+      </a>
+      <a class="btn btn-sm" href="#top">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-up"></use></svg>
+        <span>Top</span>
+      </a>
+    </div>
+  </div>
+</footer>
+<div class="floating-controls" aria-label="Page quick controls">
+  <button type="button" class="icon-btn mobile-toc-btn" data-mobile-toc-toggle aria-expanded="false" aria-label="On this page">
+    <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-list"></use></svg>
+  </button>
+  <button type="button" class="icon-btn" data-back-to-top aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-up"></use></svg>
+  </button>
+</div>
+<!-- layout:footer:end -->
+
+  <script type="module" src="../../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "title": "The RAG pipeline (Indexing and Answering)",
+  "hint": "Select each step in indexing or answering to see exact Lab 4 parameters.",
+  "parts": [
+    {
+      "id": "docs",
+      "label": "1. docs/ Markdown files",
+      "detail": "Plain Markdown procedure files written by your team (bonafide-certificate.md, exam-fees.md, library-rules.md).",
+      "example": "Keep facts clear and up to date; RAG can only answer what is in docs/."
+    },
+    {
+      "id": "split",
+      "label": "2. Chunking (800 / 100)",
+      "detail": "RecursiveCharacterTextSplitter cuts documents into 800-character chunks with 100 characters of overlap.",
+      "example": "Overlap prevents a fee or deadline from being split cleanly in half."
+    },
+    {
+      "id": "embed",
+      "label": "3. Embeddings (all-MiniLM-L6-v2)",
+      "detail": "ChromaDB's built-in model turns each chunk into a vector of 384 numbers capturing its meaning.",
+      "example": "'proof that I study here' lands close to 'bonafide certificate'."
+    },
+    {
+      "id": "chroma",
+      "label": "4. ChromaDB Vector Store",
+      "detail": "Stores all chunk vectors and filenames on disk so similarity search takes milliseconds.",
+      "example": "Built by running python scripts/build_index.py."
+    },
+    {
+      "id": "retrieve",
+      "label": "5. Retrieve top k=4 chunks",
+      "detail": "When a student asks a question, ChromaDB embeds the question and fetches the 4 closest chunks.",
+      "example": "Returns both chunk text and metadata['source'] filename."
+    },
+    {
+      "id": "llm",
+      "label": "6. Groq + Cited Answer",
+      "detail": "FastAPI sends SYSTEM_PROMPT + 4 chunks + question to Groq (openai/gpt-oss-20b) and returns the answer plus source filenames.",
+      "example": "If no chunk contains the answer, the model replies 'I do not know.'"
+    }
+  ]
+}

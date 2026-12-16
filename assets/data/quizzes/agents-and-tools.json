@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Does the LLM itself execute your Python functions or touch SQLite?",
+    "options": [
+      "No, the model only returns a structured tool call request; your code validates and runs the function",
+      "Yes, Groq connects directly to your laptop's SQLite file",
+      "Only when temperature is 0",
+      "Only on Ollama"
+    ],
+    "answer": 0,
+    "explanation": "Keeping execution inside your own code is where validation, allow-lists and human confirmation live."
+  },
+  {
+    "question": "Why is a clear docstring on a `@tool` function essential?",
+    "options": [
+      "LangChain sends the docstring and type hints to the model so it knows when and how to call the tool",
+      "Python will not compile without docstrings",
+      "It styles the chat UI",
+      "It encrypts the database"
+    ],
+    "answer": 0,
+    "explanation": "A vague docstring causes the model to pick the wrong tool or pass wrong arguments."
+  },
+  {
+    "question": "What does `interrupt_on` do in our Day 5 agent?",
+    "options": [
+      "Pauses execution before write tools like submit_certificate_request so the user can confirm on a review screen",
+      "Stops the server when an error occurs",
+      "Blocks all read-only document searches",
+      "Deletes the SQLite table"
+    ],
+    "answer": 0,
+    "explanation": "Read-only tools run automatically; actions that write data pause for human-in-the-loop approval."
+  },
+  {
+    "question": "Why do agents use more tokens than a single RAG chatbot turn?",
+    "options": [
+      "Each pass round the agent loop resends the conversation and tool results to the model",
+      "Because LangGraph doubles every word",
+      "Because SQLite uses tokens",
+      "Because MCP compresses prompts"
+    ],
+    "answer": 0,
+    "explanation": "Watching step limits and using a small model during development protects your daily token quota."
+  }
+]

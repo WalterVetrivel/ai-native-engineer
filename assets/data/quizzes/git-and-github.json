@@ -1,0 +1,46 @@
+[
+  {
+    "question": "In the parcel analogy, what does `git add` do?",
+    "options": [
+      "Places chosen changes into the staging box ready for the next commit",
+      "Uploads your files directly to GitHub",
+      "Deletes untracked files from your laptop",
+      "Merges two branches automatically"
+    ],
+    "answer": 0,
+    "explanation": "Staging lets you choose exactly which changes belong together in one clean commit before sealing it with git commit."
+  },
+  {
+    "question": "An AI coding agent edited app/office.py and broke it, and you have NOT committed yet. Which command undoes those edits?",
+    "options": [
+      "git restore app/office.py",
+      "git push --force",
+      "git init",
+      "git clone"
+    ],
+    "answer": 0,
+    "explanation": "git restore discards uncommitted changes in your working folder and returns the file to the last commit."
+  },
+  {
+    "question": "You already committed and pushed a bad change to a shared branch. What is the safest way to undo it?",
+    "options": [
+      "git revert <commit-hash>",
+      "Delete the repository on GitHub",
+      "Edit .gitignore",
+      "Run git init again"
+    ],
+    "answer": 0,
+    "explanation": "git revert creates a new commit that reverses the bad change without rewriting shared team history."
+  },
+  {
+    "question": "Why do teams work on feature branches and merge through pull requests?",
+    "options": [
+      "So teammates can review diffs and run CI checks before changes reach main",
+      "Because Git only allows one file on main",
+      "To avoid writing commit messages",
+      "To disable .gitignore"
+    ],
+    "answer": 0,
+    "explanation": "Branches isolate work in progress and pull requests give a clear place for code review and automated CI."
+  }
+]

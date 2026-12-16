@@ -1,0 +1,24 @@
+{
+  "title": "Three Layers of Agent Context",
+  "hint": "Select AGENTS.md, SKILL.md, or MCP Tools to compare when each loads.",
+  "parts": [
+    {
+      "id": "agents",
+      "label": "AGENTS.md (Notice board)",
+      "detail": "Loaded automatically at the start of every chat. Keep it short: stack, pointers to SPEC/DESIGN/TASKS, and 'one task at a time'.",
+      "example": "Like the lab entrance notice board everyone reads before sitting down."
+    },
+    {
+      "id": "skills",
+      "label": "SKILL.md (Lab manual)",
+      "detail": "Loaded only when the task matches the YAML frontmatter description. Holds detailed design rules or coding conventions.",
+      "example": ".agents/skills/helpdesk-design/SKILL.md triggers when editing static/ UI files."
+    },
+    {
+      "id": "mcp",
+      "label": "MCP Tools (Lab equipment)",
+      "detail": "External actions the agent can invoke at runtime to query a database, inspect files or submit records.",
+      "example": "helpdesk_mcp.py exposes get_request_status and submit_certificate_request."
+    }
+  ]
+}

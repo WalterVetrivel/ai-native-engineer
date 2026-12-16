@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Why do LLMs hallucinate KIOT's bonafide fee without RAG?",
+    "options": [
+      "Because they were never trained on your campus's private procedures and guess plausible patterns",
+      "Because temperature is too low",
+      "Because Python is slow",
+      "Because SQLite is empty"
+    ],
+    "answer": 0,
+    "explanation": "RAG injects your real Markdown documents into the prompt so the model answers from verified facts."
+  },
+  {
+    "question": "What chunk size and overlap does Lab 4 use by default?",
+    "options": [
+      "800 characters with 100 characters of overlap",
+      "50 characters with 0 overlap",
+      "10,000 characters with 5,000 overlap",
+      "1 word per chunk"
+    ],
+    "answer": 0,
+    "explanation": "800/100 balances enough surrounding context per chunk while staying well within token budgets."
+  },
+  {
+    "question": "Why do embeddings solve the 'keyword trap'?",
+    "options": [
+      "They represent meaning as numbers, so 'proof that I study here' matches 'bonafide certificate'",
+      "They sort files alphabetically",
+      "They only match exact uppercase words",
+      "They translate text into SQL"
+    ],
+    "answer": 0,
+    "explanation": "Vector similarity finds semantically related chunks even when exact keywords differ."
+  },
+  {
+    "question": "Why must a RAG chatbot show its source filenames?",
+    "options": [
+      "So students can verify the answer against the official document and spot mistakes",
+      "Because ChromaDB refuses to run otherwise",
+      "To increase token usage",
+      "To hide the system prompt"
+    ],
+    "answer": 0,
+    "explanation": "Citations build trust and make it easy to fix outdated source documents."
+  }
+]

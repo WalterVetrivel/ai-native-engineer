@@ -1,0 +1,46 @@
+[
+  {
+    "question": "How does voice input work in Lab 4?",
+    "options": [
+      "Browser MediaRecorder records audio, uploads it to /api/transcribe, Groq Whisper transcribes it and fills the input box",
+      "The browser sends your Groq API key directly to Whisper",
+      "Ollama records the microphone",
+      "SQLite stores MP3 files"
+    ],
+    "answer": 0,
+    "explanation": "Routing audio through /api/transcribe keeps the Groq key safely on the backend."
+  },
+  {
+    "question": "How does read-aloud (text-to-speech) work without extra API calls?",
+    "options": [
+      "Using the browser's built-in window.speechSynthesis API",
+      "Calling Groq Whisper backwards",
+      "Downloading audio from GitHub Pages",
+      "Running pytest"
+    ],
+    "answer": 0,
+    "explanation": "Built-in browser speechSynthesis is free, instant and needs zero API keys."
+  },
+  {
+    "question": "How does `navigate_to` enforce least privilege?",
+    "options": [
+      "Its Literal type parameter is an allow-list of valid app pages so the model can never invent arbitrary URLs",
+      "It opens any website on the internet",
+      "It requires a database password",
+      "It disables the browser back button"
+    ],
+    "answer": 0,
+    "explanation": "Allow-listing valid page names keeps natural-language navigation safe and predictable."
+  },
+  {
+    "question": "What is the key UX test for any AI feature you add?",
+    "options": [
+      "Is it genuinely easier and clearer for the student than a plain form or button?",
+      "Does it use the most tokens possible?",
+      "Does it hide what is about to be submitted?",
+      "Does it remove keyboard access?"
+    ],
+    "answer": 0,
+    "explanation": "AI-UX should reduce friction while keeping the user in control."
+  }
+]

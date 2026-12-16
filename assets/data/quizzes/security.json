@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What status code should `PATCH /api/requests/{id}` return when `X-Api-Token` is missing or wrong?",
+    "options": [
+      "401 Unauthorized",
+      "200 OK",
+      "201 Created",
+      "429 Too Many Requests"
+    ],
+    "answer": 0,
+    "explanation": "Protecting staff-only status updates with a token prevents any visitor from approving their own request."
+  },
+  {
+    "question": "Why should frontend JavaScript use `textContent` instead of `innerHTML` when displaying chat replies or user input?",
+    "options": [
+      "textContent treats strings as plain text and prevents XSS script injection",
+      "innerHTML does not work in Chrome",
+      "textContent makes fonts larger",
+      "innerHTML cannot display numbers"
+    ],
+    "answer": 0,
+    "explanation": "Never render untrusted or LLM-generated text as raw HTML."
+  },
+  {
+    "question": "Which command checks your entire Git history to confirm no Groq API key was ever committed?",
+    "options": [
+      "git log -p | grep -i 'gsk_'",
+      "git status",
+      "pytest -q",
+      "ollama list"
+    ],
+    "answer": 0,
+    "explanation": "Checking git log -p inspects past commits too, not just the current working folder."
+  },
+  {
+    "question": "What goes into BUGS.md during the Lab 6 peer user test?",
+    "options": [
+      "Every bug found by another team testing your live URL, with steps to reproduce and fix status",
+      "Your personal API keys",
+      "Lecture slides",
+      "A copy of requirements.txt"
+    ],
+    "answer": 0,
+    "explanation": "Fresh eyes on the live URL uncover edge cases the builders overlooked."
+  }
+]

@@ -1,0 +1,145 @@
+/* ==========================================================================
+   Design Tokens: AI-Native Engineer (Brutalist Slide-Deck Style)
+   Sampled from course slide decks. WCAG 2.2 AA verified (>= 4.5:1 text).
+   ========================================================================== */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-latin-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-latin-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-latin-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("../fonts/fira-code-latin-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fira Code";
+  src: url("../fonts/fira-code-latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fira Code";
+  src: url("../fonts/fira-code-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Core Brutalist Palette (sampled from slides_v2) */
+  --bg-paper: #f5f1e8;
+  --bg-surface: #fcfcf8;
+  --bg-subtle: #ebe5d8;
+  --ink: #101010;
+  --ink-muted: #424240;
+  --border-color: #101010;
+  --shadow-color: #101010;
+
+  /* Semantic Flat Accent Blocks (ink #101010 text passes >= 5.3:1 on all three) */
+  --accent-yellow: #fcd23f;
+  --accent-yellow-ink: #101010;
+  --accent-pink: #fc5c8e;
+  --accent-pink-ink: #101010;
+  --accent-blue: #5a9eff;
+  --accent-blue-ink: #101010;
+  --accent-green: #6ee7a8;
+  --accent-green-ink: #101010;
+
+  /* Code blocks (black, matching slide decks) */
+  --code-bg: #101010;
+  --code-fg: #f5f1e8;
+  --code-comment: #a3a3a0;
+  --code-highlight: #2a2614;
+  --code-border: #101010;
+
+  /* Focus ring */
+  --focus-ring: #101010;
+  --focus-bg: #fcd23f;
+
+  /* Typography */
+  --font-heading: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --text-xs: 0.8125rem;   /* 13px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.25rem;     /* 20px sub-headings */
+  --text-xl: 1.5rem;      /* 24px section headings */
+  --text-2xl: 2rem;       /* 32px page headings */
+  --text-3xl: 2.5rem;     /* 40px hero display */
+
+  /* Spacing scale (4 to 64px, as taught in UI Quality topic) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 16px;
+  --s-4: 24px;
+  --s-5: 32px;
+  --s-6: 48px;
+  --s-7: 64px;
+
+  /* Brutalist geometry */
+  --border-w: 3px;
+  --border-thin: 2px;
+  --radius: 0px;
+  --shadow-sm: 3px 3px 0 var(--shadow-color);
+  --shadow-md: 5px 5px 0 var(--shadow-color);
+  --shadow-lg: 7px 7px 0 var(--shadow-color);
+  --shadow-press: 1px 1px 0 var(--shadow-color);
+
+  /* Layout metrics */
+  --header-h: 64px;
+  --sidebar-w: 280px;
+  --toc-w: 230px;
+  --content-max: 860px;
+
+  /* Snappy brutalist motion */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+}

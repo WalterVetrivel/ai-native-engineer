@@ -1,0 +1,36 @@
+{
+  "title": "One click, start to finish (Restaurant analogy)",
+  "hint": "Select each stage from browser to database and back.",
+  "parts": [
+    {
+      "id": "browser",
+      "label": "1. Browser (Customer)",
+      "detail": "The student fills the bonafide form and clicks Confirm. JavaScript sends an HTTP POST /api/requests with JSON.",
+      "example": "{\"student_name\": \"Priya Raman\", \"register_number\": \"611223104001\", \"department\": \"CSE\", \"purpose\": \"Passport\"}"
+    },
+    {
+      "id": "route",
+      "label": "2. FastAPI Route (Waiter)",
+      "detail": "app/main.py receives the request and validates every field with Pydantic. Missing fields return 422 immediately.",
+      "example": "@app.post('/api/requests', status_code=201)"
+    },
+    {
+      "id": "logic",
+      "label": "3. Business Rules (Kitchen)",
+      "detail": "app/office.py checks rules such as allowed departments and trims whitespace before writing.",
+      "example": "Validates department in {'CSE','IT','ECE','EEE','MECH','CIVIL'}."
+    },
+    {
+      "id": "db",
+      "label": "4. SQLite Database (Store room)",
+      "detail": "app/db.py inserts the row using parameterised SQL (?) and returns the new integer request ID.",
+      "example": "INSERT INTO requests (...) VALUES (?, ?, ?, ?) -> id = 5"
+    },
+    {
+      "id": "response",
+      "label": "5. JSON Response (Dish served)",
+      "detail": "FastAPI replies 201 Created with the saved record. The browser displays 'Request #5 submitted' using textContent.",
+      "example": "201 Created -> {\"id\": 5, \"status\": \"Pending at HOD\"}"
+    }
+  ]
+}

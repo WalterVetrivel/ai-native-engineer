@@ -1,0 +1,54 @@
+[
+  {
+    "code": "CO1",
+    "text": "Collaborate through Git and GitHub and manage AI-assisted code changes safely.",
+    "topics": [
+      "ai-native-engineer",
+      "git-and-github",
+      "secrets",
+      "testing-and-ci"
+    ]
+  },
+  {
+    "code": "CO2",
+    "text": "Turn a prototype and user feedback into a specification, design and task list.",
+    "topics": [
+      "ai-native-engineer",
+      "requirements-and-specs",
+      "how-web-apps-work"
+    ]
+  },
+  {
+    "code": "CO3",
+    "text": "Guide AI coding agents with context and skills to build a tested, accessible UI.",
+    "topics": [
+      "context-and-skills",
+      "ui-quality",
+      "testing-and-ci",
+      "mcp-and-safety"
+    ]
+  },
+  {
+    "code": "CO4",
+    "text": "Build LLM features: chat, RAG with sources, voice and agents with MCP tools.",
+    "topics": [
+      "llms-from-code",
+      "system-prompts",
+      "rag",
+      "agents-and-tools",
+      "mcp-and-safety",
+      "ai-ux"
+    ]
+  },
+  {
+    "code": "CO5",
+    "text": "Deploy an AI app securely with fallbacks, automated evals in CI and a security checklist.",
+    "topics": [
+      "secrets",
+      "deployment",
+      "rate-limits-and-fallbacks",
+      "evals",
+      "security"
+    ]
+  }
+]

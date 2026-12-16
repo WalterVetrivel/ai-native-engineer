@@ -1,0 +1,46 @@
+[
+  {
+    "question": "How do evals differ from pytest unit tests?",
+    "options": [
+      "Unit tests check exact deterministic outputs; evals check varied LLM answers against quality criteria like icontains",
+      "Evals replace pytest completely",
+      "Unit tests call Groq on every run",
+      "Evals only test CSS"
+    ],
+    "answer": 0,
+    "explanation": "LLMs phrase answers differently each time, so evals verify key facts, citations and refusals."
+  },
+  {
+    "question": "What does an `icontains` assertion in promptfooconfig.yaml check?",
+    "options": [
+      "That the model's reply includes a required phrase regardless of uppercase or lowercase",
+      "That the reply is exactly 10 characters long",
+      "That the reply contains valid HTML",
+      "That the reply took under 1 millisecond"
+    ],
+    "answer": 0,
+    "explanation": "Case-insensitive substring checks catch missing facts or missing source filenames reliably."
+  },
+  {
+    "question": "How does GitHub Actions run promptfoo evals safely without exposing your Groq key?",
+    "options": [
+      "By storing GROQ_API_KEY in GitHub Repository Secrets and passing it as an env var in the workflow",
+      "By committing .env to the repo",
+      "By pasting the key in promptfooconfig.yaml",
+      "By running without a key"
+    ],
+    "answer": 0,
+    "explanation": "Repository Secrets inject the key only during CI runs and mask it in logs."
+  },
+  {
+    "question": "When is an eval suite most valuable?",
+    "options": [
+      "Right after you edit a system prompt or change chunking, to verify you did not break existing answers",
+      "Only after the course ends",
+      "Never, if pytest passes",
+      "Only for static HTML pages"
+    ],
+    "answer": 0,
+    "explanation": "Evals act as a regression safety net for prompt and RAG changes."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "title": "From Push to Production (CI + Render)",
+  "hint": "Select each gate from git push to the live Render URL.",
+  "parts": [
+    {
+      "id": "push",
+      "label": "1. git push / PR to main",
+      "detail": "Code is pushed to GitHub. .env is ignored by .gitignore and never leaves your laptop.",
+      "example": "git push origin day-6-production -> open Pull Request"
+    },
+    {
+      "id": "tests",
+      "label": "2. CI Gate 1: pytest",
+      "detail": "GitHub Actions installs requirements.txt on Ubuntu and runs pytest -q.",
+      "example": "Verifies API contract, 422 validation and 401 staff token check."
+    },
+    {
+      "id": "evals",
+      "label": "3. CI Gate 2: promptfoo evals",
+      "detail": "Runs 10 eval questions against the app using GROQ_API_KEY from GitHub Repository Secrets.",
+      "example": "Catches prompt regressions before merge."
+    },
+    {
+      "id": "render",
+      "label": "4. Render Auto-Deploy",
+      "detail": "Render pulls main only after CI passes, installs requirements.txt, and runs uvicorn app.main:app --host 0.0.0.0 --port $PORT.",
+      "example": "Keys (GROQ_API_KEY, GOOGLE_API_KEY, BACKEND_TOKEN) live in Render Environment Settings."
+    },
+    {
+      "id": "live",
+      "label": "5. Live Public HTTPS URL",
+      "detail": "Anyone can open the app. After 15 minutes idle, Render sleeps; the first visit takes ~1 minute to wake and rebuild SQLite + ChromaDB.",
+      "example": "Always open the live URL 5 minutes before your presentation."
+    }
+  ]
+}

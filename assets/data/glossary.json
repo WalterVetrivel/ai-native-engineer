@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "dotenv",
+    "term": ".env",
+    "short": "A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub.",
+    "long": "A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub.",
+    "topic": "secrets",
+    "related": [
+      "dotenv-example",
+      "environment-variable"
+    ]
+  },
+  {
+    "id": "dotenv-example",
+    "term": ".env.example",
+    "short": "A committed template showing which environment variable names the app needs, with empty values.",
+    "long": "A committed template showing which environment variable names the app needs, with empty values.",
+    "topic": "secrets",
+    "related": [
+      "dotenv",
+      "environment-variable"
+    ]
+  },
+  {
+    "id": "gitignore",
+    "term": ".gitignore",
+    "short": "A file listing paths (such as .env and .venv/) that Git must never track or commit.",
+    "long": "Add .env to .gitignore before creating your first secret key.",
+    "topic": "secrets",
+    "related": [
+      "dotenv",
+      "api-key"
+    ]
+  },
+  {
+    "id": "acceptance-criteria",
+    "term": "Acceptance criteria (Given/When/Then)",
+    "short": "Testable rules stating exactly when a user story is complete.",
+    "long": "Testable rules stating exactly when a user story is complete.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "user-story",
+      "fixture"
+    ]
+  },
+  {
+    "id": "agent",
+    "term": "Agent",
+    "short": "An LLM running in a loop that decides which tools to call, reads their results and repeats until the task is done.",
+    "long": "An LLM running in a loop that decides which tools to call, reads their results and repeats until the task is done.",
+    "topic": "agents-and-tools",
+    "related": [
+      "create-agent",
+      "langgraph"
+    ]
+  },
+  {
+    "id": "agent-skill",
+    "term": "Agent skill",
+    "short": "A focused folder with a SKILL.md file loaded only when the current task matches its description.",
+    "long": "A focused folder with a SKILL.md file loaded only when the current task matches its description.",
+    "topic": "context-and-skills",
+    "related": [
+      "skill-md",
+      "frontmatter"
+    ]
+  },
+  {
+    "id": "agents-md",
+    "term": "AGENTS.md",
+    "short": "A short root file loaded at the start of every coding agent chat with project rules and links to the spec.",
+    "long": "A short root file loaded at the start of every coding agent chat with project rules and links to the spec.",
+    "topic": "context-and-skills",
+    "related": [
+      "skill-md",
+      "mcp"
+    ]
+  },
+  {
+    "id": "ai-slop",
+    "term": "AI slop",
+    "short": "Generic, unreviewed AI UI patterns: purple gradients, emoji icons, identical card grids and glassmorphism everywhere.",
+    "long": "Generic, unreviewed AI UI patterns: purple gradients, emoji icons, identical card grids and glassmorphism everywhere.",
+    "topic": "ui-quality",
+    "related": [
+      "design-token",
+      "ui-states"
+    ]
+  },
+  {
+    "id": "ai-first",
+    "term": "AI-first, not AI-only",
+    "short": "Using AI to draft faster while humans specify, review, test and own every change.",
+    "long": "Using AI to draft faster while humans specify, review, test and own every change.",
+    "topic": "ai-native-engineer",
+    "related": [
+      "vibe-coding",
+      "context-engineering"
+    ]
+  },
+  {
+    "id": "api-key",
+    "term": "API key",
+    "short": "A secret token that identifies your app to an external API such as Groq or Gemini.",
+    "long": "Keep API keys in .env or server environment variables. Never commit them to Git or expose them in browser JavaScript.",
+    "topic": "secrets",
+    "related": [
+      "dotenv",
+      "key-rotation"
+    ]
+  },
+  {
+    "id": "authentication",
+    "term": "Authentication",
+    "short": "Verifying who is making a request before allowing access to protected routes.",
+    "long": "In Lab 6, staff-only endpoints check the X-Api-Token header against STAFF_API_TOKEN using hmac.compare_digest.",
+    "topic": "security",
+    "related": [
+      "staff-token",
+      "hmac"
+    ]
+  },
+  {
+    "id": "backend",
+    "term": "Backend",
+    "short": "The server-side Python code (FastAPI) that holds secrets, talks to databases and calls LLMs.",
+    "long": "Separating the backend from the browser frontend keeps API keys safe and enforces input validation.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "frontend",
+      "fastapi"
+    ]
+  },
+  {
+    "id": "branch",
+    "term": "Branch",
+    "short": "A separate line of work in Git so you can build a feature without breaking main.",
+    "long": "A separate line of work in Git so you can build a feature without breaking main.",
+    "topic": "git-and-github",
+    "related": [
+      "pull-request",
+      "merge-conflict"
+    ]
+  },
+  {
+    "id": "bug-card",
+    "term": "Bug card",
+    "short": "A short entry in BUGS.md recording what happened, steps to reproduce, expected behaviour and severity.",
+    "long": "A short entry in BUGS.md recording what happened, steps to reproduce, expected behaviour and severity.",
+    "topic": "security",
+    "related": [
+      "peer-user-test"
+    ]
+  },
+  {
+    "id": "checkpointer",
+    "term": "Checkpointer",
+    "short": "Saves an agent's state at each step so it can pause for human approval and resume later.",
+    "long": "Saves an agent's state at each step so it can pause for human approval and resume later.",
+    "topic": "agents-and-tools",
+    "related": [
+      "thread-id",
+      "human-in-the-loop"
+    ]
+  },
+  {
+    "id": "chromadb",
+    "term": "ChromaDB",
+    "short": "The lightweight local vector store used in this course to index and search team documents.",
+    "long": "The lightweight local vector store used in this course to index and search team documents.",
+    "topic": "rag",
+    "related": [
+      "vector-store",
+      "rag"
+    ]
+  },
+  {
+    "id": "chunk",
+    "term": "Chunk and overlap",
+    "short": "Splitting long documents into small pieces (800 chars) with shared overlap (100 chars) so sentences are not cut in half.",
+    "long": "Splitting long documents into small pieces (800 chars) with shared overlap (100 chars) so sentences are not cut in half.",
+    "topic": "rag",
+    "related": [
+      "rag",
+      "embedding"
+    ]
+  },
+  {
+    "id": "clone",
+    "term": "Clone",
+    "short": "Downloading a full copy of a GitHub repository and its commit history to your laptop.",
+    "long": "Downloading a full copy of a GitHub repository and its commit history to your laptop.",
+    "topic": "git-and-github",
+    "related": [
+      "working-folder",
+      "branch"
+    ]
+  },
+  {
+    "id": "code-review",
+    "term": "Code review",
+    "short": "Reading a teammate's or AI agent's diff line by line to catch bugs before merging.",
+    "long": "Reading a teammate's or AI agent's diff line by line to catch bugs before merging.",
+    "topic": "git-and-github",
+    "related": [
+      "pull-request",
+      "git-restore"
+    ]
+  },
+  {
+    "id": "coding-agent",
+    "term": "Coding agent",
+    "short": "An AI assistant that reads repository files, edits code and runs terminal commands under your supervision.",
+    "long": "Works best when guided by AGENTS.md, SPEC.md, SKILL.md and small tasks verified with git diff and pytest.",
+    "topic": "ai-native-engineer",
+    "related": [
+      "agents-md",
+      "agent-skill"
+    ]
+  },
+  {
+    "id": "cold-start",
+    "term": "Cold start",
+    "short": "The 30 to 60 second delay when a free web service wakes up after 15 minutes of inactivity.",
+    "long": "The 30 to 60 second delay when a free web service wakes up after 15 minutes of inactivity.",
+    "topic": "deployment",
+    "related": [
+      "deployment",
+      "ephemeral-disk"
+    ]
+  },
+  {
+    "id": "commit",
+    "term": "Commit",
+    "short": "A saved snapshot of staged changes in Git with a short message describing why they were made.",
+    "long": "Make a clean commit before asking an AI agent for large edits so you always have a safe rollback point.",
+    "topic": "git-and-github",
+    "related": [
+      "git",
+      "branch",
+      "diff"
+    ]
+  },
+  {
+    "id": "hmac",
+    "term": "Constant-time comparison (hmac.compare_digest)",
+    "short": "A Python function that compares two secret strings without leaking timing clues.",
+    "long": "Use hmac.compare_digest instead of == when checking API tokens on the server.",
+    "topic": "security",
+    "related": [
+      "authentication",
+      "staff-token"
+    ]
+  },
+  {
+    "id": "context-engineering",
+    "term": "Context engineering",
+    "short": "Giving an AI agent the right files, specs and rules in its context window instead of guessing magic prompts.",
+    "long": "Giving an AI agent the right files, specs and rules in its context window instead of guessing magic prompts.",
+    "topic": "context-and-skills",
+    "related": [
+      "context-window",
+      "agents-md",
+      "skill-md"
+    ]
+  },
+  {
+    "id": "context-window",
+    "term": "Context window",
+    "short": "The fixed amount of text an AI model can read at once; stuffing irrelevant files reduces quality.",
+    "long": "The fixed amount of text an AI model can read at once; stuffing irrelevant files reduces quality.",
+    "topic": "context-and-skills",
+    "related": [
+      "context-engineering",
+      "token"
+    ]
+  },
+  {
+    "id": "ci",
+    "term": "Continuous Integration (CI)",
+    "short": "Automatically running tests and checks on every push and pull request so broken code cannot merge.",
+    "long": "Automatically running tests and checks on every push and pull request so broken code cannot merge.",
+    "topic": "testing-and-ci",
+    "related": [
+      "github-actions",
+      "eval"
+    ]
+  },
+  {
+    "id": "contrast-ratio",
+    "term": "Contrast ratio",
+    "short": "The measured brightness difference between text and its background.",
+    "long": "WCAG 2.2 AA requires at least 4.5:1 for normal body text and 3:1 for large headings and UI borders.",
+    "topic": "ui-quality",
+    "related": [
+      "wcag",
+      "design-token"
+    ]
+  },
+  {
+    "id": "conversational-form",
+    "term": "Conversational form-filling",
+    "short": "An AI-UX pattern where the agent asks for missing fields one at a time, then shows a review dialog.",
+    "long": "An AI-UX pattern where the agent asks for missing fields one at a time, then shows a review dialog.",
+    "topic": "ai-ux",
+    "related": [
+      "human-in-the-loop",
+      "nl-navigation"
+    ]
+  },
+  {
+    "id": "create-agent",
+    "term": "create_agent",
+    "short": "LangChain 1.x helper that builds an agent loop with tools, prompt and middleware on top of LangGraph.",
+    "long": "LangChain 1.x helper that builds an agent loop with tools, prompt and middleware on top of LangGraph.",
+    "topic": "agents-and-tools",
+    "related": [
+      "agent",
+      "langgraph",
+      "interrupt-on"
+    ]
+  },
+  {
+    "id": "xss",
+    "term": "Cross-Site Scripting (XSS)",
+    "short": "A vulnerability where untrusted text is injected as executable HTML or JavaScript in a user's browser.",
+    "long": "Prevent XSS by rendering LLM and user text with textContent or safe DOM creation instead of innerHTML.",
+    "topic": "security",
+    "related": [
+      "owasp-llm",
+      "input-validation"
+    ]
+  },
+  {
+    "id": "defence-in-depth",
+    "term": "Defence in depth",
+    "short": "Layering multiple safeguards (system prompt rules, input validation, least privilege, human confirmation) so no single failure causes harm.",
+    "long": "Layering multiple safeguards (system prompt rules, input validation, least privilege, human confirmation) so no single failure causes harm.",
+    "topic": "mcp-and-safety",
+    "related": [
+      "prompt-injection",
+      "least-privilege"
+    ]
+  },
+  {
+    "id": "deployment",
+    "term": "Deployment",
+    "short": "Running your app on a public host such as Render so anyone can open it via HTTPS.",
+    "long": "Running your app on a public host such as Render so anyone can open it via HTTPS.",
+    "topic": "deployment",
+    "related": [
+      "cold-start",
+      "ephemeral-disk"
+    ]
+  },
+  {
+    "id": "design-token",
+    "term": "Design token",
+    "short": "A named CSS custom property for colour, spacing, font or border reused consistently across the UI.",
+    "long": "A named CSS custom property for colour, spacing, font or border reused consistently across the UI.",
+    "topic": "ui-quality",
+    "related": [
+      "spacing-scale",
+      "ai-slop"
+    ]
+  },
+  {
+    "id": "diff",
+    "term": "Diff",
+    "short": "A line-by-line comparison showing exactly what was added or removed in your files.",
+    "long": "Run git diff after every AI edit and reject unrequested changes before committing.",
+    "topic": "git-and-github",
+    "related": [
+      "commit",
+      "code-review"
+    ]
+  },
+  {
+    "id": "embedding",
+    "term": "Embedding",
+    "short": "A list of numbers (for example 384 floats from all-MiniLM-L6-v2) capturing a text's meaning.",
+    "long": "A list of numbers (for example 384 floats from all-MiniLM-L6-v2) capturing a text's meaning.",
+    "topic": "rag",
+    "related": [
+      "vector-store",
+      "chunk"
+    ]
+  },
+  {
+    "id": "ui-states",
+    "term": "Empty, loading and error states",
+    "short": "The three screens users see when there is no data yet, while waiting, or when a request fails.",
+    "long": "The three screens users see when there is no data yet, while waiting, or when a request fails.",
+    "topic": "ui-quality",
+    "related": [
+      "ai-slop"
+    ]
+  },
+  {
+    "id": "environment-variable",
+    "term": "Environment variable",
+    "short": "A key-value setting supplied by the host or .env at runtime so secrets stay out of source code.",
+    "long": "A key-value setting supplied by the host or .env at runtime so secrets stay out of source code.",
+    "topic": "deployment",
+    "related": [
+      "dotenv",
+      "key-rotation"
+    ]
+  },
+  {
+    "id": "ephemeral-disk",
+    "term": "Ephemeral disk",
+    "short": "Temporary storage on free hosts that wipes on sleep or redeploy, so SQLite data resets.",
+    "long": "Temporary storage on free hosts that wipes on sleep or redeploy, so SQLite data resets.",
+    "topic": "deployment",
+    "related": [
+      "deployment",
+      "cold-start"
+    ]
+  },
+  {
+    "id": "eval",
+    "term": "Eval",
+    "short": "An automated quality check for LLM answers that verifies meaning or required facts rather than exact strings.",
+    "long": "An automated quality check for LLM answers that verifies meaning or required facts rather than exact strings.",
+    "topic": "evals",
+    "related": [
+      "promptfoo",
+      "icontains"
+    ]
+  },
+  {
+    "id": "backoff",
+    "term": "Exponential backoff",
+    "short": "Waiting progressively longer between retries (for example 1s, 2s, 4s) after a rate-limit error.",
+    "long": "Prevents hammering a busy API and pairs cleanly with a fallback model when handling HTTP 429.",
+    "topic": "rate-limits-and-fallbacks",
+    "related": [
+      "http-429",
+      "fallback-model"
+    ]
+  },
+  {
+    "id": "fallback-model",
+    "term": "Fallback model",
+    "short": "A backup LLM provider (such as Gemini) automatically tried when the primary provider (Groq) fails.",
+    "long": "A backup LLM provider (such as Gemini) automatically tried when the primary provider (Groq) fails.",
+    "topic": "rate-limits-and-fallbacks",
+    "related": [
+      "http-429",
+      "rate-limit"
+    ]
+  },
+  {
+    "id": "fastapi",
+    "term": "FastAPI",
+    "short": "A modern Python web framework for building JSON APIs with automatic Pydantic validation and /docs.",
+    "long": "Used as the course backend framework, served locally with uvicorn and deployed on Render.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "pydantic",
+      "rest-api"
+    ]
+  },
+  {
+    "id": "fixture",
+    "term": "Fixture",
+    "short": "A reusable pytest setup function that prepares a fresh test database or client before each test.",
+    "long": "A reusable pytest setup function that prepares a fresh test database or client before each test.",
+    "topic": "testing-and-ci",
+    "related": [
+      "ci",
+      "acceptance-criteria"
+    ]
+  },
+  {
+    "id": "focus-ring",
+    "term": "Focus ring",
+    "short": "A clear visible outline around the currently focused link, button or input during keyboard navigation.",
+    "long": "Never remove focus outlines without replacing them with a high-contrast :focus-visible style.",
+    "topic": "ui-quality",
+    "related": [
+      "wcag",
+      "semantic-html"
+    ]
+  },
+  {
+    "id": "frontend",
+    "term": "Frontend",
+    "short": "The HTML, CSS and JavaScript running in the user's web browser.",
+    "long": "Talks to the FastAPI backend via fetch() and renders responses safely using textContent and DOM nodes.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "backend",
+      "semantic-html"
+    ]
+  },
+  {
+    "id": "frontmatter",
+    "term": "Frontmatter",
+    "short": "YAML metadata between --- lines at the top of SKILL.md defining name and description.",
+    "long": "YAML metadata between --- lines at the top of SKILL.md defining name and description.",
+    "topic": "context-and-skills",
+    "related": [
+      "skill-md"
+    ]
+  },
+  {
+    "id": "functional-requirement",
+    "term": "Functional requirement",
+    "short": "Something visible the app must do, such as submitting a form or showing a status.",
+    "long": "Something visible the app must do, such as submitting a form or showing a status.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "non-functional-requirement",
+      "user-story"
+    ]
+  },
+  {
+    "id": "git",
+    "term": "Git",
+    "short": "A local version control system that tracks file history through commits and branches.",
+    "long": "Acts as your safety net when working with AI coding agents and enables team collaboration via GitHub.",
+    "topic": "git-and-github",
+    "related": [
+      "github",
+      "commit",
+      "branch"
+    ]
+  },
+  {
+    "id": "git-restore",
+    "term": "git restore",
+    "short": "Discards uncommitted edits in your working folder and puts a file back to the last commit.",
+    "long": "Discards uncommitted edits in your working folder and puts a file back to the last commit.",
+    "topic": "git-and-github",
+    "related": [
+      "git-revert",
+      "working-folder"
+    ]
+  },
+  {
+    "id": "git-revert",
+    "term": "git revert",
+    "short": "Creates a new commit that safely undoes an earlier bad commit without rewriting shared history.",
+    "long": "Creates a new commit that safely undoes an earlier bad commit without rewriting shared history.",
+    "topic": "git-and-github",
+    "related": [
+      "git-restore",
+      "branch"
+    ]
+  },
+  {
+    "id": "github",
+    "term": "GitHub",
+    "short": "A cloud platform for hosting Git repositories, reviewing pull requests and running GitHub Actions CI.",
+    "long": "Verified students receive free Copilot Pro through the GitHub Education Student Developer Pack.",
+    "topic": "git-and-github",
+    "related": [
+      "git",
+      "pull-request",
+      "github-actions"
+    ]
+  },
+  {
+    "id": "github-actions",
+    "term": "GitHub Actions",
+    "short": "GitHub's built-in automation runner configured via YAML files in .github/workflows/.",
+    "long": "GitHub's built-in automation runner configured via YAML files in .github/workflows/.",
+    "topic": "testing-and-ci",
+    "related": [
+      "ci"
+    ]
+  },
+  {
+    "id": "grounded-answer",
+    "term": "Grounded answer",
+    "short": "A model reply backed strictly by retrieved document chunks, with filenames cited.",
+    "long": "A model reply backed strictly by retrieved document chunks, with filenames cited.",
+    "topic": "rag",
+    "related": [
+      "rag",
+      "hallucination"
+    ]
+  },
+  {
+    "id": "hallucination",
+    "term": "Hallucination",
+    "short": "When an LLM invents plausible-sounding facts, fees or citations that are not true.",
+    "long": "When an LLM invents plausible-sounding facts, fees or citations that are not true.",
+    "topic": "rag",
+    "related": [
+      "rag",
+      "grounded-answer"
+    ]
+  },
+  {
+    "id": "health-check",
+    "term": "Health check",
+    "short": "A lightweight GET /api/health endpoint the host pings to verify the app started cleanly.",
+    "long": "A lightweight GET /api/health endpoint the host pings to verify the app started cleanly.",
+    "topic": "deployment",
+    "related": [
+      "deployment"
+    ]
+  },
+  {
+    "id": "http-429",
+    "term": "HTTP 429 Too Many Requests",
+    "short": "The status code returned when your app exceeds a provider's rate limit.",
+    "long": "The status code returned when your app exceeds a provider's rate limit.",
+    "topic": "rate-limits-and-fallbacks",
+    "related": [
+      "rate-limit",
+      "fallback-model"
+    ]
+  },
+  {
+    "id": "status-code",
+    "term": "HTTP status code",
+    "short": "A three-digit number telling the client how a request went, such as 200 OK, 201 Created, 401, 422 or 429.",
+    "long": "A three-digit number telling the client how a request went, such as 200 OK, 201 Created, 401, 422 or 429.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "rest-api",
+      "http-429"
+    ]
+  },
+  {
+    "id": "human-in-the-loop",
+    "term": "Human-in-the-loop (HITL)",
+    "short": "Pausing an agent before a write or risky action so a human reviews and approves it first.",
+    "long": "Pausing an agent before a write or risky action so a human reviews and approves it first.",
+    "topic": "agents-and-tools",
+    "related": [
+      "interrupt-on",
+      "least-privilege"
+    ]
+  },
+  {
+    "id": "icontains",
+    "term": "icontains",
+    "short": "A promptfoo assertion checking that the model's answer contains a required word or phrase, ignoring case.",
+    "long": "A promptfoo assertion checking that the model's answer contains a required word or phrase, ignoring case.",
+    "topic": "evals",
+    "related": [
+      "promptfoo",
+      "eval"
+    ]
+  },
+  {
+    "id": "init-chat-model",
+    "term": "init_chat_model",
+    "short": "LangChain 1.x helper that swaps between providers like ollama:llama3.2:3b and groq:openai/gpt-oss-20b in one line.",
+    "long": "LangChain 1.x helper that swaps between providers like ollama:llama3.2:3b and groq:openai/gpt-oss-20b in one line.",
+    "topic": "llms-from-code",
+    "related": [
+      "langchain",
+      "local-vs-hosted"
+    ]
+  },
+  {
+    "id": "input-validation",
+    "term": "Input validation",
+    "short": "Checking every request's fields and types on the backend before saving or passing to tools.",
+    "long": "Checking every request's fields and types on the backend before saving or passing to tools.",
+    "topic": "security",
+    "related": [
+      "staff-token",
+      "pydantic"
+    ]
+  },
+  {
+    "id": "interrupt-on",
+    "term": "interrupt_on",
+    "short": "Middleware setting telling the agent which tools (such as submit_certificate_request) must pause for approval.",
+    "long": "Middleware setting telling the agent which tools (such as submit_certificate_request) must pause for approval.",
+    "topic": "agents-and-tools",
+    "related": [
+      "human-in-the-loop",
+      "create-agent"
+    ]
+  },
+  {
+    "id": "key-rotation",
+    "term": "Key rotation",
+    "short": "Revoking a leaked or old API key immediately, creating a new one and updating every environment.",
+    "long": "Revoking a leaked or old API key immediately, creating a new one and updating every environment.",
+    "topic": "secrets",
+    "related": [
+      "dotenv",
+      "environment-variable"
+    ]
+  },
+  {
+    "id": "langchain",
+    "term": "LangChain",
+    "short": "A Python library providing a consistent interface (such as init_chat_model) across LLM providers.",
+    "long": "A Python library providing a consistent interface (such as init_chat_model) across LLM providers.",
+    "topic": "llms-from-code",
+    "related": [
+      "init-chat-model",
+      "langgraph"
+    ]
+  },
+  {
+    "id": "langgraph",
+    "term": "LangGraph",
+    "short": "The graph runtime underneath create_agent managing state, model/tool nodes, edges and pause points.",
+    "long": "The graph runtime underneath create_agent managing state, model/tool nodes, edges and pause points.",
+    "topic": "agents-and-tools",
+    "related": [
+      "checkpointer",
+      "thread-id"
+    ]
+  },
+  {
+    "id": "llm",
+    "term": "Large Language Model (LLM)",
+    "short": "A neural network trained on text that predicts tokens to answer questions, write code or call tools.",
+    "long": "In this course you call LLMs via Groq, Ollama and Gemini using LangChain's shared ChatModel interface.",
+    "topic": "llms-from-code",
+    "related": [
+      "token",
+      "temperature"
+    ]
+  },
+  {
+    "id": "least-privilege",
+    "term": "Least privilege",
+    "short": "Giving an agent only the minimum tools and inputs it needs (for example, no delete tool).",
+    "long": "Giving an agent only the minimum tools and inputs it needs (for example, no delete tool).",
+    "topic": "mcp-and-safety",
+    "related": [
+      "defence-in-depth",
+      "human-in-the-loop"
+    ]
+  },
+  {
+    "id": "llm-as-judge",
+    "term": "LLM-as-judge",
+    "short": "Using a grading LLM in an eval suite to score whether an app reply is accurate, polite and grounded.",
+    "long": "Complements fast deterministic checks like icontains when valid answers can be phrased in multiple ways.",
+    "topic": "evals",
+    "related": [
+      "eval",
+      "promptfoo"
+    ]
+  },
+  {
+    "id": "local-vs-hosted",
+    "term": "Local vs hosted model",
+    "short": "Local models run on your laptop via Ollama (private, offline); hosted models run on remote servers like Groq (faster, larger).",
+    "long": "Local models run on your laptop via Ollama (private, offline); hosted models run on remote servers like Groq (faster, larger).",
+    "topic": "llms-from-code",
+    "related": [
+      "parameters",
+      "token"
+    ]
+  },
+  {
+    "id": "mcp",
+    "term": "MCP (Model Context Protocol)",
+    "short": "An open standard (like USB-C for AI tools) letting any MCP-aware agent talk to a reusable tool server.",
+    "long": "An open standard (like USB-C for AI tools) letting any MCP-aware agent talk to a reusable tool server.",
+    "topic": "mcp-and-safety",
+    "related": [
+      "stdio",
+      "mcp-inspector"
+    ]
+  },
+  {
+    "id": "mcp-inspector",
+    "term": "MCP Inspector",
+    "short": "A visual browser tool for calling and debugging MCP server tools directly without an LLM.",
+    "long": "A visual browser tool for calling and debugging MCP server tools directly without an LLM.",
+    "topic": "mcp-and-safety",
+    "related": [
+      "mcp"
+    ]
+  },
+  {
+    "id": "merge-conflict",
+    "term": "Merge conflict",
+    "short": "What happens when two branches edit the same lines of a file and Git asks a human to pick.",
+    "long": "What happens when two branches edit the same lines of a file and Git asks a human to pick.",
+    "topic": "git-and-github",
+    "related": [
+      "branch",
+      "pull-request"
+    ]
+  },
+  {
+    "id": "message-roles",
+    "term": "Message roles (system, user, assistant)",
+    "short": "The three labelled turns in an LLM chat request separating rules, user input and prior replies.",
+    "long": "The three labelled turns in an LLM chat request separating rules, user input and prior replies.",
+    "topic": "llms-from-code",
+    "related": [
+      "system-prompt",
+      "temperature"
+    ]
+  },
+  {
+    "id": "monolith",
+    "term": "Monolith",
+    "short": "A single web app combining frontend static files, backend routes and database access in one codebase.",
+    "long": "A single web app combining frontend static files, backend routes and database access in one codebase.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "rest-api"
+    ]
+  },
+  {
+    "id": "nl-navigation",
+    "term": "Natural-language navigation",
+    "short": "Letting a user ask in plain English to open a page, backed by an allow-listed navigate_to tool.",
+    "long": "Letting a user ask in plain English to open a page, backed by an allow-listed navigate_to tool.",
+    "topic": "ai-ux",
+    "related": [
+      "conversational-form",
+      "least-privilege"
+    ]
+  },
+  {
+    "id": "non-functional-requirement",
+    "term": "Non-functional requirement",
+    "short": "A quality rule describing how fast, safe, accessible or reliable the app must be.",
+    "long": "A quality rule describing how fast, safe, accessible or reliable the app must be.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "functional-requirement",
+      "acceptance-criteria"
+    ]
+  },
+  {
+    "id": "ollama",
+    "term": "Ollama",
+    "short": "A desktop tool that runs open-weight LLMs locally on your laptop with zero internet or rate limits.",
+    "long": "Course local models: llama3.2:3b, qwen3.5:4b and gemma4:e2b.",
+    "topic": "llms-from-code",
+    "related": [
+      "local-vs-hosted",
+      "llm"
+    ]
+  },
+  {
+    "id": "out-of-scope",
+    "term": "Out of scope",
+    "short": "An explicit list of features you will not build so agents and teammates do not add unrequested work.",
+    "long": "An explicit list of features you will not build so agents and teammates do not add unrequested work.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "user-story",
+      "context-engineering"
+    ]
+  },
+  {
+    "id": "owasp-llm",
+    "term": "OWASP Top 10 for LLM Apps",
+    "short": "An industry security checklist covering top AI risks such as prompt injection, sensitive data disclosure and insecure output handling.",
+    "long": "Guides the Lab 6 security audit alongside BUGS.md peer testing.",
+    "topic": "security",
+    "related": [
+      "prompt-injection",
+      "xss"
+    ]
+  },
+  {
+    "id": "parameters",
+    "term": "Parameters",
+    "short": "The billions of learned weights inside a model (for example 3B fits on an 8 GB laptop).",
+    "long": "The billions of learned weights inside a model (for example 3B fits on an 8 GB laptop).",
+    "topic": "llms-from-code",
+    "related": [
+      "local-vs-hosted"
+    ]
+  },
+  {
+    "id": "peer-user-test",
+    "term": "Peer user test",
+    "short": "Having another team test your deployed live URL on real tasks and logging issues in BUGS.md.",
+    "long": "Having another team test your deployed live URL on real tasks and logging issues in BUGS.md.",
+    "topic": "security",
+    "related": [
+      "bug-card"
+    ]
+  },
+  {
+    "id": "pinned-version",
+    "term": "Pinned version",
+    "short": "Locking a library to an exact version such as langchain==1.7.0 so updates do not break working code.",
+    "long": "Locking a library to an exact version such as langchain==1.7.0 so updates do not break working code.",
+    "topic": "secrets",
+    "related": [
+      "requirements-txt"
+    ]
+  },
+  {
+    "id": "prompt-injection",
+    "term": "Prompt injection",
+    "short": "Malicious instructions hidden inside user text or retrieved documents trying to hijack the agent.",
+    "long": "Malicious instructions hidden inside user text or retrieved documents trying to hijack the agent.",
+    "topic": "mcp-and-safety",
+    "related": [
+      "defence-in-depth",
+      "least-privilege"
+    ]
+  },
+  {
+    "id": "promptfoo",
+    "term": "promptfoo",
+    "short": "An open-source CLI tool that runs YAML-defined eval suites locally and in GitHub Actions CI.",
+    "long": "An open-source CLI tool that runs YAML-defined eval suites locally and in GitHub Actions CI.",
+    "topic": "evals",
+    "related": [
+      "eval",
+      "icontains"
+    ]
+  },
+  {
+    "id": "published-skill-pack",
+    "term": "Published skill pack",
+    "short": "A reusable set of skills shared by experts, such as Google's Modern Web Guidance.",
+    "long": "A reusable set of skills shared by experts, such as Google's Modern Web Guidance.",
+    "topic": "context-and-skills",
+    "related": [
+      "agent-skill"
+    ]
+  },
+  {
+    "id": "pull-request",
+    "term": "Pull request (PR)",
+    "short": "A request on GitHub asking teammates to review your branch before merging it into main.",
+    "long": "A request on GitHub asking teammates to review your branch before merging it into main.",
+    "topic": "git-and-github",
+    "related": [
+      "branch",
+      "code-review"
+    ]
+  },
+  {
+    "id": "pydantic",
+    "term": "Pydantic",
+    "short": "A Python library that validates data shapes and catches missing or invalid fields automatically.",
+    "long": "A Python library that validates data shapes and catches missing or invalid fields automatically.",
+    "topic": "llms-from-code",
+    "related": [
+      "structured-output"
+    ]
+  },
+  {
+    "id": "pytest",
+    "term": "pytest",
+    "short": "A Python testing framework used to run fast automated checks on your backend routes and logic.",
+    "long": "Run pytest -q locally and inside GitHub Actions CI on every pull request.",
+    "topic": "testing-and-ci",
+    "related": [
+      "test-client",
+      "ci"
+    ]
+  },
+  {
+    "id": "rag",
+    "term": "RAG (Retrieval-Augmented Generation)",
+    "short": "Searching your own documents for relevant chunks and passing them to the LLM so it answers with sources.",
+    "long": "Searching your own documents for relevant chunks and passing them to the LLM so it answers with sources.",
+    "topic": "rag",
+    "related": [
+      "embedding",
+      "chunk",
+      "vector-store"
+    ]
+  },
+  {
+    "id": "rate-limit",
+    "term": "Rate limit",
+    "short": "A provider cap on requests or tokens per minute/day (RPM, RPD, TPM, TPD).",
+    "long": "A provider cap on requests or tokens per minute/day (RPM, RPD, TPM, TPD).",
+    "topic": "rate-limits-and-fallbacks",
+    "related": [
+      "http-429",
+      "fallback-model"
+    ]
+  },
+  {
+    "id": "regression-test",
+    "term": "Regression test",
+    "short": "An automated test written to reproduce a bug so that once fixed, the same bug can never silently return.",
+    "long": "Write the failing test first, verify it fails, then fix the code until it passes.",
+    "topic": "testing-and-ci",
+    "related": [
+      "pytest",
+      "ci"
+    ]
+  },
+  {
+    "id": "requirements-txt",
+    "term": "requirements.txt",
+    "short": "The list of Python packages and exact versions needed to run the app on any machine.",
+    "long": "The list of Python packages and exact versions needed to run the app on any machine.",
+    "topic": "secrets",
+    "related": [
+      "venv",
+      "pinned-version"
+    ]
+  },
+  {
+    "id": "rest-api",
+    "term": "REST API",
+    "short": "A standard way for a browser to talk to a backend using HTTP verbs (GET, POST, PATCH) and JSON.",
+    "long": "A standard way for a browser to talk to a backend using HTTP verbs (GET, POST, PATCH) and JSON.",
+    "topic": "how-web-apps-work",
+    "related": [
+      "monolith",
+      "status-code"
+    ]
+  },
+  {
+    "id": "semantic-html",
+    "term": "Semantic HTML",
+    "short": "Using meaningful HTML tags (<main>, <nav>, <button>, <label>) instead of generic <div> elements.",
+    "long": "Gives keyboard navigation, screen readers and form submission for free.",
+    "topic": "ui-quality",
+    "related": [
+      "wcag",
+      "focus-ring"
+    ]
+  },
+  {
+    "id": "skill-md",
+    "term": "SKILL.md",
+    "short": "The instruction file inside an agent skill, containing YAML frontmatter and detailed guidelines.",
+    "long": "The instruction file inside an agent skill, containing YAML frontmatter and detailed guidelines.",
+    "topic": "context-and-skills",
+    "related": [
+      "agent-skill",
+      "frontmatter"
+    ]
+  },
+  {
+    "id": "citation",
+    "term": "Source citation",
+    "short": "Showing the exact document filename that supported a RAG answer.",
+    "long": "Visible citations let students verify answers directly and catch retrieval mistakes early.",
+    "topic": "ai-ux",
+    "related": [
+      "rag",
+      "grounded-answer"
+    ]
+  },
+  {
+    "id": "spacing-scale",
+    "term": "Spacing scale",
+    "short": "A small fixed set of spacing steps (4, 8, 16, 24, 32, 48, 64 px) that keeps layouts balanced.",
+    "long": "A small fixed set of spacing steps (4, 8, 16, 24, 32, 48, 64 px) that keeps layouts balanced.",
+    "topic": "ui-quality",
+    "related": [
+      "design-token"
+    ]
+  },
+  {
+    "id": "specification",
+    "term": "Specification (SPEC.md)",
+    "short": "A clear written document defining users, goals, non-goals and testable acceptance criteria before coding.",
+    "long": "Keeps both teammates and AI coding agents aligned on what 'done' means.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "acceptance-criteria",
+      "out-of-scope"
+    ]
+  },
+  {
+    "id": "stt",
+    "term": "Speech-to-text (STT)",
+    "short": "Converting recorded audio into text, using Groq's whisper-large-v3-turbo in this course.",
+    "long": "Converting recorded audio into text, using Groq's whisper-large-v3-turbo in this course.",
+    "topic": "ai-ux",
+    "related": [
+      "tts",
+      "whisper"
+    ]
+  },
+  {
+    "id": "staff-token",
+    "term": "Staff token (X-Api-Token)",
+    "short": "A secret HTTP header checked on staff-only routes like PATCH /api/requests/{id}, returning 401 if missing.",
+    "long": "A secret HTTP header checked on staff-only routes like PATCH /api/requests/{id}, returning 401 if missing.",
+    "topic": "security",
+    "related": [
+      "input-validation"
+    ]
+  },
+  {
+    "id": "stakeholder",
+    "term": "Stakeholder",
+    "short": "Any person affected by the software, such as students, office clerks and HODs.",
+    "long": "Any person affected by the software, such as students, office clerks and HODs.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "functional-requirement"
+    ]
+  },
+  {
+    "id": "stdio",
+    "term": "stdio transport",
+    "short": "Running an MCP server as a local subprocess that talks over standard input and output.",
+    "long": "Running an MCP server as a local subprocess that talks over standard input and output.",
+    "topic": "mcp-and-safety",
+    "related": [
+      "mcp"
+    ]
+  },
+  {
+    "id": "streaming",
+    "term": "Streaming",
+    "short": "Sending LLM tokens to the browser incrementally as they are generated rather than waiting for the full reply.",
+    "long": "Reduces perceived wait time and makes chat interfaces feel responsive.",
+    "topic": "ai-ux",
+    "related": [
+      "llm",
+      "ui-states"
+    ]
+  },
+  {
+    "id": "structured-output",
+    "term": "Structured output",
+    "short": "Forcing an LLM to return validated JSON matching a schema such as a Pydantic model.",
+    "long": "Forcing an LLM to return validated JSON matching a schema such as a Pydantic model.",
+    "topic": "llms-from-code",
+    "related": [
+      "pydantic",
+      "langchain"
+    ]
+  },
+  {
+    "id": "system-prompt",
+    "term": "System prompt",
+    "short": "Instructions set by your code defining the model's Role, Scope, Rules, Style and Safety.",
+    "long": "Instructions set by your code defining the model's Role, Scope, Rules, Style and Safety.",
+    "topic": "system-prompts",
+    "related": [
+      "message-roles",
+      "prompt-injection"
+    ]
+  },
+  {
+    "id": "temperature",
+    "term": "Temperature",
+    "short": "A setting controlling randomness: low (0.0 to 0.2) gives consistent facts; higher values give more varied wording.",
+    "long": "A setting controlling randomness: low (0.0 to 0.2) gives consistent facts; higher values give more varied wording.",
+    "topic": "llms-from-code",
+    "related": [
+      "message-roles"
+    ]
+  },
+  {
+    "id": "test-client",
+    "term": "TestClient",
+    "short": "FastAPI's built-in helper that lets pytest call your HTTP routes in memory without starting a live server.",
+    "long": "Makes endpoint tests fast, repeatable and easy to run in GitHub Actions.",
+    "topic": "testing-and-ci",
+    "related": [
+      "pytest",
+      "fastapi"
+    ]
+  },
+  {
+    "id": "tts",
+    "term": "Text-to-speech (TTS)",
+    "short": "Reading an assistant's reply aloud using the browser's built-in speechSynthesis API.",
+    "long": "Reading an assistant's reply aloud using the browser's built-in speechSynthesis API.",
+    "topic": "ai-ux",
+    "related": [
+      "stt"
+    ]
+  },
+  {
+    "id": "think-aloud",
+    "term": "Think-aloud test",
+    "short": "A usability test where a user narrates what they expect while completing real tasks without hints.",
+    "long": "A usability test where a user narrates what they expect while completing real tasks without hints.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "throwaway-prototype",
+      "user-story"
+    ]
+  },
+  {
+    "id": "thread-id",
+    "term": "thread_id",
+    "short": "An identifier linking a user's conversation turns and paused approval state in the checkpointer.",
+    "long": "An identifier linking a user's conversation turns and paused approval state in the checkpointer.",
+    "topic": "agents-and-tools",
+    "related": [
+      "checkpointer"
+    ]
+  },
+  {
+    "id": "throwaway-prototype",
+    "term": "Throwaway prototype",
+    "short": "A fast, rough mockup built only to test an idea with users and then discarded.",
+    "long": "A fast, rough mockup built only to test an idea with users and then discarded.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "vibe-coding",
+      "think-aloud"
+    ]
+  },
+  {
+    "id": "token",
+    "term": "Token",
+    "short": "A chunk of text a model reads or writes, roughly three-quarters of an English word.",
+    "long": "A chunk of text a model reads or writes, roughly three-quarters of an English word.",
+    "topic": "llms-from-code",
+    "related": [
+      "context-window",
+      "rate-limit"
+    ]
+  },
+  {
+    "id": "tool",
+    "term": "Tool",
+    "short": "A Python function described to an LLM by name, docstring and typed arguments so the model can ask to run it.",
+    "long": "A Python function described to an LLM by name, docstring and typed arguments so the model can ask to run it.",
+    "topic": "agents-and-tools",
+    "related": [
+      "tool-calling",
+      "agent"
+    ]
+  },
+  {
+    "id": "tool-calling",
+    "term": "Tool calling",
+    "short": "When a model replies with structured JSON requesting a function call instead of plain text; your code runs it.",
+    "long": "When a model replies with structured JSON requesting a function call instead of plain text; your code runs it.",
+    "topic": "agents-and-tools",
+    "related": [
+      "tool",
+      "agent"
+    ]
+  },
+  {
+    "id": "user-story",
+    "term": "User story",
+    "short": "A short requirement written from a user's point of view: As a [role], I want [goal], so that [benefit].",
+    "long": "A short requirement written from a user's point of view: As a [role], I want [goal], so that [benefit].",
+    "topic": "requirements-and-specs",
+    "related": [
+      "acceptance-criteria",
+      "out-of-scope"
+    ]
+  },
+  {
+    "id": "vector-store",
+    "term": "Vector store",
+    "short": "A database that stores embeddings and finds the closest matching chunks by meaning.",
+    "long": "A database that stores embeddings and finds the closest matching chunks by meaning.",
+    "topic": "rag",
+    "related": [
+      "chromadb",
+      "embedding"
+    ]
+  },
+  {
+    "id": "vibe-coding",
+    "term": "Vibe coding",
+    "short": "Prompting AI for whole screens without reading the code. Useful for throwaway prototypes, unsafe for production.",
+    "long": "Prompting AI for whole screens without reading the code. Useful for throwaway prototypes, unsafe for production.",
+    "topic": "requirements-and-specs",
+    "related": [
+      "throwaway-prototype",
+      "ai-first"
+    ]
+  },
+  {
+    "id": "venv",
+    "term": "Virtual environment (.venv)",
+    "short": "An isolated Python folder per project so packages do not clash across projects.",
+    "long": "An isolated Python folder per project so packages do not clash across projects.",
+    "topic": "secrets",
+    "related": [
+      "requirements-txt",
+      "pinned-version"
+    ]
+  },
+  {
+    "id": "wcag",
+    "term": "WCAG 2.2 AA",
+    "short": "The international Web Content Accessibility Guidelines standard for contrast, keyboard access and readable structure.",
+    "long": "Key course targets: 4.5:1 text contrast, visible focus rings, semantic landmarks and labelled form controls.",
+    "topic": "ui-quality",
+    "related": [
+      "contrast-ratio",
+      "focus-ring"
+    ]
+  },
+  {
+    "id": "whisper",
+    "term": "Whisper",
+    "short": "Open speech recognition model hosted on Groq as whisper-large-v3-turbo for fast voice input.",
+    "long": "Open speech recognition model hosted on Groq as whisper-large-v3-turbo for fast voice input.",
+    "topic": "ai-ux",
+    "related": [
+      "stt"
+    ]
+  },
+  {
+    "id": "working-folder",
+    "term": "Working folder",
+    "short": "The directory on your laptop where you edit files before staging them in Git.",
+    "long": "The directory on your laptop where you edit files before staging them in Git.",
+    "topic": "git-and-github",
+    "related": [
+      "branch",
+      "clone"
+    ]
+  }
+]

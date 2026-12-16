@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What does HTTP 429 Too Many Requests mean?",
+    "options": [
+      "Your app exceeded the provider's per-minute or per-day request/token limit",
+      "Your HTML has a syntax error",
+      "The database table is missing",
+      "Your staff token is invalid"
+    ],
+    "answer": 0,
+    "explanation": "Free API tiers enforce RPM, RPD, TPM and TPD caps; 429 signals you hit one."
+  },
+  {
+    "question": "What are the two defences built in Lab 6 against HTTP 429?",
+    "options": [
+      "A friendly busy message and an automatic Gemini fallback via with_fallbacks and ModelFallbackMiddleware",
+      "Hardcoding two keys in index.html",
+      "Deleting all tests",
+      "Disabling RAG"
+    ],
+    "answer": 0,
+    "explanation": "Fallback keeps the chat working seamlessly, and a friendly message ensures the UI never crashes if both are busy."
+  },
+  {
+    "question": "Why does `groq_model()` set `max_retries=1` in Lab 6?",
+    "options": [
+      "So Groq fails fast on a 429 and hands over to the Gemini backup model quickly",
+      "To disable fallback completely",
+      "To double token usage",
+      "Because LangChain requires 1"
+    ],
+    "answer": 0,
+    "explanation": "Long retry loops make students wait; failing fast lets the fallback respond promptly."
+  },
+  {
+    "question": "Why does `gemini_model()` omit the `temperature` parameter?",
+    "options": [
+      "Gemini 3 and later models ignore temperature, so omitting it avoids warnings or errors",
+      "Gemini only accepts temperature=10",
+      "Python does not support floats",
+      "Render blocks temperature"
+    ],
+    "answer": 0,
+    "explanation": "Matches Lab 6's tested ChatGoogleGenerativeAI configuration for gemini-3.8-flash."
+  }
+]

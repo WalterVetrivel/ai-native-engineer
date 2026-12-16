@@ -1,0 +1,46 @@
+[
+  {
+    "question": "How is context engineering different from prompt engineering?",
+    "options": [
+      "Context engineering supplies the right project files, specs and rules rather than relying on magic wording",
+      "Context engineering means pasting the entire repository into every chat",
+      "Prompt engineering only works on local models",
+      "Context engineering replaces Git"
+    ],
+    "answer": 0,
+    "explanation": "When an agent gives a bad answer, ask 'what did it not know?' and put that decision in a context file."
+  },
+  {
+    "question": "How does a coding agent decide whether to load a SKILL.md file?",
+    "options": [
+      "By matching the current task against the description in the skill's YAML frontmatter",
+      "It loads every skill in the repo on every single message",
+      "Only when the user pastes the raw file manually",
+      "By reading .gitignore"
+    ],
+    "answer": 0,
+    "explanation": "A clear, specific frontmatter description tells the agent exactly when to activate that skill."
+  },
+  {
+    "question": "Which folder holds project skills for Google Antigravity?",
+    "options": [
+      ".agents/skills/<skill-name>/SKILL.md",
+      "static/skills/SKILL.md",
+      "app/skills/SKILL.md",
+      "tests/SKILL.md"
+    ],
+    "answer": 0,
+    "explanation": "Antigravity reads .agents/skills/ (while GitHub Copilot reads .github/skills/)."
+  },
+  {
+    "question": "Why should you ask an AI coding agent to work on ONE task from TASKS.md at a time?",
+    "options": [
+      "Small diffs are easy to review, test and commit without hidden regressions",
+      "Agents cannot edit more than one line",
+      "Git does not support multi-file commits",
+      "It avoids using FastAPI"
+    ],
+    "answer": 0,
+    "explanation": "One task at a time keeps changes verifiable against each task's Check."
+  }
+]

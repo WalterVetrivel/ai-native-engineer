@@ -1,0 +1,32 @@
+<header class="site-header">
+  <div class="header-left">
+    <button type="button" class="icon-btn" data-sidebar-toggle aria-label="Toggle navigation menu" aria-expanded="true">
+      <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-sidebar"></use></svg>
+    </button>
+    <a class="brand-link" href="{{ROOT}}">
+      <span class="brand-logo-wrap">
+        <img class="brand-logo" src="{{ROOT}}assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
+      </span>
+      <span>AI-Native Engineer</span>
+    </a>
+  </div>
+  <div class="header-actions">
+    <form class="header-search-form" role="search" action="{{ROOT}}search/" method="get">
+      <label class="sr-only" for="top-search-q">Search site</label>
+      <input class="sr-only" id="top-search-q" name="q" type="search">
+      <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
+        <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-search"></use></svg>
+        <span class="search-label-text">Search</span>
+        <span class="search-kbd" aria-hidden="true">/</span>
+      </button>
+    </form>
+    <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
+      <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-moon"></use></svg>
+      <span class="toggle-label-text">Theme</span>
+    </button>
+    <button type="button" class="icon-btn" data-motion-toggle aria-pressed="false" aria-label="Toggle reduced motion">
+      <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-motion"></use></svg>
+      <span class="toggle-label-text">Motion</span>
+    </button>
+  </div>
+</header>

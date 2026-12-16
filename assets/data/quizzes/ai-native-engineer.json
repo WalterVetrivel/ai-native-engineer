@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What does 'AI-first, not AI-only' mean in software engineering?",
+    "options": [
+      "Use AI for drafting and speed, while humans specify, review, verify and commit",
+      "Let AI write and deploy code automatically without reading it",
+      "Avoid AI tools completely until a project is finished",
+      "Use only one paid AI tool for every step"
+    ],
+    "answer": 0,
+    "explanation": "AI-native engineers direct AI with clear specs and context, then review diffs and verify behaviour with tests."
+  },
+  {
+    "question": "Why do employers ask for a deployed project on GitHub?",
+    "options": [
+      "It proves you can orchestrate AI tools, review code and ship working software",
+      "GitHub automatically grades your exams",
+      "It replaces learning Python syntax",
+      "It hides your commit history"
+    ],
+    "answer": 0,
+    "explanation": "A live deployed project with clean commits and tests shows real engineering judgement beyond chatting with an AI."
+  },
+  {
+    "question": "In the AI-first loop, which two steps do beginners most often skip?",
+    "options": [
+      "Review and Verify",
+      "Specify and Generate",
+      "Install and Download",
+      "Copy and Paste"
+    ],
+    "answer": 0,
+    "explanation": "Accepting generated code without reading diffs or running tests leads to silent bugs and security flaws."
+  },
+  {
+    "question": "What should you do if your main coding agent hits its free weekly quota mid-lab?",
+    "options": [
+      "Switch to a second agent, a free browser chat (Route B), or the reference code (Route C)",
+      "Stop working until next week",
+      "Paste your API key into a public forum",
+      "Delete your Git repository"
+    ],
+    "answer": 0,
+    "explanation": "Never depend on a single tool; every build step supports switching cleanly between routes."
+  }
+]

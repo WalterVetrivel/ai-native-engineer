@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Why does an app that works on localhost:8000 sometimes fail on Render with ModuleNotFoundError?",
+    "options": [
+      "A package installed manually on your laptop was not added to requirements.txt",
+      "Render does not support Python",
+      "SQLite cannot run on Linux",
+      "HTML files need compilation"
+    ],
+    "answer": 0,
+    "explanation": "Render builds on a fresh Linux machine using only what is listed in requirements.txt."
+  },
+  {
+    "question": "Why must Render's start command include `--host 0.0.0.0 --port $PORT`?",
+    "options": [
+      "So Uvicorn binds to the public interface and port Render routes traffic to",
+      "To turn off HTTPS",
+      "To enable Ollama locally",
+      "To skip health checks"
+    ],
+    "answer": 0,
+    "explanation": "Listening only on 127.0.0.1:8000 causes 'No open ports detected' or 502 errors on Render."
+  },
+  {
+    "question": "What happens to SQLite data on Render's free plan after 15 minutes of inactivity?",
+    "options": [
+      "The service sleeps and its ephemeral disk resets, so the app recreates tables and sample rows on wake",
+      "Render emails a backup zip automatically",
+      "The database becomes permanent forever",
+      "The GitHub repository is deleted"
+    ],
+    "answer": 0,
+    "explanation": "Understanding ephemeral disks and cold starts prevents surprises during live demos."
+  },
+  {
+    "question": "What should your team do 5 minutes before presenting your deployed app?",
+    "options": [
+      "Open the live Render URL to wake it up from a cold start",
+      "Delete your environment variables",
+      "Push untested changes to main",
+      "Turn off Auto-Deploy"
+    ],
+    "answer": 0,
+    "explanation": "A cold start can take up to a minute; waking the URL early keeps your demo smooth."
+  }
+]

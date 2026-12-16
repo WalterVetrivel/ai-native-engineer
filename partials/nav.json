@@ -1,0 +1,230 @@
+{
+  "siteName": "AI-Native Engineer",
+  "courseTitle": "From Prompt to Production: Becoming an AI-Native Engineer",
+  "repoName": "ai-native-engineer",
+  "sections": [
+    {
+      "id": "start",
+      "title": "Start",
+      "pages": [
+        {
+          "slug": "home",
+          "path": "",
+          "title": "Home"
+        },
+        {
+          "slug": "setup",
+          "path": "setup/",
+          "title": "Get set up"
+        }
+      ]
+    },
+    {
+      "id": "ai-powered-dev",
+      "title": "AI-powered development",
+      "pages": [
+        {
+          "slug": "ai-native-engineer",
+          "path": "topics/ai-native-engineer/",
+          "title": "The AI-native engineer",
+          "outcomes": [
+            "CO1",
+            "CO2"
+          ]
+        },
+        {
+          "slug": "git-and-github",
+          "path": "topics/git-and-github/",
+          "title": "Git and GitHub",
+          "outcomes": [
+            "CO1"
+          ]
+        },
+        {
+          "slug": "secrets",
+          "path": "topics/secrets/",
+          "title": "Keeping secrets safe",
+          "outcomes": [
+            "CO1",
+            "CO5"
+          ]
+        },
+        {
+          "slug": "requirements-and-specs",
+          "path": "topics/requirements-and-specs/",
+          "title": "Requirements, prototypes and specs",
+          "outcomes": [
+            "CO2"
+          ]
+        },
+        {
+          "slug": "how-web-apps-work",
+          "path": "topics/how-web-apps-work/",
+          "title": "How web apps work",
+          "outcomes": [
+            "CO2"
+          ]
+        },
+        {
+          "slug": "context-and-skills",
+          "path": "topics/context-and-skills/",
+          "title": "Context engineering and agent skills",
+          "outcomes": [
+            "CO3"
+          ]
+        },
+        {
+          "slug": "ui-quality",
+          "path": "topics/ui-quality/",
+          "title": "UI quality and accessibility",
+          "outcomes": [
+            "CO3"
+          ]
+        },
+        {
+          "slug": "testing-and-ci",
+          "path": "topics/testing-and-ci/",
+          "title": "Testing and CI",
+          "outcomes": [
+            "CO1",
+            "CO3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-ai-apps",
+      "title": "Building AI-powered apps",
+      "pages": [
+        {
+          "slug": "llms-from-code",
+          "path": "topics/llms-from-code/",
+          "title": "LLMs from code",
+          "outcomes": [
+            "CO4"
+          ]
+        },
+        {
+          "slug": "system-prompts",
+          "path": "topics/system-prompts/",
+          "title": "System prompts",
+          "outcomes": [
+            "CO4"
+          ]
+        },
+        {
+          "slug": "rag",
+          "path": "topics/rag/",
+          "title": "RAG: answers from your documents",
+          "outcomes": [
+            "CO4"
+          ]
+        },
+        {
+          "slug": "agents-and-tools",
+          "path": "topics/agents-and-tools/",
+          "title": "Agents and tools",
+          "outcomes": [
+            "CO4"
+          ]
+        },
+        {
+          "slug": "mcp-and-safety",
+          "path": "topics/mcp-and-safety/",
+          "title": "MCP and safe agents",
+          "outcomes": [
+            "CO3",
+            "CO4"
+          ]
+        },
+        {
+          "slug": "ai-ux",
+          "path": "topics/ai-ux/",
+          "title": "AI features users notice",
+          "outcomes": [
+            "CO4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production-readiness",
+      "title": "Production readiness",
+      "pages": [
+        {
+          "slug": "deployment",
+          "path": "topics/deployment/",
+          "title": "Deploying your app",
+          "outcomes": [
+            "CO5"
+          ]
+        },
+        {
+          "slug": "rate-limits-and-fallbacks",
+          "path": "topics/rate-limits-and-fallbacks/",
+          "title": "Rate limits and fallbacks",
+          "outcomes": [
+            "CO5"
+          ]
+        },
+        {
+          "slug": "evals",
+          "path": "topics/evals/",
+          "title": "Evals",
+          "outcomes": [
+            "CO5"
+          ]
+        },
+        {
+          "slug": "security",
+          "path": "topics/security/",
+          "title": "Security checklist",
+          "outcomes": [
+            "CO5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Reference",
+      "pages": [
+        {
+          "slug": "labs",
+          "path": "labs/",
+          "title": "Lab map"
+        },
+        {
+          "slug": "capstone",
+          "path": "capstone/",
+          "title": "Capstone"
+        },
+        {
+          "slug": "tools",
+          "path": "tools/",
+          "title": "Tools"
+        },
+        {
+          "slug": "playground",
+          "path": "playground/",
+          "title": "Playground"
+        },
+        {
+          "slug": "glossary",
+          "path": "glossary/",
+          "title": "Glossary"
+        },
+        {
+          "slug": "resources",
+          "path": "resources/",
+          "title": "Resources"
+        },
+        {
+          "slug": "search",
+          "path": "search/",
+          "title": "Site index"
+        }
+      ]
+    }
+  ]
+}

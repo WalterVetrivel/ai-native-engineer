@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Dark Theme & Reduced Motion
+   Dark mode is close to black (#111111), not navy.
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --bg-paper: #111111;
+  --bg-surface: #1a1a1a;
+  --bg-subtle: #242422;
+  --ink: #f5f1e8;
+  --ink-muted: #c2bdb2;
+  --border-color: #e6e0d4;
+  --shadow-color: #46443e;
+
+  --accent-yellow: #fcd23f;
+  --accent-yellow-ink: #101010;
+  --accent-pink: #ff7aa5;
+  --accent-pink-ink: #101010;
+  --accent-blue: #6ea8ff;
+  --accent-blue-ink: #101010;
+  --accent-green: #72e6aa;
+  --accent-green-ink: #101010;
+
+  --code-bg: #080808;
+  --code-fg: #f5f1e8;
+  --code-comment: #9e9e98;
+  --code-highlight: #2c2712;
+  --code-border: #e6e0d4;
+
+  --focus-ring: #fcd23f;
+  --focus-bg: #111111;
+}
+
+/* Invert KIOT logo container cleanly in dark mode by keeping a crisp light plate */
+[data-theme="dark"] .brand-logo-wrap {
+  background: #ffffff;
+  padding: 2px 6px;
+  border: 2px solid var(--border-color);
+}
+
+/* Cross-document View Transitions (progressive enhancement) */
+@view-transition {
+  navigation: auto;
+}
+
+/* Reduced motion: respect both system preference and user toggle */
+[data-reduce-motion="true"] *,
+[data-reduce-motion="true"] *::before,
+[data-reduce-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

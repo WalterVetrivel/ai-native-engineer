@@ -1,0 +1,295 @@
+[
+  {
+    "id": "git-github",
+    "name": "Git, GitHub and GitHub CLI",
+    "purpose": "Version control, teamwork, pull requests and sign-in.",
+    "topics": [
+      "git-and-github"
+    ],
+    "freeTier": "Free public and private repositories on GitHub; Git and GitHub CLI are open source.",
+    "asOf": "2026-12-16",
+    "link": "https://git-scm.com/",
+    "kind": "core"
+  },
+  {
+    "id": "github-education",
+    "name": "GitHub Education (Student Developer Pack)",
+    "purpose": "Free GitHub Copilot and student developer benefits.",
+    "topics": [
+      "setup",
+      "context-and-skills"
+    ],
+    "freeTier": "Free for verified students using a college email and ID card.",
+    "asOf": "2026-12-16",
+    "link": "https://education.github.com/pack",
+    "kind": "core"
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "purpose": "Primary code editor with Python extension and terminal.",
+    "topics": [
+      "setup"
+    ],
+    "freeTier": "Free desktop editor from Microsoft.",
+    "asOf": "2026-12-16",
+    "link": "https://code.visualstudio.com/",
+    "kind": "core"
+  },
+  {
+    "id": "python",
+    "name": "Python 3.12 / 3.13 (3.11+), venv and pip",
+    "purpose": "Backend programming language, virtual environments and packages.",
+    "topics": [
+      "secrets",
+      "how-web-apps-work"
+    ],
+    "freeTier": "Free and open source.",
+    "asOf": "2026-12-16",
+    "link": "https://www.python.org/downloads/",
+    "kind": "core"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js LTS (v22+), npm and npx",
+    "purpose": "Runs MCP Inspector and promptfoo evals without global installs.",
+    "topics": [
+      "mcp-and-safety",
+      "evals"
+    ],
+    "freeTier": "Free and open source.",
+    "asOf": "2026-12-16",
+    "link": "https://nodejs.org/",
+    "kind": "core"
+  },
+  {
+    "id": "free-chats",
+    "name": "ChatGPT, Gemini and Claude (browser chats)",
+    "purpose": "Drafting prototypes, SPEC/DESIGN/TASKS and route B for every build step.",
+    "topics": [
+      "requirements-and-specs",
+      "context-and-skills"
+    ],
+    "freeTier": "Free web tiers with daily or rolling message limits; switch between them if one hits a limit.",
+    "asOf": "2026-12-16",
+    "link": "https://gemini.google.com/",
+    "kind": "core"
+  },
+  {
+    "id": "stitch",
+    "name": "Google Stitch",
+    "purpose": "Quick UI mockups from text prompts for the throwaway prototype.",
+    "topics": [
+      "requirements-and-specs"
+    ],
+    "freeTier": "Free with a daily credit allowance resetting every 24 hours; sign in with Google.",
+    "asOf": "2026-12-16",
+    "link": "https://stitch.withgoogle.com/",
+    "kind": "core"
+  },
+  {
+    "id": "antigravity",
+    "name": "Google Antigravity",
+    "purpose": "Main AI coding agent IDE (route A) from Day 3 onward.",
+    "topics": [
+      "context-and-skills",
+      "ui-quality"
+    ],
+    "freeTier": "Free plan with a weekly quota using Gemini models; sign in with a personal Google account.",
+    "asOf": "2026-12-16",
+    "link": "https://antigravity.google/",
+    "kind": "core"
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot (Agent mode) in VS Code",
+    "purpose": "Optional second AI coding agent inside VS Code.",
+    "topics": [
+      "context-and-skills"
+    ],
+    "freeTier": "Free via GitHub Student Developer Pack or limited free plan.",
+    "asOf": "2026-12-16",
+    "link": "https://github.com/features/copilot",
+    "kind": "core"
+  },
+  {
+    "id": "modern-web-guidance",
+    "name": "Modern Web Guidance skill pack",
+    "purpose": "Published skill pack for current HTML, CSS and browser API practices.",
+    "topics": [
+      "context-and-skills",
+      "ui-quality"
+    ],
+    "freeTier": "Free open-source skill repository.",
+    "asOf": "2026-12-16",
+    "link": "https://web.dev/",
+    "kind": "core"
+  },
+  {
+    "id": "fastapi-stack",
+    "name": "FastAPI, Uvicorn, SQLite, pytest and httpx",
+    "purpose": "Web backend, local database and automated API tests.",
+    "topics": [
+      "how-web-apps-work",
+      "testing-and-ci"
+    ],
+    "freeTier": "Free open-source Python packages (pinned in requirements.txt).",
+    "asOf": "2026-12-16",
+    "link": "https://fastapi.tiangolo.com/",
+    "kind": "core"
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "purpose": "Continuous integration running pytest tests and promptfoo evals on every push and PR.",
+    "topics": [
+      "testing-and-ci",
+      "evals"
+    ],
+    "freeTier": "Free for public repositories and generous monthly minutes for private repos.",
+    "asOf": "2026-12-16",
+    "link": "https://docs.github.com/en/actions",
+    "kind": "core"
+  },
+  {
+    "id": "groq",
+    "name": "Groq (gpt-oss-20b, gpt-oss-120b, whisper-large-v3-turbo)",
+    "purpose": "Fast hosted LLMs and speech-to-text transcription.",
+    "topics": [
+      "llms-from-code",
+      "rag",
+      "ai-ux"
+    ],
+    "freeTier": "Free plan with no card; roughly 1,000 requests and 200,000 tokens per day per model (check your console limits page).",
+    "asOf": "2026-12-16",
+    "link": "https://console.groq.com/docs/rate-limits",
+    "kind": "core"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama (llama3.2:3b, qwen3.5:4b, gemma4:e2b)",
+    "purpose": "Runs open AI models locally on your laptop with no internet and no key.",
+    "topics": [
+      "setup",
+      "llms-from-code"
+    ],
+    "freeTier": "Free and open source; requires about 13 GB disk space for all three models.",
+    "asOf": "2026-12-16",
+    "link": "https://ollama.com/download",
+    "kind": "core"
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain 1.x, langchain-groq and langchain-ollama",
+    "purpose": "Unified interface for calling local and hosted models and structured output.",
+    "topics": [
+      "llms-from-code",
+      "rag",
+      "agents-and-tools"
+    ],
+    "freeTier": "Free open-source Python libraries (pinned to langchain==1.7.0).",
+    "asOf": "2026-12-16",
+    "link": "https://docs.langchain.com/oss/python/langchain/overview",
+    "kind": "core"
+  },
+  {
+    "id": "chromadb",
+    "name": "ChromaDB with all-MiniLM-L6-v2",
+    "purpose": "Local vector store and built-in embedding model for RAG.",
+    "topics": [
+      "rag"
+    ],
+    "freeTier": "Free open-source library (pinned to chromadb==1.5.9, tokenizers==0.23.3).",
+    "asOf": "2026-12-16",
+    "link": "https://docs.trychroma.com/",
+    "kind": "core"
+  },
+  {
+    "id": "langgraph-mcp",
+    "name": "LangGraph, MCP Python SDK and langchain-mcp-adapters",
+    "purpose": "Agent execution loop, FastMCP tool server and client adapters.",
+    "topics": [
+      "agents-and-tools",
+      "mcp-and-safety"
+    ],
+    "freeTier": "Free open-source libraries (langgraph==1.3.3, mcp==1.30.0).",
+    "asOf": "2026-12-16",
+    "link": "https://modelcontextprotocol.io/",
+    "kind": "core"
+  },
+  {
+    "id": "mcp-inspector",
+    "name": "MCP Inspector",
+    "purpose": "Browser tool to test an MCP server directly without an LLM.",
+    "topics": [
+      "mcp-and-safety"
+    ],
+    "freeTier": "Free via npx @modelcontextprotocol/inspector.",
+    "asOf": "2026-12-16",
+    "link": "https://modelcontextprotocol.io/docs/tools/inspector",
+    "kind": "core"
+  },
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio and Gemini (gemini-3.8-flash)",
+    "purpose": "Backup LLM provider when Groq returns HTTP 429.",
+    "topics": [
+      "rate-limits-and-fallbacks"
+    ],
+    "freeTier": "Free API tier with no credit card; tight daily limits on Flash models.",
+    "asOf": "2026-12-16",
+    "link": "https://aistudio.google.com/apikey",
+    "kind": "core"
+  },
+  {
+    "id": "promptfoo",
+    "name": "promptfoo",
+    "purpose": "Automated LLM evals using plain-text checks locally and in CI.",
+    "topics": [
+      "evals"
+    ],
+    "freeTier": "Free open-source CLI via npx promptfoo.",
+    "asOf": "2026-12-16",
+    "link": "https://www.promptfoo.dev/docs/intro/",
+    "kind": "core"
+  },
+  {
+    "id": "render",
+    "name": "Render (Free Web Service)",
+    "purpose": "Hosts the FastAPI app at a public HTTPS URL.",
+    "topics": [
+      "deployment"
+    ],
+    "freeTier": "750 free hours/month per workspace, 512 MB RAM, spins down after 15 min idle, ephemeral disk.",
+    "asOf": "2026-12-16",
+    "link": "https://render.com/docs/free",
+    "kind": "core"
+  },
+  {
+    "id": "sentence-transformers",
+    "name": "sentence-transformers",
+    "purpose": "Optional alternative local embedding library (laptop only).",
+    "topics": [
+      "rag"
+    ],
+    "freeTier": "Free open-source Python library; large download, not needed on Render free tier.",
+    "asOf": "2026-12-16",
+    "link": "https://sbert.net/",
+    "kind": "bonus"
+  },
+  {
+    "id": "bonus-ecosystem",
+    "name": "GitHub Spec Kit, Langfuse, Learn Git Branching, React + Vite",
+    "purpose": "Go-further tools for spec automation, observability, Git practice and frontend frameworks.",
+    "topics": [
+      "git-and-github",
+      "requirements-and-specs",
+      "evals",
+      "ui-quality"
+    ],
+    "freeTier": "Free open-source tools or free hobby tiers.",
+    "asOf": "2026-12-16",
+    "link": "https://learngitbranching.js.org/",
+    "kind": "bonus"
+  }
+]

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Tools &middot; AI-Native Engineer</title>
+  <meta name="description" content="Core and bonus tools for the AI-Native Engineer course with free-tier details checked 16 Dec 2026.">
+  <script src="../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/diagrams.css">
+</head>
+<body id="top" data-root="../">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- layout:header:start -->
+  <!-- layout:header:end -->
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+  <div class="site-shell">
+    <!-- layout:sidebar:start -->
+    <!-- layout:sidebar:end -->
+
+    <main id="main" class="site-main" tabindex="-1">
+      <header class="page-header">
+  <div class="page-header-meta">
+    <span class="badge badge-yellow">Reference</span>
+    <span class="badge badge-blue">Checked 16 Dec 2026</span>
+  </div>
+  <h1>Tools</h1>
+  <p class="page-goal">Every tool used in the course, what it does, its free-tier limits as of 16 December 2026, and where you use it.</p>
+</header>
+
+<section id="core-tools" data-group="learn" data-keywords="core tools git python fastapi langchain chromadb groq ollama gemini render promptfoo">
+  <h2>Core course tools</h2>
+  <p>These tools are required for Labs 1 to 6 and the capstone.</p>
+  <div class="card-grid">
+<article class="card" id="tool-git-github">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Git, GitHub and GitHub CLI</h3>
+  <p class="card-body">Version control, teamwork, pull requests and sign-in.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free public and private repositories on GitHub; Git and GitHub CLI are open source.</p>
+  <div class="card-footer"><a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/git-and-github/">git and github</a></div>
+</article>
+<article class="card" id="tool-github-education">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">GitHub Education (Student Developer Pack)</h3>
+  <p class="card-body">Free GitHub Copilot and student developer benefits.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free for verified students using a college email and ID card.</p>
+  <div class="card-footer"><a href="https://education.github.com/pack" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../setup/">setup</a> <a class="badge badge-blue" href="../topics/context-and-skills/">context and skills</a></div>
+</article>
+<article class="card" id="tool-vscode">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Visual Studio Code</h3>
+  <p class="card-body">Primary code editor with Python extension and terminal.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free desktop editor from Microsoft.</p>
+  <div class="card-footer"><a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../setup/">setup</a></div>
+</article>
+<article class="card" id="tool-python">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Python 3.12 / 3.13 (3.11+), venv and pip</h3>
+  <p class="card-body">Backend programming language, virtual environments and packages.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free and open source.</p>
+  <div class="card-footer"><a href="https://www.python.org/downloads/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/secrets/">secrets</a> <a class="badge badge-blue" href="../topics/how-web-apps-work/">how web apps work</a></div>
+</article>
+<article class="card" id="tool-nodejs">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Node.js LTS (v22+), npm and npx</h3>
+  <p class="card-body">Runs MCP Inspector and promptfoo evals without global installs.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free and open source.</p>
+  <div class="card-footer"><a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/mcp-and-safety/">mcp and safety</a> <a class="badge badge-blue" href="../topics/evals/">evals</a></div>
+</article>
+<article class="card" id="tool-free-chats">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">ChatGPT, Gemini and Claude (browser chats)</h3>
+  <p class="card-body">Drafting prototypes, SPEC/DESIGN/TASKS and route B for every build step.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free web tiers with daily or rolling message limits; switch between them if one hits a limit.</p>
+  <div class="card-footer"><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/requirements-and-specs/">requirements and specs</a> <a class="badge badge-blue" href="../topics/context-and-skills/">context and skills</a></div>
+</article>
+<article class="card" id="tool-stitch">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Google Stitch</h3>
+  <p class="card-body">Quick UI mockups from text prompts for the throwaway prototype.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free with a daily credit allowance resetting every 24 hours; sign in with Google.</p>
+  <div class="card-footer"><a href="https://stitch.withgoogle.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/requirements-and-specs/">requirements and specs</a></div>
+</article>
+<article class="card" id="tool-antigravity">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Google Antigravity</h3>
+  <p class="card-body">Main AI coding agent IDE (route A) from Day 3 onward.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free plan with a weekly quota using Gemini models; sign in with a personal Google account.</p>
+  <div class="card-footer"><a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/context-and-skills/">context and skills</a> <a class="badge badge-blue" href="../topics/ui-quality/">ui quality</a></div>
+</article>
+<article class="card" id="tool-copilot">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">GitHub Copilot (Agent mode) in VS Code</h3>
+  <p class="card-body">Optional second AI coding agent inside VS Code.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free via GitHub Student Developer Pack or limited free plan.</p>
+  <div class="card-footer"><a href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/context-and-skills/">context and skills</a></div>
+</article>
+<article class="card" id="tool-modern-web-guidance">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Modern Web Guidance skill pack</h3>
+  <p class="card-body">Published skill pack for current HTML, CSS and browser API practices.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source skill repository.</p>
+  <div class="card-footer"><a href="https://web.dev/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/context-and-skills/">context and skills</a> <a class="badge badge-blue" href="../topics/ui-quality/">ui quality</a></div>
+</article>
+<article class="card" id="tool-fastapi-stack">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">FastAPI, Uvicorn, SQLite, pytest and httpx</h3>
+  <p class="card-body">Web backend, local database and automated API tests.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source Python packages (pinned in requirements.txt).</p>
+  <div class="card-footer"><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/how-web-apps-work/">how web apps work</a> <a class="badge badge-blue" href="../topics/testing-and-ci/">testing and ci</a></div>
+</article>
+<article class="card" id="tool-github-actions">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">GitHub Actions</h3>
+  <p class="card-body">Continuous integration running pytest tests and promptfoo evals on every push and PR.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free for public repositories and generous monthly minutes for private repos.</p>
+  <div class="card-footer"><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/testing-and-ci/">testing and ci</a> <a class="badge badge-blue" href="../topics/evals/">evals</a></div>
+</article>
+<article class="card" id="tool-groq">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Groq (gpt-oss-20b, gpt-oss-120b, whisper-large-v3-turbo)</h3>
+  <p class="card-body">Fast hosted LLMs and speech-to-text transcription.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free plan with no card; roughly 1,000 requests and 200,000 tokens per day per model (check your console limits page).</p>
+  <div class="card-footer"><a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/llms-from-code/">llms from code</a> <a class="badge badge-blue" href="../topics/rag/">rag</a> <a class="badge badge-blue" href="../topics/ai-ux/">ai ux</a></div>
+</article>
+<article class="card" id="tool-ollama">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Ollama (llama3.2:3b, qwen3.5:4b, gemma4:e2b)</h3>
+  <p class="card-body">Runs open AI models locally on your laptop with no internet and no key.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free and open source; requires about 13 GB disk space for all three models.</p>
+  <div class="card-footer"><a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../setup/">setup</a> <a class="badge badge-blue" href="../topics/llms-from-code/">llms from code</a></div>
+</article>
+<article class="card" id="tool-langchain">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">LangChain 1.x, langchain-groq and langchain-ollama</h3>
+  <p class="card-body">Unified interface for calling local and hosted models and structured output.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source Python libraries (pinned to langchain==1.7.0).</p>
+  <div class="card-footer"><a href="https://docs.langchain.com/oss/python/langchain/overview" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/llms-from-code/">llms from code</a> <a class="badge badge-blue" href="../topics/rag/">rag</a> <a class="badge badge-blue" href="../topics/agents-and-tools/">agents and tools</a></div>
+</article>
+<article class="card" id="tool-chromadb">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">ChromaDB with all-MiniLM-L6-v2</h3>
+  <p class="card-body">Local vector store and built-in embedding model for RAG.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source library (pinned to chromadb==1.5.9, tokenizers==0.23.3).</p>
+  <div class="card-footer"><a href="https://docs.trychroma.com/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/rag/">rag</a></div>
+</article>
+<article class="card" id="tool-langgraph-mcp">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">LangGraph, MCP Python SDK and langchain-mcp-adapters</h3>
+  <p class="card-body">Agent execution loop, FastMCP tool server and client adapters.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source libraries (langgraph==1.3.3, mcp==1.30.0).</p>
+  <div class="card-footer"><a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/agents-and-tools/">agents and tools</a> <a class="badge badge-blue" href="../topics/mcp-and-safety/">mcp and safety</a></div>
+</article>
+<article class="card" id="tool-mcp-inspector">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">MCP Inspector</h3>
+  <p class="card-body">Browser tool to test an MCP server directly without an LLM.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free via npx @modelcontextprotocol/inspector.</p>
+  <div class="card-footer"><a href="https://modelcontextprotocol.io/docs/tools/inspector" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/mcp-and-safety/">mcp and safety</a></div>
+</article>
+<article class="card" id="tool-google-ai-studio">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Google AI Studio and Gemini (gemini-3.8-flash)</h3>
+  <p class="card-body">Backup LLM provider when Groq returns HTTP 429.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free API tier with no credit card; tight daily limits on Flash models.</p>
+  <div class="card-footer"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/rate-limits-and-fallbacks/">rate limits and fallbacks</a></div>
+</article>
+<article class="card" id="tool-promptfoo">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">promptfoo</h3>
+  <p class="card-body">Automated LLM evals using plain-text checks locally and in CI.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source CLI via npx promptfoo.</p>
+  <div class="card-footer"><a href="https://www.promptfoo.dev/docs/intro/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/evals/">evals</a></div>
+</article>
+<article class="card" id="tool-render">
+  <div class="card-tags"><span class="badge badge-yellow">Core</span></div>
+  <h3 class="card-title">Render (Free Web Service)</h3>
+  <p class="card-body">Hosts the FastAPI app at a public HTTPS URL.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> 750 free hours/month per workspace, 512 MB RAM, spins down after 15 min idle, ephemeral disk.</p>
+  <div class="card-footer"><a href="https://render.com/docs/free" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/deployment/">deployment</a></div>
+</article>
+</div>
+</section>
+
+<section id="bonus-tools" data-group="learn" data-keywords="bonus optional tools langfuse spec kit vite react sentence-transformers">
+  <h2>Optional and go-further tools</h2>
+  <p>You do not need these to pass the course. Explore them in <strong>Go further</strong> challenges once your core app is working.</p>
+  <div class="card-grid">
+<article class="card" id="tool-sentence-transformers">
+  <div class="card-tags"><span class="badge badge-pink">Bonus</span></div>
+  <h3 class="card-title">sentence-transformers</h3>
+  <p class="card-body">Optional alternative local embedding library (laptop only).</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source Python library; large download, not needed on Render free tier.</p>
+  <div class="card-footer"><a href="https://sbert.net/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/rag/">rag</a></div>
+</article>
+<article class="card" id="tool-bonus-ecosystem">
+  <div class="card-tags"><span class="badge badge-pink">Bonus</span></div>
+  <h3 class="card-title">GitHub Spec Kit, Langfuse, Learn Git Branching, React + Vite</h3>
+  <p class="card-body">Go-further tools for spec automation, observability, Git practice and frontend frameworks.</p>
+  <p><strong>Free tier (checked 2026-12-16):</strong> Free open-source tools or free hobby tiers.</p>
+  <div class="card-footer"><a href="https://learngitbranching.js.org/" target="_blank" rel="noopener noreferrer">Official docs</a> <a class="badge badge-blue" href="../topics/git-and-github/">git and github</a> <a class="badge badge-blue" href="../topics/requirements-and-specs/">requirements and specs</a> <a class="badge badge-blue" href="../topics/evals/">evals</a> <a class="badge badge-blue" href="../topics/ui-quality/">ui quality</a></div>
+</article>
+</div>
+</section>
+      <!-- layout:prevnext:start -->
+      <!-- layout:prevnext:end -->
+    </main>
+    <aside class="on-this-page" aria-label="On this page"></aside>
+  </div>
+
+  <div class="floating-controls">
+    <button type="button" class="btn btn-sm mobile-toc-btn" data-mobile-toc-toggle aria-expanded="false">On this page</button>
+    <button type="button" class="btn btn-sm" data-back-to-top aria-label="Back to top">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-up"></use></svg>
+      <span>Top</span>
+    </button>
+  </div>
+
+  <!-- layout:footer:start -->
+  <!-- layout:footer:end -->
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

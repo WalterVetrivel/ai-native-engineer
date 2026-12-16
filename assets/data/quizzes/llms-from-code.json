@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Why is LangChain's `init_chat_model` compared to a travel adapter?",
+    "options": [
+      "It lets you swap providers (Ollama vs Groq) by changing one model string instead of rewriting your code",
+      "It makes internet downloads faster",
+      "It stores API keys in HTML",
+      "It trains new neural networks"
+    ],
+    "answer": 0,
+    "explanation": "Switching from 'ollama:llama3.2:3b' to 'groq:openai/gpt-oss-20b' is a single-line change."
+  },
+  {
+    "question": "When should you prefer a local Ollama model over a hosted Groq model?",
+    "options": [
+      "When data privacy matters and text must never leave the machine, or when offline",
+      "When you need the fastest possible response for 30 simultaneous users",
+      "When deploying to Render's 512 MB free tier",
+      "When you want to use Whisper API"
+    ],
+    "answer": 0,
+    "explanation": "Local models keep sensitive data on-device and work offline, while hosted models win on speed and server memory."
+  },
+  {
+    "question": "What effect does setting temperature=0.2 have on an LLM?",
+    "options": [
+      "Produces more predictable, consistent answers suited for a helpdesk",
+      "Makes the model run 10 times faster",
+      "Increases randomness and creative surprises",
+      "Prevents HTTP 429 errors"
+    ],
+    "answer": 0,
+    "explanation": "Low temperature narrows token sampling so factual answers stay consistent."
+  },
+  {
+    "question": "Why do we use Pydantic with structured output?",
+    "options": [
+      "To get validated, typed fields (such as student_name and missing_fields) instead of messy free text",
+      "To style HTML buttons",
+      "To speed up Git commits",
+      "To compress audio files"
+    ],
+    "answer": 0,
+    "explanation": "Structured output guarantees your backend receives reliable fields it can check and save."
+  }
+]

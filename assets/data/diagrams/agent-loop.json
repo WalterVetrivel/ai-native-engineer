@@ -1,0 +1,36 @@
+{
+  "title": "LangGraph Agent Loop & Human-in-the-Loop",
+  "hint": "Step through how create_agent decides, pauses for approval, and executes an MCP tool.",
+  "parts": [
+    {
+      "id": "input",
+      "label": "1. User message + AGENT_PROMPT",
+      "detail": "The student types 'I need a bonafide for my passport'. LangGraph appends it to conversation state under thread_id.",
+      "example": "State holds messages list and checkpointer snapshot."
+    },
+    {
+      "id": "model",
+      "label": "2. Model Node (Groq)",
+      "detail": "The model reads AGENT_PROMPT and tool descriptions. If fields are missing, it asks one question at a time.",
+      "example": "Once all 4 fields are known, it emits tool_call submit_certificate_request."
+    },
+    {
+      "id": "interrupt",
+      "label": "3. PAUSE (interrupt_on)",
+      "detail": "HumanInTheLoopMiddleware pauses before submit_certificate_request runs. The browser shows the Review Dialog.",
+      "example": "Go back cancels with zero database writes; Confirm resumes thread_id."
+    },
+    {
+      "id": "mcp",
+      "label": "4. Tools Node (helpdesk_mcp.py)",
+      "detail": "Only after approval, the MCP client sends the arguments over stdio to helpdesk_mcp.py, which validates and writes to SQLite.",
+      "example": "Returns 'Submitted. Your request ID is 5.'"
+    },
+    {
+      "id": "final",
+      "label": "5. Final Reply",
+      "detail": "The model reads the tool result and writes a clear confirmation to the student.",
+      "example": "Read-only tools (search_documents, get_request_status) skip the pause."
+    }
+  ]
+}

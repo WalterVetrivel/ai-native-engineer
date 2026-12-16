@@ -1,0 +1,46 @@
+[
+  {
+    "question": "In the restaurant analogy, which part of a web app acts as the waiter taking orders and checking them?",
+    "options": [
+      "FastAPI backend routes",
+      "SQLite database",
+      "CSS stylesheet",
+      "The student's browser"
+    ],
+    "answer": 0,
+    "explanation": "Routes receive HTTP requests from the browser, validate inputs, pass work to logic/database, and return JSON responses."
+  },
+  {
+    "question": "Which HTTP status code does FastAPI return when a POST request is missing a required field?",
+    "options": [
+      "422 Unprocessable Entity",
+      "200 OK",
+      "201 Created",
+      "404 Not Found"
+    ],
+    "answer": 0,
+    "explanation": "FastAPI uses Pydantic validation and automatically returns 422 with details of the invalid or missing fields."
+  },
+  {
+    "question": "Where does the Groq API key live in our architecture?",
+    "options": [
+      "Only in the backend environment, never in browser JavaScript",
+      "Inside static/app.js so the browser can call Groq directly",
+      "In index.html meta tags",
+      "In the SQLite requests table"
+    ],
+    "answer": 0,
+    "explanation": "Any secret placed in frontend HTML/JS is visible to every visitor; all LLM calls go through the FastAPI backend."
+  },
+  {
+    "question": "Why is a single monolith (FastAPI + SQLite + static HTML/JS) the right choice for the capstone?",
+    "options": [
+      "It is simple to develop, test, debug and deploy as one free Render service",
+      "Microservices cannot use Python",
+      "SQLite only works in browsers",
+      "FastAPI cannot serve JSON"
+    ],
+    "answer": 0,
+    "explanation": "At campus-app scale, a clean layered monolith avoids distributed-system complexity."
+  }
+]

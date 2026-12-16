@@ -1,0 +1,54 @@
+{
+  "title": "The AI-first, not AI-only loop",
+  "hint": "Click or press Enter on any step in the loop to inspect it.",
+  "parts": [
+    {
+      "id": "specify",
+      "label": "1. Specify",
+      "detail": "Write down what the software must do and what is out of scope before asking an AI to code.",
+      "example": "Writing SPEC.md with Given/When/Then acceptance criteria for the bonafide request form.",
+      "link": "topics/requirements-and-specs/",
+      "linkLabel": "Read Requirements & Specs"
+    },
+    {
+      "id": "context",
+      "label": "2. Give context",
+      "detail": "Hand the agent only the files it needs: AGENTS.md, SPEC.md, DESIGN.md and the relevant SKILL.md.",
+      "example": "Pointing Antigravity at TASKS.md task T3 and helpdesk-conventions/SKILL.md.",
+      "link": "topics/context-and-skills/",
+      "linkLabel": "Read Context & Skills"
+    },
+    {
+      "id": "generate",
+      "label": "3. Generate",
+      "detail": "Ask for one small task at a time so the diff stays short and easy to inspect.",
+      "example": "Implementing POST /api/requests in app/office.py only.",
+      "link": "topics/context-and-skills/",
+      "linkLabel": "See Three Routes"
+    },
+    {
+      "id": "review",
+      "label": "4. Review",
+      "detail": "Read every changed line with git diff. Reject unrequested edits, hardcoded keys or AI slop.",
+      "example": "Spotting that the agent asked for Aadhaar number even though SPEC.md forbade it.",
+      "link": "topics/git-and-github/",
+      "linkLabel": "Read Git & GitHub"
+    },
+    {
+      "id": "verify",
+      "label": "5. Verify",
+      "detail": "Run the app, test with keyboard, run pytest and promptfoo evals, and check CI.",
+      "example": "Running pytest -q and confirming 422 on missing register number.",
+      "link": "topics/testing-and-ci/",
+      "linkLabel": "Read Testing & CI"
+    },
+    {
+      "id": "commit",
+      "label": "6. Commit",
+      "detail": "Save each working step with a clear commit message so you can always revert safely.",
+      "example": "git commit -m 'T3: add POST /api/requests validation'",
+      "link": "topics/git-and-github/",
+      "linkLabel": "Read Git Safety Net"
+    }
+  ]
+}

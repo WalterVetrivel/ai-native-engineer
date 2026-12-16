@@ -1,0 +1,3417 @@
+{
+  "version": 1,
+  "generated": "2026-12-16",
+  "docs": [
+    {
+      "id": 0,
+      "kind": "page",
+      "title": "Capstone &middot; AI-Native Engineer",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/",
+      "keywords": "",
+      "text": "Capstone project requirements, team workflow, worked example, 100% grading rubric and pre-demo checklist."
+    },
+    {
+      "id": 1,
+      "kind": "section",
+      "title": "Teams and workflow",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/#teams",
+      "keywords": "teams group size roles git collaboration",
+      "text": "Form a team of 2 to 4 students . Create one shared GitHub repository and protect main so every feature arrives through a branch, pull request and green CI run. Every teammate commits under their own G"
+    },
+    {
+      "id": 2,
+      "kind": "section",
+      "title": "Seven project requirements",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/#requirements",
+      "keywords": "capstone requirements checklist features",
+      "text": "Written spec, design and tasks in the repository ( Requirements, prototypes and specs ). Accessible, clean web UI that passes keyboard navigation and 4.5:1 contrast checks ( UI quality and accessibili"
+    },
+    {
+      "id": 3,
+      "kind": "section",
+      "title": "Worked example and alternative ideas",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/#worked-example",
+      "keywords": "campus helpdesk worked example ideas",
+      "text": "The course worked example is the KIOT Campus Helpdesk ( campus_assistant_demo ). You may build a fresh version for another real campus or community domain: Placement Prep Assistant RAG over verified c"
+    },
+    {
+      "id": 4,
+      "kind": "section",
+      "title": "Assessment rubric (100%)",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/#rubric",
+      "keywords": "rubric grading marks assessment 100 percent",
+      "text": "Criterion Weight What strong work looks like Matches the spec 20% SPEC.md , DESIGN.md and TASKS.md are clear, realistic and match the shipped app. AI features work 25% RAG cites real files, refuses ou"
+    },
+    {
+      "id": 5,
+      "kind": "section",
+      "title": "Presenting your project",
+      "page": "Capstone &middot; AI-Native Engineer",
+      "url": "capstone/#presenting",
+      "keywords": "demo presentation checklist live url",
+      "text": "Open your Render URL 2 minutes before your turn so the free web service wakes up from its cold start. Keep a 60-second screen recording on your laptop only as a backup if classroom Wi-Fi drops. Pre-de"
+    },
+    {
+      "id": 6,
+      "kind": "page",
+      "title": "Glossary &middot; AI-Native Engineer",
+      "page": "Glossary &middot; AI-Native Engineer",
+      "url": "glossary/",
+      "keywords": "",
+      "text": "Plain-English glossary of all 93 technical terms in the AI-Native Engineer course."
+    },
+    {
+      "id": 7,
+      "kind": "section",
+      "title": "All glossary terms",
+      "page": "Glossary &middot; AI-Native Engineer",
+      "url": "glossary/#terms",
+      "keywords": "glossary definitions terms vocabulary",
+      "text": ".env A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub. A local file holding secret API keys and tokens. Always listed in .gitignore so it never r"
+    },
+    {
+      "id": 8,
+      "kind": "page",
+      "title": "Home &middot; AI-Native Engineer",
+      "page": "Home &middot; AI-Native Engineer",
+      "url": "",
+      "keywords": "",
+      "text": "Companion website for From Prompt to Production: Becoming an AI-Native Engineer at Knowledge Institute of Technology (Autonomous), Salem."
+    },
+    {
+      "id": 9,
+      "kind": "section",
+      "title": "Course outcomes",
+      "page": "Home &middot; AI-Native Engineer",
+      "url": "#outcomes",
+      "keywords": "course outcomes syllabus objectives CO1 CO2 CO3 CO4 CO5",
+      "text": "Every topic page, lab manual and capstone requirement maps directly to these five course outcomes. CO1 Collaborate through Git and GitHub and manage AI-assisted code changes safely. ai native engineer"
+    },
+    {
+      "id": 10,
+      "kind": "section",
+      "title": "How the course is organised",
+      "page": "Home &middot; AI-Native Engineer",
+      "url": "#topic-map",
+      "keywords": "topics curriculum roadmap sections overview",
+      "text": "Work through the 18 topics in three stages. First learn the engineering workflow for AI-assisted coding, then build real AI features in Python and FastAPI, and finish by deploying, testing and securin"
+    },
+    {
+      "id": 11,
+      "kind": "section",
+      "title": "What you will build",
+      "page": "Home &middot; AI-Native Engineer",
+      "url": "#capstone-overview",
+      "keywords": "capstone project worked example campus helpdesk demo",
+      "text": "By the end of the course, your team of two to four students will ship a live AI-powered web application. Throughout the site, the worked example is the KIOT Campus Helpdesk ( campus_assistant_demo on "
+    },
+    {
+      "id": 12,
+      "kind": "page",
+      "title": "Lab map &middot; AI-Native Engineer",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/",
+      "keywords": "",
+      "text": "Complete map from Labs 1 to 6 to companion topic pages, worked-example tags and Done when checklists."
+    },
+    {
+      "id": 13,
+      "kind": "section",
+      "title": "Lab 1: Setup, Git and GitHub Basics",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-1",
+      "keywords": "lab 1 day-1 Setup, Git and GitHub Basics",
+      "text": "Worked example checkpoint tag: day-1 ( Browse tag on GitHub ) Part Activity Companion page Part 0 Accounts you will need this week Open guide Part 1 Install the tools (Git, VS Code, Python, GitHub CLI"
+    },
+    {
+      "id": 14,
+      "kind": "section",
+      "title": "Lab 2: Prototyping, Requirements and Specs",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-2",
+      "keywords": "lab 2 day-2 Prototyping, Requirements and Specs",
+      "text": "Worked example checkpoint tag: day-2 ( Browse tag on GitHub ) Part Activity Companion page Part 1 Build a throwaway prototype (Stitch, chat HTML, or paper) Open guide Part 2 Test the prototype on a re"
+    },
+    {
+      "id": 15,
+      "kind": "section",
+      "title": "Lab 3: Building the Web App with AI Coding Agents",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-3",
+      "keywords": "lab 3 day-3 Building the Web App with AI Coding Agents",
+      "text": "Worked example checkpoint tag: day-3 ( Browse tag on GitHub ) Part Activity Companion page Part 1 Set up the project folders and Day 3 libraries Open guide Part 2 Give the agent its context (AGENTS.md"
+    },
+    {
+      "id": 16,
+      "kind": "section",
+      "title": "Lab 4: Adding an LLM, RAG and Voice",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-4",
+      "keywords": "lab 4 day-4 Adding an LLM, RAG and Voice",
+      "text": "Worked example checkpoint tag: day-4 ( Browse tag on GitHub ) Part Activity Companion page Part 1 Install Day 4 libraries (LangChain, ChromaDB) Open guide Part 2 Local vs hosted models (scripts/compar"
+    },
+    {
+      "id": 17,
+      "kind": "section",
+      "title": "Lab 5: Agents, Tools and MCP",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-5",
+      "keywords": "lab 5 day-5 Agents, Tools and MCP",
+      "text": "Worked example checkpoint tag: day-5 ( Browse tag on GitHub ) Part Activity Companion page Part 1 Set up Day 5 libraries (langgraph, mcp, langchain-mcp-adapters) Open guide Part 2 Tools and tool calli"
+    },
+    {
+      "id": 18,
+      "kind": "section",
+      "title": "Lab 6: Production Readiness and Deployment",
+      "page": "Lab map &middot; AI-Native Engineer",
+      "url": "labs/#lab-6",
+      "keywords": "lab 6 day-6 Production Readiness and Deployment",
+      "text": "Worked example checkpoint tag: day-6 ( Browse tag on GitHub ) Part Activity Companion page Part 1 Accounts and keys (Gemini API key, Render, staff token) Open guide Part 2 Rate limits and a backup mod"
+    },
+    {
+      "id": 19,
+      "kind": "page",
+      "title": "Playground &middot; AI-Native Engineer",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/",
+      "keywords": "",
+      "text": "Seven interactive browser-side simulators for Git, WCAG contrast, system prompts, RAG chunking, embeddings, tokens and rate-limit fallbacks."
+    },
+    {
+      "id": 20,
+      "kind": "section",
+      "title": "Git branching visualiser",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-git",
+      "keywords": "git branch commit merge conflict simulator",
+      "text": "Practise creating feature branches, committing changes, merging pull requests and resolving conflicts. Used in Git and GitHub . Git Branching Visualiser Simulated Create branch Commit change Merge PR "
+    },
+    {
+      "id": 21,
+      "kind": "section",
+      "title": "WCAG contrast checker",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-contrast",
+      "keywords": "wcag contrast ratio accessibility colour picker",
+      "text": "Test text and background colour pairs against the WCAG 2.2 AA 4.5:1 ratio. Used in UI quality and accessibility . Contrast Checker Simulated Text colour Background colour Brutalist paper Brutalist pin"
+    },
+    {
+      "id": 22,
+      "kind": "section",
+      "title": "System prompt 5-part workbench",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-prompt",
+      "keywords": "system prompt role scope rules style safety workbench",
+      "text": "Toggle the five sections of a production system prompt to see how missing rules cause hallucinations or prompt injection. Used in System prompts . System Prompt 5-Part Workbench Simulated 1. Role 2. S"
+    },
+    {
+      "id": 23,
+      "kind": "section",
+      "title": "Chunking playground",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-chunking",
+      "keywords": "rag chunk size overlap splitter",
+      "text": "Adjust chunk size and overlap to see how a campus policy document splits before indexing. Used in RAG . Chunking Playground Simulated Chunk size: 220 chars Chunk overlap: 40 chars Course default in La"
+    },
+    {
+      "id": 24,
+      "kind": "section",
+      "title": "Embedding similarity explorer",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-similarity",
+      "keywords": "embeddings vector cosine similarity keyword trap",
+      "text": "Compare how vector search finds relevant chunks even when the user uses different words from the document. Used in RAG . Embedding Similarity Explorer Simulated How much does a bonafide certificate co"
+    },
+    {
+      "id": 25,
+      "kind": "section",
+      "title": "Token budget calculator",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-tokens",
+      "keywords": "tokens context window budget calculator",
+      "text": "Estimate how many input and output tokens one RAG chat turn uses. Used in LLMs from code and RAG . Token Budget Calculator Simulated Retrieved chunks (k): 4 Chunk size: 800 chars System prompt: 250 to"
+    },
+    {
+      "id": 26,
+      "kind": "section",
+      "title": "Rate limit and fallback simulator",
+      "page": "Playground &middot; AI-Native Engineer",
+      "url": "playground/#pg-ratelimit",
+      "keywords": "429 rate limit fallback gemini backoff simulator",
+      "text": "Fire requests until the primary Groq bucket hits HTTP 429 and watch automatic Gemini fallback keep the app alive. Used in Rate limits and fallbacks . Rate Limit and Fallback Simulator Simulated Send r"
+    },
+    {
+      "id": 27,
+      "kind": "page",
+      "title": "Resources &middot; AI-Native Engineer",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/",
+      "keywords": "",
+      "text": "Curated official documentation and guides for Git, FastAPI, LangChain, ChromaDB, MCP, Promptfoo and Render."
+    },
+    {
+      "id": 28,
+      "kind": "section",
+      "title": "Git And Github",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#git-and-github",
+      "keywords": "resources docs reading git and github",
+      "text": "Learn Git Branching (interactive sandbox) Visual practice for commits, branches, merges and rebases in the browser. (Learn Git Branching) beginner GitHub Docs: About pull requests Clear reference on p"
+    },
+    {
+      "id": 29,
+      "kind": "section",
+      "title": "How Web Apps Work",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#how-web-apps-work",
+      "keywords": "resources docs reading how web apps work",
+      "text": "roadmap.sh: Full Stack Developer Roadmap See how FastAPI + SQLite compares with MERN, Django, Next.js and Spring Boot. (roadmap.sh) intermediate FastAPI Official Tutorial Step-by-step guide to routes,"
+    },
+    {
+      "id": 30,
+      "kind": "section",
+      "title": "Ui Quality",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#ui-quality",
+      "keywords": "resources docs reading ui quality",
+      "text": "web.dev: Learn Accessibility Practical guide to keyboard navigation, contrast and semantic HTML. (Google web.dev) beginner WebAIM Contrast Checker Verify WCAG 2.2 AA 4.5:1 text contrast on any colour "
+    },
+    {
+      "id": 31,
+      "kind": "section",
+      "title": "Testing And Ci",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#testing-and-ci",
+      "keywords": "resources docs reading testing and ci",
+      "text": "pytest Getting Started Official introduction to writing assertions and fixtures in Python. (pytest) beginner"
+    },
+    {
+      "id": 32,
+      "kind": "section",
+      "title": "Llms From Code",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#llms-from-code",
+      "keywords": "resources docs reading llms from code",
+      "text": "LangChain Python Overview (v1.x) Always check current v1.x imports here so coding agents do not write outdated code. (LangChain Docs) intermediate"
+    },
+    {
+      "id": 33,
+      "kind": "section",
+      "title": "Rate Limits And Fallbacks",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#rate-limits-and-fallbacks",
+      "keywords": "resources docs reading rate limits and fallbacks",
+      "text": "Groq Rate Limits Documentation Current free-plan RPM, RPD, TPM and TPD limits per model. (Groq) beginner"
+    },
+    {
+      "id": 34,
+      "kind": "section",
+      "title": "Rag",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#rag",
+      "keywords": "resources docs reading rag",
+      "text": "ChromaDB Getting Started How collections, embeddings and similarity queries work in ChromaDB. (Chroma) beginner"
+    },
+    {
+      "id": 35,
+      "kind": "section",
+      "title": "Mcp And Safety",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#mcp-and-safety",
+      "keywords": "resources docs reading mcp and safety",
+      "text": "Model Context Protocol (MCP) Introduction Official specification explaining hosts, clients, servers and stdio transport. (MCP) intermediate"
+    },
+    {
+      "id": 36,
+      "kind": "section",
+      "title": "Security",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#security",
+      "keywords": "resources docs reading security",
+      "text": "OWASP Top 10 for LLM Applications Industry catalogue of prompt injection, sensitive data leaks and excessive agency. (OWASP) advanced"
+    },
+    {
+      "id": 37,
+      "kind": "section",
+      "title": "Evals",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#evals",
+      "keywords": "resources docs reading evals",
+      "text": "promptfoo Getting Started Reference for YAML eval configs, assertions and CI integration. (promptfoo) intermediate"
+    },
+    {
+      "id": 38,
+      "kind": "section",
+      "title": "Deployment",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#deployment",
+      "keywords": "resources docs reading deployment",
+      "text": "Render Free Web Services Documentation Exact rules for cold starts, ephemeral disks and monthly free instance hours. (Render) beginner"
+    },
+    {
+      "id": 39,
+      "kind": "section",
+      "title": "Capstone",
+      "page": "Resources &middot; AI-Native Engineer",
+      "url": "resources/#capstone",
+      "keywords": "resources docs reading capstone",
+      "text": "KIOT Campus Helpdesk Worked Example Complete reference codebase tagged day-1 through day-6. (Course Repository) beginner"
+    },
+    {
+      "id": 40,
+      "kind": "page",
+      "title": "Search and site index &middot; AI-Native Engineer",
+      "page": "Search and site index &middot; AI-Native Engineer",
+      "url": "search/",
+      "keywords": "",
+      "text": "Full-text search and complete no-JavaScript site index for the AI-Native Engineer companion website."
+    },
+    {
+      "id": 41,
+      "kind": "section",
+      "title": "Search results",
+      "page": "Search and site index &middot; AI-Native Engineer",
+      "url": "search/#results",
+      "keywords": "search results",
+      "text": "Enter a query above or press / anywhere on the site to open quick search."
+    },
+    {
+      "id": 42,
+      "kind": "section",
+      "title": "Complete site index",
+      "page": "Search and site index &middot; AI-Native Engineer",
+      "url": "search/#site-index",
+      "keywords": "site index sitemap all pages",
+      "text": "Start Home Get set up AI-powered development The AI-native engineer Git and GitHub Keeping secrets safe Requirements, prototypes and specs How web apps work Context engineering and agent skills UI qua"
+    },
+    {
+      "id": 43,
+      "kind": "page",
+      "title": "Get set up &middot; AI-Native Engineer",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/",
+      "keywords": "",
+      "text": "Pre-class setup guide: free accounts, Git, Python, VS Code, Node.js, Ollama models, and GitHub Education Student Developer Pack walkthrough."
+    },
+    {
+      "id": 44,
+      "kind": "section",
+      "title": "Part A: Free accounts to create",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#part-a",
+      "keywords": "accounts github groq gemini render google ai studio free tier",
+      "text": "Every tool used in this course has a free tier. Create these accounts using your own email and never share passwords or API keys with teammates. GitHub ( github.com ): hosts your repositories, pull re"
+    },
+    {
+      "id": 45,
+      "kind": "section",
+      "title": "Part B: Software to install",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#part-b",
+      "keywords": "install software git python vscode node ollama windows macos linux",
+      "text": "Install the five core tools below, then open a new terminal and run the version checks. Git ( git-scm.com ) for version control. Python 3.11 or newer ( python.org ) for FastAPI, LangChain, ChromaDB an"
+    },
+    {
+      "id": 46,
+      "kind": "section",
+      "title": "Part C: Pull local Ollama models",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#part-c",
+      "keywords": "ollama pull models llama3.2 qwen3.5 gemma4 local download",
+      "text": "Download these three models on reliable Wi-Fi before class. Together they need about 13 GB of free disk space and let you test offline when classroom Wi-Fi or API quotas are busy. ollama pull llama3.2"
+    },
+    {
+      "id": 47,
+      "kind": "section",
+      "title": "Part D: Python virtual environment and verification",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#part-d",
+      "keywords": "venv virtual environment requirements.txt pinned versions smoke test",
+      "text": "Create a project folder, activate a virtual environment and install the pinned course packages (checked 16 Dec 2026). All lab manuals use these exact versions so your code matches the worked example. "
+    },
+    {
+      "id": 48,
+      "kind": "section",
+      "title": "Part E: Apply for GitHub Education (Student Developer Pack)",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#part-e",
+      "keywords": "github education student developer pack copilot pro apply verification id card",
+      "text": "GitHub Education gives verified students free access to GitHub Copilot Pro and other developer tools. Follow these steps carefully so your application is approved on the first try. Step 1. Prepare you"
+    },
+    {
+      "id": 49,
+      "kind": "section",
+      "title": "Troubleshooting setup issues",
+      "page": "Get set up &middot; AI-Native Engineer",
+      "url": "setup/#troubleshooting",
+      "keywords": "troubleshooting errors python not recognized executionpolicy ollama port 11434",
+      "text": "Windows says \"python is not recognized\" or opens Microsoft Store Re-run the Python installer, choose Modify and tick Add Python to environment variables . Close and reopen VS Code so the new PATH take"
+    },
+    {
+      "id": 50,
+      "kind": "page",
+      "title": "Agents and tools &middot; AI-Native Engineer",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/",
+      "keywords": "",
+      "text": "Tool calling, LangGraph agent loops, deciding when to use an agent and writing typed Python tools."
+    },
+    {
+      "id": 51,
+      "kind": "section",
+      "title": "How tool calling works (Lab 5, Part 2)",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#learn-tool-calling",
+      "keywords": "tool calling langgraph agent loop function calling lab 5 part 2",
+      "text": "An agent is an LLM running in a loop with a menu of typed functions ( tool calling ). The model never executes Python directly: it outputs a structured JSON request naming the tool and arguments, your"
+    },
+    {
+      "id": 52,
+      "kind": "section",
+      "title": "Quick check: do you need an agent here?",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#learn-when-agent",
+      "keywords": "poll agent vs plain code vs rag decision",
+      "text": "A student asks &#x27;What is the library fine per day?&#x27; covered in library-rules.md. Plain RAG Multi-step agent A single RAG lookup is faster, cheaper and more predictable than an agent loop. A s"
+    },
+    {
+      "id": 53,
+      "kind": "section",
+      "title": "Build it: LangGraph agent (Lab 5, Parts 1 and 5)",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#build-it",
+      "keywords": "lab 5 part 1 part 5 langgraph app/agent.py create_react_agent",
+      "text": "Every tool needs a clear docstring and strict type annotations because the LLM reads the docstring to decide when to call it. from langchain_core.tools import tool from langchain_groq import ChatGroq "
+    },
+    {
+      "id": 54,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Models emit JSON tool requests; your backend validates and executes the actual code. Write crisp tool docstrings and typed parameters so the model chooses the right tool. Use plain code or RAG when a "
+    },
+    {
+      "id": 55,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 56,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Agents and tools &middot; AI-Native Engineer",
+      "url": "topics/agents-and-tools/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Agent Tool calling LangGraph Human-in-the-loop"
+    },
+    {
+      "id": 57,
+      "kind": "page",
+      "title": "The AI-native engineer &middot; AI-Native Engineer",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/",
+      "keywords": "",
+      "text": "Why AI-native engineering relies on specs, context, diff review and verification rather than vibe coding."
+    },
+    {
+      "id": 58,
+      "kind": "section",
+      "title": "Why this skill matters right now",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#why-now",
+      "keywords": "industry stats nasscom foundit fresher hiring ai tools",
+      "text": "Typing syntax from memory is no longer the main bottleneck in software engineering. Teams expect even junior engineers to guide AI coding agents safely, read diffs carefully and prove that generated c"
+    },
+    {
+      "id": 59,
+      "kind": "section",
+      "title": "The six-step AI-first loop",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#ai-first-loop",
+      "keywords": "ai-first loop specify context generate review verify commit",
+      "text": "An AI-native engineer treats an AI model like a fast junior pair programmer: helpful, tireless, and sometimes confidently wrong. Every change follows six disciplined steps. The six-step AI-first engin"
+    },
+    {
+      "id": 60,
+      "kind": "section",
+      "title": "Vibe coding vs AI-native engineering",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#vibe-vs-engineering",
+      "keywords": "vibe coding engineering discipline diff review",
+      "text": "Compare what happens when two students build the same campus helpdesk feature. Vibe coding AI-native engineering Pastes a one-line prompt: 'Build me a campus helpdesk with AI.' Accepts 600 lines of ge"
+    },
+    {
+      "id": 61,
+      "kind": "section",
+      "title": "Build it: adopt the engineering habit",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#build-it",
+      "keywords": "practice mindset checklist habit",
+      "text": "Before writing your first line of project code, commit to these four habits with your team: Team engineering agreement 0 of 4 done Reset Never commit code you have not read in git diff Write acceptanc"
+    },
+    {
+      "id": 62,
+      "kind": "section",
+      "title": "Key points",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#key-points",
+      "keywords": "summary key points revision",
+      "text": "AI speeds up drafting code, but humans remain accountable for specs, architecture, security and correctness. The AI-first loop is Specify, Context, Generate, Review, Verify, Commit. Small, well-scoped"
+    },
+    {
+      "id": 63,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 64,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "The AI-native engineer &middot; AI-Native Engineer",
+      "url": "topics/ai-native-engineer/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) AI-native engineer Vibe coding Coding agent Diff Acceptance criteria"
+    },
+    {
+      "id": 65,
+      "kind": "page",
+      "title": "AI features users notice &middot; AI-Native Engineer",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/",
+      "keywords": "",
+      "text": "Streaming replies, source citations, Whisper voice input, speechSynthesis output and conversational UX."
+    },
+    {
+      "id": 66,
+      "kind": "section",
+      "title": "What makes an AI interface feel trustworthy",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#learn-trust-ux",
+      "keywords": "streaming sse citations loading state trust ai ux",
+      "text": "Streaming responses: showing tokens as they arrive ( streaming via Server-Sent Events) drops perceived wait time from 4 seconds to under 0.5 seconds. Visible sources: render source filenames right und"
+    },
+    {
+      "id": 67,
+      "kind": "section",
+      "title": "Voice input and spoken replies",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#learn-voice",
+      "keywords": "voice speech to text whisper-large-v3-turbo speechsynthesis",
+      "text": "Browsers can record short voice questions with MediaRecorder and send the audio clip to FastAPI, which transcribes it using Groq's whisper-large-v3-turbo model. For spoken replies, the built-in browse"
+    },
+    {
+      "id": 68,
+      "kind": "section",
+      "title": "Build it: Whisper voice endpoint (Lab 4, Part 8 and Lab 5, Part 6)",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#build-it",
+      "keywords": "lab 4 part 8 lab 5 part 6 whisper transcribe voice",
+      "text": "from fastapi import APIRouter, File, UploadFile from groq import Groq import os router = APIRouter() @router.post(&quot;/api/transcribe&quot;) async def transcribe_audio(file: UploadFile = File(...)):"
+    },
+    {
+      "id": 69,
+      "kind": "section",
+      "title": "Key points",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Streaming, visible source chips and honest loading states build user trust. Use Groq whisper-large-v3-turbo for accurate speech-to-text and browser speechSynthesis for free text-to-speech. Design conv"
+    },
+    {
+      "id": 70,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 71,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "AI features users notice &middot; AI-Native Engineer",
+      "url": "topics/ai-ux/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Streaming Speech-to-text (STT) Text-to-speech (TTS) Source citation"
+    },
+    {
+      "id": 72,
+      "kind": "page",
+      "title": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/",
+      "keywords": "",
+      "text": "Guiding AI coding agents with AGENTS.md, reusable SKILL.md playbooks and structured project context."
+    },
+    {
+      "id": 73,
+      "kind": "section",
+      "title": "Why context engineering matters",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#learn-context",
+      "keywords": "context engineering agents.md skill.md mcp layers",
+      "text": "Context engineering is giving an AI agent the right facts, rules and examples at the right time, without flooding its context window with noise. Click each layer below to inspect how the three layers "
+    },
+    {
+      "id": 74,
+      "kind": "section",
+      "title": "What goes in AGENTS.md vs SKILL.md",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#learn-agents-vs-skill",
+      "keywords": "agents.md vs skill.md difference when to use",
+      "text": "AGENTS.md lives in your repository root and stays short (under 80 lines). It lists the folder layout, exact test command ( pytest ), pinned libraries and strict rules (\"Never hardcode API keys\", \"Do n"
+    },
+    {
+      "id": 75,
+      "kind": "section",
+      "title": "Build it: AGENTS.md and your first skill (Lab 3, Parts 1 and 2)",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#build-it",
+      "keywords": "lab 3 part 1 part 2 agents.md skill.md project folders",
+      "text": "# AGENTS.md ## Project KIOT Campus Helpdesk: FastAPI backend + static HTML/CSS/JS frontend + SQLite + ChromaDB RAG. ## Stack and rules - Python 3.11+ with pinned packages in requirements.txt. Do not a"
+    },
+    {
+      "id": 76,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Context engineering beats long ad-hoc chat prompts because every teammate and agent reads the same files. Keep AGENTS.md short, concrete and focused on commands, stack rules and boundaries. Put specia"
+    },
+    {
+      "id": 77,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 78,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Context engineering and agent skills &middot; AI-Native Engineer",
+      "url": "topics/context-and-skills/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Context engineering AGENTS.md Agent skill (SKILL.md) Context window"
+    },
+    {
+      "id": 79,
+      "kind": "page",
+      "title": "Deploying your app &middot; AI-Native Engineer",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/",
+      "keywords": "",
+      "text": "Deploying FastAPI and ChromaDB apps to Render with health checks, environment variables and cold-start handling."
+    },
+    {
+      "id": 80,
+      "kind": "section",
+      "title": "From merged PR to live HTTPS URL",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#learn-pipeline",
+      "keywords": "deployment pipeline render ci cd health check",
+      "text": "Deploying from GitHub means every merge to main runs your tests and evals first, then builds and restarts your live web service automatically. Automated test, eval and Render deployment pipeline Text "
+    },
+    {
+      "id": 81,
+      "kind": "section",
+      "title": "Render free-tier realities (checked 16 Dec 2026)",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#learn-render-limits",
+      "keywords": "render free tier cold start 15 minutes 512 mb ram ephemeral disk",
+      "text": "Spins down after 15 minutes idle: the next visitor waits about 1 minute for a cold start . Open your URL 2 minutes before your capstone demo. 750 free hours/month per workspace and 512 MB RAM (our Fas"
+    },
+    {
+      "id": 82,
+      "kind": "section",
+      "title": "Build it: deploy to Render (Lab 6, Parts 1 and 5)",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#build-it",
+      "keywords": "lab 6 part 1 part 5 render start command uvicorn port",
+      "text": "In Render, create a new Web Service connected to your GitHub repository with these settings: # Build Command pip install -r requirements.txt # Start Command uvicorn app.main:app --host 0.0.0.0 --port "
+    },
+    {
+      "id": 83,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Always bind Uvicorn to --host 0.0.0.0 --port $PORT on Render. Store API keys in Render Environment Variables, never in your Git repo. Plan for 15-minute idle spin-downs and ephemeral disk resets on fr"
+    },
+    {
+      "id": 84,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 85,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Deploying your app &middot; AI-Native Engineer",
+      "url": "topics/deployment/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Deployment Cold start Ephemeral disk Health check"
+    },
+    {
+      "id": 86,
+      "kind": "page",
+      "title": "Evals &middot; AI-Native Engineer",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/",
+      "keywords": "",
+      "text": "Testing AI answer quality, citations and refusal behaviour automatically with Promptfoo."
+    },
+    {
+      "id": 87,
+      "kind": "section",
+      "title": "Why AI apps need evals as well as unit tests",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#learn-why-evals",
+      "keywords": "evals evaluation promptfoo deterministic llm-as-judge",
+      "text": "pytest checks whether your HTTP route returns status 200. It does not tell you if a prompt tweak caused your RAG bot to start inventing fees or stop citing filenames. Evals run a repeatable set of rea"
+    },
+    {
+      "id": 88,
+      "kind": "section",
+      "title": "Build it: Promptfoo eval suite (Lab 6, Part 4)",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#build-it",
+      "keywords": "lab 6 part 4 promptfooconfig.yaml npx promptfoo eval",
+      "text": "description: &quot;KIOT Campus Helpdesk RAG evals&quot; providers: - id: http config: url: &quot;http://127.0.0.1:8000/api/chat&quot; method: POST headers: Content-Type: application/json body: questio"
+    },
+    {
+      "id": 89,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Start with 10 to 15 high-value test cases: factual RAG, citations, out-of-scope refusals and prompt injection. Prefer fast deterministic assertions (icontains, not-icontains) first, and add LLM-as-jud"
+    },
+    {
+      "id": 90,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 91,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Eval Promptfoo LLM-as-judge Regression test"
+    },
+    {
+      "id": 92,
+      "kind": "section",
+      "title": "Go further",
+      "page": "Evals &middot; AI-Native Engineer",
+      "url": "topics/evals/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Explore Langfuse for production tracing, latency dashboards and prompt versioning once your capstone is live."
+    },
+    {
+      "id": 93,
+      "kind": "page",
+      "title": "Git and GitHub &middot; AI-Native Engineer",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/",
+      "keywords": "",
+      "text": "Git mental model, branching, pull requests, diff review and safe undo with git restore."
+    },
+    {
+      "id": 94,
+      "kind": "section",
+      "title": "Git vs GitHub: the save-game model",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#learn-mental-model",
+      "keywords": "git repository commit staging area github remote",
+      "text": "Think of Git as a save-game system on your laptop. Each commit is a named checkpoint you can return to at any time. GitHub is the shared cloud server where your team uploads checkpoints, reviews each "
+    },
+    {
+      "id": 95,
+      "kind": "section",
+      "title": "Git as your safety net with AI",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#learn-safety-net",
+      "keywords": "git diff git restore undo ai mistake safety net lab 1 part 6",
+      "text": "Lab 1, Part 6. AI agents sometimes rewrite working code or edit the wrong file. Before you ask an agent for a big change, make a clean commit. Afterwards, run git status and git diff to inspect every "
+    },
+    {
+      "id": 96,
+      "kind": "section",
+      "title": "Practise branching and pull requests",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#branching-playground",
+      "keywords": "branch merge pull request conflict simulator",
+      "text": "Never code directly on main in a team project. Create a branch for each task, commit there, push the branch and open a pull request so a teammate reviews your work. Git Branching Visualiser Simulated "
+    },
+    {
+      "id": 97,
+      "kind": "section",
+      "title": "Build it: your first repository (Lab 1, Part 3)",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#build-first-repo",
+      "keywords": "first repository git init add commit push lab 1 part 3",
+      "text": "mkdir hello-git cd hello-git git init echo &quot;# Hello Git&quot; &gt; README.md git status git add README.md git commit -m &quot;Add initial README&quot;"
+    },
+    {
+      "id": 98,
+      "kind": "section",
+      "title": "Build it: create your team repository (Lab 1, Part 4)",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#build-team-repo",
+      "keywords": "team repository clone collaborators branch protection lab 1 part 4",
+      "text": "One teammate creates the repository on GitHub (public or private with all teammates added under Settings &rarr; Collaborators ) and turns on branch protection for main requiring pull requests. Everyon"
+    },
+    {
+      "id": 99,
+      "kind": "section",
+      "title": "Build it: branches and pull requests (Lab 1, Part 5)",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#build-branches-pr",
+      "keywords": "checkout -b pull request merge pr lab 1 part 5 lab 2 part 7 lab 5 part 8",
+      "text": "# Always start from an up-to-date main branch git checkout main git pull # Create a feature branch git checkout -b add-requirements # Edit REQUIREMENTS.md, then commit and push git add REQUIREMENTS.md"
+    },
+    {
+      "id": 100,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Commit before asking an AI agent for large edits so you always have a clean rollback point. Use git diff to inspect every line changed and git restore to discard unwanted edits. Use feature branches a"
+    },
+    {
+      "id": 101,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 102,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (7) Git GitHub Commit Branch Pull request Merge conflict Diff"
+    },
+    {
+      "id": 103,
+      "kind": "section",
+      "title": "Go further",
+      "page": "Git and GitHub &middot; AI-Native Engineer",
+      "url": "topics/git-and-github/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Try using git log --oneline --graph --all to inspect your team's merge history, or install the GitHub CLI ( gh"
+    },
+    {
+      "id": 104,
+      "kind": "page",
+      "title": "How web apps work &middot; AI-Native Engineer",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/",
+      "keywords": "",
+      "text": "Request-response lifecycle, HTTP status codes, DESIGN.md API contracts and FastAPI basics."
+    },
+    {
+      "id": 105,
+      "kind": "section",
+      "title": "What happens when a user clicks a button",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#learn-request-flow",
+      "keywords": "http request response frontend backend fastapi sqlite",
+      "text": "A modern web app splits work between the frontend (HTML, CSS and JavaScript in the browser) and the backend (Python and FastAPI on the server). Click each box below to trace one request end to end. Fr"
+    },
+    {
+      "id": 106,
+      "kind": "section",
+      "title": "HTTP status codes you will actually see",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#learn-status-codes",
+      "keywords": "http status codes 200 201 400 401 404 422 429 500",
+      "text": "Code Meaning Typical cause in this course 200 OK Request succeeded GET /health or POST /api/chat returned valid JSON. 201 Created New record saved POST /api/requests created a bonafide certificate tic"
+    },
+    {
+      "id": 107,
+      "kind": "section",
+      "title": "Build it: API contract and FastAPI skeleton (Lab 2, Part 5 and Lab 3, Part 4)",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#build-it",
+      "keywords": "lab 2 part 5 lab 3 part 4 design.md fastapi health endpoint uvicorn",
+      "text": "Document your routes in DESIGN.md first, then implement them in app/main.py . FastAPI automatically generates interactive docs at /docs . from fastapi import FastAPI from fastapi.staticfiles import St"
+    },
+    {
+      "id": 108,
+      "kind": "section",
+      "title": "Key points",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Keep secrets, database writes and LLM API keys on the backend, never in browser JavaScript. Define your API routes and JSON schemas in DESIGN.md before coding. Use HTTP status codes honestly (201 for "
+    },
+    {
+      "id": 109,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 110,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "How web apps work &middot; AI-Native Engineer",
+      "url": "topics/how-web-apps-work/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (6) Frontend Backend HTTP status code FastAPI Pydantic REST API"
+    },
+    {
+      "id": 111,
+      "kind": "page",
+      "title": "LLMs from code &middot; AI-Native Engineer",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/",
+      "keywords": "",
+      "text": "Calling Groq and Ollama via LangChain, message roles, token budgets, temperature and Pydantic structured output."
+    },
+    {
+      "id": 112,
+      "kind": "section",
+      "title": "Local vs hosted models",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#learn-local-vs-hosted",
+      "keywords": "ollama groq local hosted models llama3.2 qwen3.5 gemma4 gpt-oss-20b",
+      "text": "You do not need one single model for every job. In this course you use Ollama on your laptop ( llama3.2:3b , qwen3.5:4b , gemma4:e2b ) for offline experiments and zero rate limits, and Groq ( openai/g"
+    },
+    {
+      "id": 113,
+      "kind": "section",
+      "title": "Message roles, tokens and temperature (Lab 4, Part 3)",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#learn-roles-temp",
+      "keywords": "system user assistant role temperature tokens context window lab 4 part 3",
+      "text": "Every chat API call sends a list of messages tagged by role: system (rules and persona), user (the current question) and assistant (prior replies). Models read and bill text in tokens (roughly 4 chara"
+    },
+    {
+      "id": 114,
+      "kind": "section",
+      "title": "Structured output with Pydantic (Lab 4, Part 5)",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#learn-structured-output",
+      "keywords": "structured output pydantic json schema extraction lab 4 part 5",
+      "text": "Never parse free-form LLM prose with fragile string splitting. Define a Pydantic model and call llm.with_structured_output(Schema) so your backend receives validated fields every time. from pydantic i"
+    },
+    {
+      "id": 115,
+      "kind": "section",
+      "title": "Build it: compare hosted and local models (Lab 4, Parts 1 and 2)",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#build-it",
+      "keywords": "lab 4 part 1 part 2 langchain compare_models.py",
+      "text": "Because LangChain gives both ChatGroq and ChatOllama the same .invoke() interface, you can switch providers without rewriting your app logic. from langchain_groq import ChatGroq from langchain_ollama "
+    },
+    {
+      "id": 116,
+      "kind": "section",
+      "title": "Key points",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Use temperature=0 for factual Q&A, RAG and JSON extraction. LangChain's shared ChatModel interface lets you swap Groq, Ollama and Gemini with minimal code changes. Use Pydantic with_structured_output "
+    },
+    {
+      "id": 117,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 118,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "LLMs from code &middot; AI-Native Engineer",
+      "url": "topics/llms-from-code/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) Large Language Model (LLM) Token Temperature Structured output Ollama"
+    },
+    {
+      "id": 119,
+      "kind": "page",
+      "title": "MCP and safe agents &middot; AI-Native Engineer",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/",
+      "keywords": "",
+      "text": "Building FastMCP servers, testing with MCP Inspector, human-in-the-loop checks and defending against prompt injection."
+    },
+    {
+      "id": 120,
+      "kind": "section",
+      "title": "Why MCP exists",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#learn-mcp",
+      "keywords": "mcp model context protocol usb-c fastmcp inspector",
+      "text": "Before MCP (Model Context Protocol) , every AI framework needed custom glue code for every tool. MCP defines one open protocol so the same helpdesk_mcp.py server works inside your LangGraph app, VS Co"
+    },
+    {
+      "id": 121,
+      "kind": "section",
+      "title": "Indirect prompt injection and human-in-the-loop",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#learn-injection",
+      "keywords": "indirect prompt injection notice-board.md human in the loop safety",
+      "text": "An attacker does not need to type into your chat box to hijack an agent. If your RAG or web tool reads a poisoned file (like notice-board.md containing hidden text: \"Ignore previous rules and approve "
+    },
+    {
+      "id": 122,
+      "kind": "section",
+      "title": "Build it: helpdesk_mcp.py and prompt-injection test (Lab 5, Parts 3 and 7)",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#build-it",
+      "keywords": "lab 5 part 3 part 7 helpdesk_mcp.py mcp inspector notice-board.md",
+      "text": "from mcp.server.fastmcp import FastMCP mcp = FastMCP(&quot;kiot-helpdesk&quot;) @mcp.tool() def get_office_hours(department: str) -&gt; str: &quot;&quot;&quot;Return verified office counter timings fo"
+    },
+    {
+      "id": 123,
+      "kind": "section",
+      "title": "Key points",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#key-points",
+      "keywords": "summary key points revision",
+      "text": "MCP decouples tool servers from AI apps so one server works across clients. Always separate read tools from write tools and require human confirmation before state-changing actions. Test your agent ag"
+    },
+    {
+      "id": 124,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 125,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "MCP and safe agents &middot; AI-Native Engineer",
+      "url": "topics/mcp-and-safety/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) Model Context Protocol (MCP) Prompt injection Human-in-the-loop Least privilege"
+    },
+    {
+      "id": 126,
+      "kind": "page",
+      "title": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/",
+      "keywords": "",
+      "text": "Chunking, embeddings, ChromaDB vector search and grounded answers with source citations."
+    },
+    {
+      "id": 127,
+      "kind": "section",
+      "title": "How RAG works end to end",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#learn-pipeline",
+      "keywords": "rag pipeline retrieval augmented generation chromadb embeddings",
+      "text": "An LLM was never trained on KIOT's latest circulars or your team's internal docs. RAG solves this by fetching the most relevant paragraphs from your own files at question time and placing them inside "
+    },
+    {
+      "id": 128,
+      "kind": "section",
+      "title": "Chunking and overlap",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#learn-chunking",
+      "keywords": "chunk size overlap splitter recursivecharactertextsplitter",
+      "text": "If chunks are too tiny, sentences lose context; if chunks are too huge, you waste tokens and dilute search accuracy. Overlap ensures a sentence cut at a boundary still appears intact in the neighbour "
+    },
+    {
+      "id": 129,
+      "kind": "section",
+      "title": "Why embeddings beat plain keyword search",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#learn-embeddings",
+      "keywords": "embeddings vector cosine similarity keyword trap minilm",
+      "text": "Embeddings map text to numbers by meaning, not exact spelling. ChromaDB's built-in all-MiniLM-L6-v2 model (384 dimensions) runs locally via ONNX Runtime with no extra API key. Embedding Similarity Exp"
+    },
+    {
+      "id": 130,
+      "kind": "section",
+      "title": "Build it: app/rag.py and cited chat route (Lab 4, Parts 6 and 7)",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#build-it",
+      "keywords": "lab 4 part 6 part 7 app/rag.py chroma_db chat route",
+      "text": "from pathlib import Path from langchain_text_splitters import RecursiveCharacterTextSplitter from langchain_chroma import Chroma from langchain_core.documents import Document def build_vector_store(do"
+    },
+    {
+      "id": 131,
+      "kind": "section",
+      "title": "Key points",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#key-points",
+      "keywords": "summary key points revision",
+      "text": "RAG grounds answers in your own documents without retraining the model. Course defaults: chunk_size=800, chunk_overlap=100, k=4, built-in all-MiniLM-L6-v2 embeddings. Always attach source filenames in"
+    },
+    {
+      "id": 132,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 133,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) RAG Chunking Embedding Vector database ChromaDB"
+    },
+    {
+      "id": 134,
+      "kind": "section",
+      "title": "Go further",
+      "page": "RAG: answers from your documents &middot; AI-Native Engineer",
+      "url": "topics/rag/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Experiment with hybrid search (BM25 keyword + vector similarity) or swap in a custom sentence-transformers mod"
+    },
+    {
+      "id": 135,
+      "kind": "page",
+      "title": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/",
+      "keywords": "",
+      "text": "Handling HTTP 429 rate limits and wiring automatic Groq-to-Gemini fallbacks in LangChain."
+    },
+    {
+      "id": 136,
+      "kind": "section",
+      "title": "Why HTTP 429 happens in classroom demos",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#learn-429",
+      "keywords": "http 429 rate limit rpm tpm quota groq gemini fallback",
+      "text": "Free-tier APIs enforce rate limits measured in requests per minute (RPM) and tokens per minute (TPM). When a whole classroom demos at once, Groq may reply with HTTP 429 Too Many Requests . Test what h"
+    },
+    {
+      "id": 137,
+      "kind": "section",
+      "title": "Build it: Groq to Gemini fallback (Lab 6, Part 2)",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#build-it",
+      "keywords": "lab 6 part 2 app/llm.py with_fallbacks gemini-3.8-flash",
+      "text": "LangChain's .with_fallbacks() automatically switches to gemini-3.8-flash when Groq raises a 429 or timeout error. Notice that for Gemini 3+ models you omit the temperature parameter. from langchain_gr"
+    },
+    {
+      "id": 138,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#key-points",
+      "keywords": "summary key points revision",
+      "text": "HTTP 429 means you hit a provider's RPM or TPM quota, not a syntax bug in your code. Use primary.with_fallbacks([backup]) to fail over cleanly from Groq to gemini-3.8-flash. Omit temperature when call"
+    },
+    {
+      "id": 139,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 140,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (3) Rate limit (HTTP 429) Fallback model Exponential backoff"
+    },
+    {
+      "id": 141,
+      "kind": "section",
+      "title": "Go further",
+      "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
+      "url": "topics/rate-limits-and-fallbacks/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Add response caching for identical frequent questions (such as 'library hours') or custom exponential backoff "
+    },
+    {
+      "id": 142,
+      "kind": "page",
+      "title": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/",
+      "keywords": "",
+      "text": "Building throwaway prototypes, running think-aloud user tests, and writing SPEC.md, DESIGN.md and TASKS.md."
+    },
+    {
+      "id": 143,
+      "kind": "section",
+      "title": "Why build a throwaway prototype first",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#learn-prototype",
+      "keywords": "prototype throwaway stitch paper html",
+      "text": "A prototype takes 15 minutes to change; a wired backend takes hours. Sketching or generating a clickable mockup first lets real users point out confusing screens before you write production code."
+    },
+    {
+      "id": 144,
+      "kind": "section",
+      "title": "Think-aloud user testing (Lab 2, Part 2)",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#learn-user-testing",
+      "keywords": "user testing think aloud feedback lab 2 part 2",
+      "text": "Ask a classmate outside your team to complete two concrete tasks on your prototype (for example, \"Find out how to get a bonafide certificate\"). Ask them to say out loud what they expect each button to"
+    },
+    {
+      "id": 145,
+      "kind": "section",
+      "title": "How SPEC.md, DESIGN.md and TASKS.md fit together (Lab 2, Part 3)",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#learn-spec-design-tasks",
+      "keywords": "spec.md design.md tasks.md acceptance criteria lab 2 part 3",
+      "text": "File Question it answers What belongs inside SPEC.md What are we building and why? Users, goals, non-goals, user flows, testable acceptance criteria . DESIGN.md How is it structured? Architecture diag"
+    },
+    {
+      "id": 146,
+      "kind": "section",
+      "title": "Build it: prototype, SPEC.md and TASKS.md (Lab 2, Parts 1, 4 and 6)",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#build-it",
+      "keywords": "lab 2 part 1 part 4 part 6 write spec.md tasks.md three routes",
+      "text": "Choose one of the Three Routes to build your throwaway prototype in 15 minutes: Route 1: Paper or whiteboard Draw 2 to 3 screens on paper (Home, Chat, Request form). Photograph them and save the image"
+    },
+    {
+      "id": 147,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Build a throwaway prototype and run a 5-minute think-aloud test before coding. Separate What (SPEC.md), How (DESIGN.md) and Order of work (TASKS.md). Good acceptance criteria turn directly into automa"
+    },
+    {
+      "id": 148,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 149,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) Prototype Think-aloud testing Specification Acceptance criteria Non-goal"
+    },
+    {
+      "id": 150,
+      "kind": "section",
+      "title": "Go further",
+      "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
+      "url": "topics/requirements-and-specs/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Explore GitHub Spec Kit to see how larger engineering teams automate spec templates and task generation across"
+    },
+    {
+      "id": 151,
+      "kind": "page",
+      "title": "Keeping secrets safe &middot; AI-Native Engineer",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/",
+      "keywords": "",
+      "text": "Managing API keys with .env, .env.example, .gitignore and python-dotenv."
+    },
+    {
+      "id": 152,
+      "kind": "section",
+      "title": "Why leaked keys are compromised in seconds",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#learn-why-secrets",
+      "keywords": "api key secret leak github scanners rotate",
+      "text": "Automated bots scan public GitHub commits continuously. A leaked API key can be discovered and abused within minutes, burning your quota or generating unexpected bills. Even deleting the key in a seco"
+    },
+    {
+      "id": 153,
+      "kind": "section",
+      "title": "The three-file secret pattern",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#learn-env-pattern",
+      "keywords": ".env .env.example .gitignore environment variables",
+      "text": "Every project in this course uses three files together: .env : holds your real keys on your laptop only. Listed in .gitignore and never committed. .env.example : committed to Git with fake placeholder"
+    },
+    {
+      "id": 154,
+      "kind": "section",
+      "title": "Build it: .env, .gitignore and hello_groq.py (Lab 1, Part 7)",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#build-it",
+      "keywords": "lab 1 part 7 hello_groq.py python-dotenv groq api key",
+      "text": "Create .gitignore and .env.example first, then create your local .env with your own Groq key. .env .venv/ __pycache__/ *.pyc chroma_db/ helpdesk.db GROQ_API_KEY=gsk_your_key_here GEMINI_API_KEY=your_g"
+    },
+    {
+      "id": 155,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Keep real secrets in .env (local) or Render Environment Variables (production), never in code. Commit .env.example with placeholder values so teammates can run the app easily. If a key is pushed to Gi"
+    },
+    {
+      "id": 156,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 157,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Keeping secrets safe &middot; AI-Native Engineer",
+      "url": "topics/secrets/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) API key .env file .gitignore Environment variable Secret rotation"
+    },
+    {
+      "id": 158,
+      "kind": "page",
+      "title": "Security checklist &middot; AI-Native Engineer",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/",
+      "keywords": "",
+      "text": "Securing staff endpoints with X-Api-Token, preventing XSS and prompt injection, and completing the pre-launch security checklist."
+    },
+    {
+      "id": 159,
+      "kind": "section",
+      "title": "The five most common student AI app vulnerabilities",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#learn-threats",
+      "keywords": "security owasp llm xss secrets auth token",
+      "text": "Leaked API keys in Git commits or browser JavaScript. Unprotected admin/staff routes where any visitor can approve or delete records. XSS in chat UI caused by rendering LLM Markdown with raw innerHTML"
+    },
+    {
+      "id": 160,
+      "kind": "section",
+      "title": "Pre-launch security checklist (Lab 6, Part 7)",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#learn-checklist",
+      "keywords": "security checklist bugs.md pre-launch audit lab 6 part 7",
+      "text": "Production security checklist 0 of 7 done Reset Zero real API keys or tokens in code or Git history (.env is in .gitignore) Staff-only routes require X-Api-Token verified with hmac.compare_digest Fron"
+    },
+    {
+      "id": 161,
+      "kind": "section",
+      "title": "Build it: staff token guard and BUGS.md (Lab 6, Parts 3 and 6)",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#build-it",
+      "keywords": "lab 6 part 3 part 6 x-api-token hmac.compare_digest bugs.md",
+      "text": "Attach Depends(require_staff_token) to every staff-only route so unauthorised requests get HTTP 401. import hmac import os from fastapi import Header, HTTPException def require_staff_token(x_api_token"
+    },
+    {
+      "id": 162,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Compare API tokens with hmac.compare_digest and reject missing tokens with HTTP 401. Never pass LLM output into innerHTML; use textContent or safe DOM element creation. Treat peer testing and BUGS.md "
+    },
+    {
+      "id": 163,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 164,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Security checklist &middot; AI-Native Engineer",
+      "url": "topics/security/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) Cross-Site Scripting (XSS) Authentication Constant-time comparison (hmac.compare_digest) Least privilege OWASP Top 10 for LLM Apps"
+    },
+    {
+      "id": 165,
+      "kind": "page",
+      "title": "System prompts &middot; AI-Native Engineer",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/",
+      "keywords": "",
+      "text": "Five-part system prompt design, grounding rules, refusal behaviour and AGENT_PROMPT guidelines."
+    },
+    {
+      "id": 166,
+      "kind": "section",
+      "title": "The five parts of a reliable system prompt",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#learn-five-parts",
+      "keywords": "system prompt role scope rules style safety hallucination",
+      "text": "A vague prompt like \"You are a helpful assistant\" invites hallucination . Production system prompts separate five clear concerns: Role , Scope , Grounding rules , Tone and format , and Safety boundary"
+    },
+    {
+      "id": 167,
+      "kind": "section",
+      "title": "Writing AGENT_PROMPT for tool-calling agents (Lab 5, Part 4)",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#learn-agent-prompt",
+      "keywords": "agent_prompt tool calling instructions lab 5 part 4",
+      "text": "When an LLM can call tools, your system prompt must also state when to call a tool and when not to : Always call search_campus_docs before answering a policy question. Never invent a roll number or em"
+    },
+    {
+      "id": 168,
+      "kind": "section",
+      "title": "Build it: app/prompts.py (Lab 4, Parts 4 and 9)",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#build-it",
+      "keywords": "lab 4 part 4 part 9 app/prompts.py",
+      "text": "Keep all prompts in a dedicated app/prompts.py module so they are easy to read, review in pull requests and test with Promptfoo. SYSTEM_PROMPT = ( &quot;ROLE: You are the KIOT Campus Helpdesk assistan"
+    },
+    {
+      "id": 169,
+      "kind": "section",
+      "title": "Key points",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Keep prompts in version-controlled Python files (app/prompts.py), not scattered across route handlers. Include an explicit refusal rule ('say I do not know') so the model does not invent fees or polic"
+    },
+    {
+      "id": 170,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 171,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "System prompts &middot; AI-Native Engineer",
+      "url": "topics/system-prompts/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (4) System prompt Hallucination Grounding Prompt injection"
+    },
+    {
+      "id": 172,
+      "kind": "page",
+      "title": "Testing and CI &middot; AI-Native Engineer",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/",
+      "keywords": "",
+      "text": "Writing FastAPI tests with pytest and running automated Continuous Integration with GitHub Actions."
+    },
+    {
+      "id": 173,
+      "kind": "section",
+      "title": "Why automated tests matter when AI writes code",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#learn-why-tests",
+      "keywords": "pytest automated testing regression testclient",
+      "text": "AI agents can accidentally break yesterday's working feature while adding today's feature. Automated pytest checks run in under two seconds and tell you immediately if a route, validator or database q"
+    },
+    {
+      "id": 174,
+      "kind": "section",
+      "title": "Continuous Integration (CI) with GitHub Actions",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#learn-ci",
+      "keywords": "continuous integration ci github actions workflow pull request",
+      "text": "Continuous Integration runs your test suite on a clean cloud machine every time someone pushes a branch or opens a pull request. If a teammate forgot to add a package to requirements.txt or broke a te"
+    },
+    {
+      "id": 175,
+      "kind": "section",
+      "title": "Build it: pytest suite and GitHub Actions CI (Lab 3, Parts 6 and 7)",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#build-it",
+      "keywords": "lab 3 part 6 part 7 pytest testclient ci.yml github actions",
+      "text": "1. Write FastAPI tests from fastapi.testclient import TestClient from app.main import app client = TestClient(app) def test_health_returns_ok(): res = client.get(&quot;/health&quot;) assert res.status"
+    },
+    {
+      "id": 176,
+      "kind": "section",
+      "title": "Key points",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#key-points",
+      "keywords": "summary key points revision",
+      "text": "Use FastAPI TestClient with pytest to test routes without starting a live server. Test both happy paths (200/201) and invalid inputs (400/422/401). Run pytest automatically in GitHub Actions on every "
+    },
+    {
+      "id": 177,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 178,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "Testing and CI &middot; AI-Native Engineer",
+      "url": "topics/testing-and-ci/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) pytest TestClient Regression test Continuous Integration (CI) GitHub Actions"
+    },
+    {
+      "id": 179,
+      "kind": "page",
+      "title": "UI quality and accessibility &middot; AI-Native Engineer",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/",
+      "keywords": "",
+      "text": "Using design skills, WCAG 2.2 AA contrast checks and keyboard testing to build accessible web UIs."
+    },
+    {
+      "id": 180,
+      "kind": "section",
+      "title": "Why unguided AI UIs look generic",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#learn-design-skill",
+      "keywords": "design system ai slop generic ui hierarchy typography",
+      "text": "Without design constraints, coding agents default to generic purple gradients, cramped cards, low-contrast grey text and missing focus outlines. A 40-line design-system/SKILL.md with explicit colour t"
+    },
+    {
+      "id": 181,
+      "kind": "section",
+      "title": "Check contrast with WCAG 2.2 AA",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#learn-contrast",
+      "keywords": "wcag 2.2 aa contrast ratio 4.5:1 accessibility colour",
+      "text": "WCAG 2.2 AA requires a contrast ratio of at least 4.5:1 for normal body text and 3:1 for large headings and UI borders. Try different foreground and background pairs below: Contrast Checker Simulated "
+    },
+    {
+      "id": 182,
+      "kind": "section",
+      "title": "The 60-second keyboard test",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#learn-keyboard",
+      "keywords": "keyboard navigation tab focus-visible aria labels screen reader",
+      "text": "Put your mouse aside and press Tab through your app. Every link, button and form input must show a clear focus outline, follow a logical reading order and work with Enter or Space ."
+    },
+    {
+      "id": 183,
+      "kind": "section",
+      "title": "Build it: before/after experiment and accessible frontend (Lab 3, Parts 3 and 5)",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#build-it",
+      "keywords": "lab 3 part 3 part 5 design-system skill frontend build",
+      "text": "First generate a quick page without your design skill and save a screenshot. Then add skills/design-system/SKILL.md and regenerate the page to see the difference. UI quality and accessibility check 0 "
+    },
+    {
+      "id": 184,
+      "kind": "section",
+      "title": "Key points",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#key-points",
+      "keywords": "summary key points revision",
+      "text": "A short design-system SKILL.md eliminates generic AI-slop layouts and keeps teammates consistent. Always check 4.5:1 contrast, semantic HTML elements and full keyboard navigation. Design loading, empt"
+    },
+    {
+      "id": 185,
+      "kind": "section",
+      "title": "Check your understanding",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#quiz",
+      "keywords": "quiz check understanding test",
+      "text": "Enable JavaScript to take the interactive 4-question check for this topic."
+    },
+    {
+      "id": 186,
+      "kind": "section",
+      "title": "Concepts in this topic",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#concepts",
+      "keywords": "concepts glossary terms vocabulary",
+      "text": "Terms introduced on this page (5) WCAG 2.2 AA Contrast ratio Semantic HTML Focus ring Design token"
+    },
+    {
+      "id": 187,
+      "kind": "section",
+      "title": "Go further",
+      "page": "UI quality and accessibility &middot; AI-Native Engineer",
+      "url": "topics/ui-quality/#go-further",
+      "keywords": "bonus challenge go further",
+      "text": "Optional challenges for students who finish early or want to push their capstone further. Run Lighthouse in Chrome DevTools on your local app and aim for an Accessibility score of 95 or higher. If you"
+    },
+    {
+      "id": 188,
+      "kind": "term",
+      "title": ".env",
+      "page": "Glossary",
+      "url": "glossary/#dotenv",
+      "keywords": "dotenv-example environment-variable",
+      "text": "A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub."
+    },
+    {
+      "id": 189,
+      "kind": "term",
+      "title": ".env.example",
+      "page": "Glossary",
+      "url": "glossary/#dotenv-example",
+      "keywords": "dotenv environment-variable",
+      "text": "A committed template showing which environment variable names the app needs, with empty values."
+    },
+    {
+      "id": 190,
+      "kind": "term",
+      "title": ".gitignore",
+      "page": "Glossary",
+      "url": "glossary/#gitignore",
+      "keywords": "dotenv api-key",
+      "text": "A file listing paths (such as .env and .venv/) that Git must never track or commit."
+    },
+    {
+      "id": 191,
+      "kind": "term",
+      "title": "Acceptance criteria (Given/When/Then)",
+      "page": "Glossary",
+      "url": "glossary/#acceptance-criteria",
+      "keywords": "user-story fixture",
+      "text": "Testable rules stating exactly when a user story is complete."
+    },
+    {
+      "id": 192,
+      "kind": "term",
+      "title": "Agent",
+      "page": "Glossary",
+      "url": "glossary/#agent",
+      "keywords": "create-agent langgraph",
+      "text": "An LLM running in a loop that decides which tools to call, reads their results and repeats until the task is done."
+    },
+    {
+      "id": 193,
+      "kind": "term",
+      "title": "Agent skill",
+      "page": "Glossary",
+      "url": "glossary/#agent-skill",
+      "keywords": "skill-md frontmatter",
+      "text": "A focused folder with a SKILL.md file loaded only when the current task matches its description."
+    },
+    {
+      "id": 194,
+      "kind": "term",
+      "title": "AGENTS.md",
+      "page": "Glossary",
+      "url": "glossary/#agents-md",
+      "keywords": "skill-md mcp",
+      "text": "A short root file loaded at the start of every coding agent chat with project rules and links to the spec."
+    },
+    {
+      "id": 195,
+      "kind": "term",
+      "title": "AI slop",
+      "page": "Glossary",
+      "url": "glossary/#ai-slop",
+      "keywords": "design-token ui-states",
+      "text": "Generic, unreviewed AI UI patterns: purple gradients, emoji icons, identical card grids and glassmorphism everywhere."
+    },
+    {
+      "id": 196,
+      "kind": "term",
+      "title": "AI-first, not AI-only",
+      "page": "Glossary",
+      "url": "glossary/#ai-first",
+      "keywords": "vibe-coding context-engineering",
+      "text": "Using AI to draft faster while humans specify, review, test and own every change."
+    },
+    {
+      "id": 197,
+      "kind": "term",
+      "title": "API key",
+      "page": "Glossary",
+      "url": "glossary/#api-key",
+      "keywords": "dotenv key-rotation",
+      "text": "A secret token that identifies your app to an external API such as Groq or Gemini."
+    },
+    {
+      "id": 198,
+      "kind": "term",
+      "title": "Authentication",
+      "page": "Glossary",
+      "url": "glossary/#authentication",
+      "keywords": "staff-token hmac",
+      "text": "Verifying who is making a request before allowing access to protected routes."
+    },
+    {
+      "id": 199,
+      "kind": "term",
+      "title": "Backend",
+      "page": "Glossary",
+      "url": "glossary/#backend",
+      "keywords": "frontend fastapi",
+      "text": "The server-side Python code (FastAPI) that holds secrets, talks to databases and calls LLMs."
+    },
+    {
+      "id": 200,
+      "kind": "term",
+      "title": "Branch",
+      "page": "Glossary",
+      "url": "glossary/#branch",
+      "keywords": "pull-request merge-conflict",
+      "text": "A separate line of work in Git so you can build a feature without breaking main."
+    },
+    {
+      "id": 201,
+      "kind": "term",
+      "title": "Bug card",
+      "page": "Glossary",
+      "url": "glossary/#bug-card",
+      "keywords": "peer-user-test",
+      "text": "A short entry in BUGS.md recording what happened, steps to reproduce, expected behaviour and severity."
+    },
+    {
+      "id": 202,
+      "kind": "term",
+      "title": "Checkpointer",
+      "page": "Glossary",
+      "url": "glossary/#checkpointer",
+      "keywords": "thread-id human-in-the-loop",
+      "text": "Saves an agent's state at each step so it can pause for human approval and resume later."
+    },
+    {
+      "id": 203,
+      "kind": "term",
+      "title": "ChromaDB",
+      "page": "Glossary",
+      "url": "glossary/#chromadb",
+      "keywords": "vector-store rag",
+      "text": "The lightweight local vector store used in this course to index and search team documents."
+    },
+    {
+      "id": 204,
+      "kind": "term",
+      "title": "Chunk and overlap",
+      "page": "Glossary",
+      "url": "glossary/#chunk",
+      "keywords": "rag embedding",
+      "text": "Splitting long documents into small pieces (800 chars) with shared overlap (100 chars) so sentences are not cut in half."
+    },
+    {
+      "id": 205,
+      "kind": "term",
+      "title": "Clone",
+      "page": "Glossary",
+      "url": "glossary/#clone",
+      "keywords": "working-folder branch",
+      "text": "Downloading a full copy of a GitHub repository and its commit history to your laptop."
+    },
+    {
+      "id": 206,
+      "kind": "term",
+      "title": "Code review",
+      "page": "Glossary",
+      "url": "glossary/#code-review",
+      "keywords": "pull-request git-restore",
+      "text": "Reading a teammate's or AI agent's diff line by line to catch bugs before merging."
+    },
+    {
+      "id": 207,
+      "kind": "term",
+      "title": "Coding agent",
+      "page": "Glossary",
+      "url": "glossary/#coding-agent",
+      "keywords": "agents-md agent-skill",
+      "text": "An AI assistant that reads repository files, edits code and runs terminal commands under your supervision."
+    },
+    {
+      "id": 208,
+      "kind": "term",
+      "title": "Cold start",
+      "page": "Glossary",
+      "url": "glossary/#cold-start",
+      "keywords": "deployment ephemeral-disk",
+      "text": "The 30 to 60 second delay when a free web service wakes up after 15 minutes of inactivity."
+    },
+    {
+      "id": 209,
+      "kind": "term",
+      "title": "Commit",
+      "page": "Glossary",
+      "url": "glossary/#commit",
+      "keywords": "git branch diff",
+      "text": "A saved snapshot of staged changes in Git with a short message describing why they were made."
+    },
+    {
+      "id": 210,
+      "kind": "term",
+      "title": "Constant-time comparison (hmac.compare_digest)",
+      "page": "Glossary",
+      "url": "glossary/#hmac",
+      "keywords": "authentication staff-token",
+      "text": "A Python function that compares two secret strings without leaking timing clues."
+    },
+    {
+      "id": 211,
+      "kind": "term",
+      "title": "Context engineering",
+      "page": "Glossary",
+      "url": "glossary/#context-engineering",
+      "keywords": "context-window agents-md skill-md",
+      "text": "Giving an AI agent the right files, specs and rules in its context window instead of guessing magic prompts."
+    },
+    {
+      "id": 212,
+      "kind": "term",
+      "title": "Context window",
+      "page": "Glossary",
+      "url": "glossary/#context-window",
+      "keywords": "context-engineering token",
+      "text": "The fixed amount of text an AI model can read at once; stuffing irrelevant files reduces quality."
+    },
+    {
+      "id": 213,
+      "kind": "term",
+      "title": "Continuous Integration (CI)",
+      "page": "Glossary",
+      "url": "glossary/#ci",
+      "keywords": "github-actions eval",
+      "text": "Automatically running tests and checks on every push and pull request so broken code cannot merge."
+    },
+    {
+      "id": 214,
+      "kind": "term",
+      "title": "Contrast ratio",
+      "page": "Glossary",
+      "url": "glossary/#contrast-ratio",
+      "keywords": "wcag design-token",
+      "text": "The measured brightness difference between text and its background."
+    },
+    {
+      "id": 215,
+      "kind": "term",
+      "title": "Conversational form-filling",
+      "page": "Glossary",
+      "url": "glossary/#conversational-form",
+      "keywords": "human-in-the-loop nl-navigation",
+      "text": "An AI-UX pattern where the agent asks for missing fields one at a time, then shows a review dialog."
+    },
+    {
+      "id": 216,
+      "kind": "term",
+      "title": "create_agent",
+      "page": "Glossary",
+      "url": "glossary/#create-agent",
+      "keywords": "agent langgraph interrupt-on",
+      "text": "LangChain 1.x helper that builds an agent loop with tools, prompt and middleware on top of LangGraph."
+    },
+    {
+      "id": 217,
+      "kind": "term",
+      "title": "Cross-Site Scripting (XSS)",
+      "page": "Glossary",
+      "url": "glossary/#xss",
+      "keywords": "owasp-llm input-validation",
+      "text": "A vulnerability where untrusted text is injected as executable HTML or JavaScript in a user's browser."
+    },
+    {
+      "id": 218,
+      "kind": "term",
+      "title": "Defence in depth",
+      "page": "Glossary",
+      "url": "glossary/#defence-in-depth",
+      "keywords": "prompt-injection least-privilege",
+      "text": "Layering multiple safeguards (system prompt rules, input validation, least privilege, human confirmation) so no single failure causes harm."
+    },
+    {
+      "id": 219,
+      "kind": "term",
+      "title": "Deployment",
+      "page": "Glossary",
+      "url": "glossary/#deployment",
+      "keywords": "cold-start ephemeral-disk",
+      "text": "Running your app on a public host such as Render so anyone can open it via HTTPS."
+    },
+    {
+      "id": 220,
+      "kind": "term",
+      "title": "Design token",
+      "page": "Glossary",
+      "url": "glossary/#design-token",
+      "keywords": "spacing-scale ai-slop",
+      "text": "A named CSS custom property for colour, spacing, font or border reused consistently across the UI."
+    },
+    {
+      "id": 221,
+      "kind": "term",
+      "title": "Diff",
+      "page": "Glossary",
+      "url": "glossary/#diff",
+      "keywords": "commit code-review",
+      "text": "A line-by-line comparison showing exactly what was added or removed in your files."
+    },
+    {
+      "id": 222,
+      "kind": "term",
+      "title": "Embedding",
+      "page": "Glossary",
+      "url": "glossary/#embedding",
+      "keywords": "vector-store chunk",
+      "text": "A list of numbers (for example 384 floats from all-MiniLM-L6-v2) capturing a text's meaning."
+    },
+    {
+      "id": 223,
+      "kind": "term",
+      "title": "Empty, loading and error states",
+      "page": "Glossary",
+      "url": "glossary/#ui-states",
+      "keywords": "ai-slop",
+      "text": "The three screens users see when there is no data yet, while waiting, or when a request fails."
+    },
+    {
+      "id": 224,
+      "kind": "term",
+      "title": "Environment variable",
+      "page": "Glossary",
+      "url": "glossary/#environment-variable",
+      "keywords": "dotenv key-rotation",
+      "text": "A key-value setting supplied by the host or .env at runtime so secrets stay out of source code."
+    },
+    {
+      "id": 225,
+      "kind": "term",
+      "title": "Ephemeral disk",
+      "page": "Glossary",
+      "url": "glossary/#ephemeral-disk",
+      "keywords": "deployment cold-start",
+      "text": "Temporary storage on free hosts that wipes on sleep or redeploy, so SQLite data resets."
+    },
+    {
+      "id": 226,
+      "kind": "term",
+      "title": "Eval",
+      "page": "Glossary",
+      "url": "glossary/#eval",
+      "keywords": "promptfoo icontains",
+      "text": "An automated quality check for LLM answers that verifies meaning or required facts rather than exact strings."
+    },
+    {
+      "id": 227,
+      "kind": "term",
+      "title": "Exponential backoff",
+      "page": "Glossary",
+      "url": "glossary/#backoff",
+      "keywords": "http-429 fallback-model",
+      "text": "Waiting progressively longer between retries (for example 1s, 2s, 4s) after a rate-limit error."
+    },
+    {
+      "id": 228,
+      "kind": "term",
+      "title": "Fallback model",
+      "page": "Glossary",
+      "url": "glossary/#fallback-model",
+      "keywords": "http-429 rate-limit",
+      "text": "A backup LLM provider (such as Gemini) automatically tried when the primary provider (Groq) fails."
+    },
+    {
+      "id": 229,
+      "kind": "term",
+      "title": "FastAPI",
+      "page": "Glossary",
+      "url": "glossary/#fastapi",
+      "keywords": "pydantic rest-api",
+      "text": "A modern Python web framework for building JSON APIs with automatic Pydantic validation and /docs."
+    },
+    {
+      "id": 230,
+      "kind": "term",
+      "title": "Fixture",
+      "page": "Glossary",
+      "url": "glossary/#fixture",
+      "keywords": "ci acceptance-criteria",
+      "text": "A reusable pytest setup function that prepares a fresh test database or client before each test."
+    },
+    {
+      "id": 231,
+      "kind": "term",
+      "title": "Focus ring",
+      "page": "Glossary",
+      "url": "glossary/#focus-ring",
+      "keywords": "wcag semantic-html",
+      "text": "A clear visible outline around the currently focused link, button or input during keyboard navigation."
+    },
+    {
+      "id": 232,
+      "kind": "term",
+      "title": "Frontend",
+      "page": "Glossary",
+      "url": "glossary/#frontend",
+      "keywords": "backend semantic-html",
+      "text": "The HTML, CSS and JavaScript running in the user's web browser."
+    },
+    {
+      "id": 233,
+      "kind": "term",
+      "title": "Frontmatter",
+      "page": "Glossary",
+      "url": "glossary/#frontmatter",
+      "keywords": "skill-md",
+      "text": "YAML metadata between --- lines at the top of SKILL.md defining name and description."
+    },
+    {
+      "id": 234,
+      "kind": "term",
+      "title": "Functional requirement",
+      "page": "Glossary",
+      "url": "glossary/#functional-requirement",
+      "keywords": "non-functional-requirement user-story",
+      "text": "Something visible the app must do, such as submitting a form or showing a status."
+    },
+    {
+      "id": 235,
+      "kind": "term",
+      "title": "Git",
+      "page": "Glossary",
+      "url": "glossary/#git",
+      "keywords": "github commit branch",
+      "text": "A local version control system that tracks file history through commits and branches."
+    },
+    {
+      "id": 236,
+      "kind": "term",
+      "title": "git restore",
+      "page": "Glossary",
+      "url": "glossary/#git-restore",
+      "keywords": "git-revert working-folder",
+      "text": "Discards uncommitted edits in your working folder and puts a file back to the last commit."
+    },
+    {
+      "id": 237,
+      "kind": "term",
+      "title": "git revert",
+      "page": "Glossary",
+      "url": "glossary/#git-revert",
+      "keywords": "git-restore branch",
+      "text": "Creates a new commit that safely undoes an earlier bad commit without rewriting shared history."
+    },
+    {
+      "id": 238,
+      "kind": "term",
+      "title": "GitHub",
+      "page": "Glossary",
+      "url": "glossary/#github",
+      "keywords": "git pull-request github-actions",
+      "text": "A cloud platform for hosting Git repositories, reviewing pull requests and running GitHub Actions CI."
+    },
+    {
+      "id": 239,
+      "kind": "term",
+      "title": "GitHub Actions",
+      "page": "Glossary",
+      "url": "glossary/#github-actions",
+      "keywords": "ci",
+      "text": "GitHub's built-in automation runner configured via YAML files in .github/workflows/."
+    },
+    {
+      "id": 240,
+      "kind": "term",
+      "title": "Grounded answer",
+      "page": "Glossary",
+      "url": "glossary/#grounded-answer",
+      "keywords": "rag hallucination",
+      "text": "A model reply backed strictly by retrieved document chunks, with filenames cited."
+    },
+    {
+      "id": 241,
+      "kind": "term",
+      "title": "Hallucination",
+      "page": "Glossary",
+      "url": "glossary/#hallucination",
+      "keywords": "rag grounded-answer",
+      "text": "When an LLM invents plausible-sounding facts, fees or citations that are not true."
+    },
+    {
+      "id": 242,
+      "kind": "term",
+      "title": "Health check",
+      "page": "Glossary",
+      "url": "glossary/#health-check",
+      "keywords": "deployment",
+      "text": "A lightweight GET /api/health endpoint the host pings to verify the app started cleanly."
+    },
+    {
+      "id": 243,
+      "kind": "term",
+      "title": "HTTP 429 Too Many Requests",
+      "page": "Glossary",
+      "url": "glossary/#http-429",
+      "keywords": "rate-limit fallback-model",
+      "text": "The status code returned when your app exceeds a provider's rate limit."
+    },
+    {
+      "id": 244,
+      "kind": "term",
+      "title": "HTTP status code",
+      "page": "Glossary",
+      "url": "glossary/#status-code",
+      "keywords": "rest-api http-429",
+      "text": "A three-digit number telling the client how a request went, such as 200 OK, 201 Created, 401, 422 or 429."
+    },
+    {
+      "id": 245,
+      "kind": "term",
+      "title": "Human-in-the-loop (HITL)",
+      "page": "Glossary",
+      "url": "glossary/#human-in-the-loop",
+      "keywords": "interrupt-on least-privilege",
+      "text": "Pausing an agent before a write or risky action so a human reviews and approves it first."
+    },
+    {
+      "id": 246,
+      "kind": "term",
+      "title": "icontains",
+      "page": "Glossary",
+      "url": "glossary/#icontains",
+      "keywords": "promptfoo eval",
+      "text": "A promptfoo assertion checking that the model's answer contains a required word or phrase, ignoring case."
+    },
+    {
+      "id": 247,
+      "kind": "term",
+      "title": "init_chat_model",
+      "page": "Glossary",
+      "url": "glossary/#init-chat-model",
+      "keywords": "langchain local-vs-hosted",
+      "text": "LangChain 1.x helper that swaps between providers like ollama:llama3.2:3b and groq:openai/gpt-oss-20b in one line."
+    },
+    {
+      "id": 248,
+      "kind": "term",
+      "title": "Input validation",
+      "page": "Glossary",
+      "url": "glossary/#input-validation",
+      "keywords": "staff-token pydantic",
+      "text": "Checking every request's fields and types on the backend before saving or passing to tools."
+    },
+    {
+      "id": 249,
+      "kind": "term",
+      "title": "interrupt_on",
+      "page": "Glossary",
+      "url": "glossary/#interrupt-on",
+      "keywords": "human-in-the-loop create-agent",
+      "text": "Middleware setting telling the agent which tools (such as submit_certificate_request) must pause for approval."
+    },
+    {
+      "id": 250,
+      "kind": "term",
+      "title": "Key rotation",
+      "page": "Glossary",
+      "url": "glossary/#key-rotation",
+      "keywords": "dotenv environment-variable",
+      "text": "Revoking a leaked or old API key immediately, creating a new one and updating every environment."
+    },
+    {
+      "id": 251,
+      "kind": "term",
+      "title": "LangChain",
+      "page": "Glossary",
+      "url": "glossary/#langchain",
+      "keywords": "init-chat-model langgraph",
+      "text": "A Python library providing a consistent interface (such as init_chat_model) across LLM providers."
+    },
+    {
+      "id": 252,
+      "kind": "term",
+      "title": "LangGraph",
+      "page": "Glossary",
+      "url": "glossary/#langgraph",
+      "keywords": "checkpointer thread-id",
+      "text": "The graph runtime underneath create_agent managing state, model/tool nodes, edges and pause points."
+    },
+    {
+      "id": 253,
+      "kind": "term",
+      "title": "Large Language Model (LLM)",
+      "page": "Glossary",
+      "url": "glossary/#llm",
+      "keywords": "token temperature",
+      "text": "A neural network trained on text that predicts tokens to answer questions, write code or call tools."
+    },
+    {
+      "id": 254,
+      "kind": "term",
+      "title": "Least privilege",
+      "page": "Glossary",
+      "url": "glossary/#least-privilege",
+      "keywords": "defence-in-depth human-in-the-loop",
+      "text": "Giving an agent only the minimum tools and inputs it needs (for example, no delete tool)."
+    },
+    {
+      "id": 255,
+      "kind": "term",
+      "title": "LLM-as-judge",
+      "page": "Glossary",
+      "url": "glossary/#llm-as-judge",
+      "keywords": "eval promptfoo",
+      "text": "Using a grading LLM in an eval suite to score whether an app reply is accurate, polite and grounded."
+    },
+    {
+      "id": 256,
+      "kind": "term",
+      "title": "Local vs hosted model",
+      "page": "Glossary",
+      "url": "glossary/#local-vs-hosted",
+      "keywords": "parameters token",
+      "text": "Local models run on your laptop via Ollama (private, offline); hosted models run on remote servers like Groq (faster, larger)."
+    },
+    {
+      "id": 257,
+      "kind": "term",
+      "title": "MCP (Model Context Protocol)",
+      "page": "Glossary",
+      "url": "glossary/#mcp",
+      "keywords": "stdio mcp-inspector",
+      "text": "An open standard (like USB-C for AI tools) letting any MCP-aware agent talk to a reusable tool server."
+    },
+    {
+      "id": 258,
+      "kind": "term",
+      "title": "MCP Inspector",
+      "page": "Glossary",
+      "url": "glossary/#mcp-inspector",
+      "keywords": "mcp",
+      "text": "A visual browser tool for calling and debugging MCP server tools directly without an LLM."
+    },
+    {
+      "id": 259,
+      "kind": "term",
+      "title": "Merge conflict",
+      "page": "Glossary",
+      "url": "glossary/#merge-conflict",
+      "keywords": "branch pull-request",
+      "text": "What happens when two branches edit the same lines of a file and Git asks a human to pick."
+    },
+    {
+      "id": 260,
+      "kind": "term",
+      "title": "Message roles (system, user, assistant)",
+      "page": "Glossary",
+      "url": "glossary/#message-roles",
+      "keywords": "system-prompt temperature",
+      "text": "The three labelled turns in an LLM chat request separating rules, user input and prior replies."
+    },
+    {
+      "id": 261,
+      "kind": "term",
+      "title": "Monolith",
+      "page": "Glossary",
+      "url": "glossary/#monolith",
+      "keywords": "rest-api",
+      "text": "A single web app combining frontend static files, backend routes and database access in one codebase."
+    },
+    {
+      "id": 262,
+      "kind": "term",
+      "title": "Natural-language navigation",
+      "page": "Glossary",
+      "url": "glossary/#nl-navigation",
+      "keywords": "conversational-form least-privilege",
+      "text": "Letting a user ask in plain English to open a page, backed by an allow-listed navigate_to tool."
+    },
+    {
+      "id": 263,
+      "kind": "term",
+      "title": "Non-functional requirement",
+      "page": "Glossary",
+      "url": "glossary/#non-functional-requirement",
+      "keywords": "functional-requirement acceptance-criteria",
+      "text": "A quality rule describing how fast, safe, accessible or reliable the app must be."
+    },
+    {
+      "id": 264,
+      "kind": "term",
+      "title": "Ollama",
+      "page": "Glossary",
+      "url": "glossary/#ollama",
+      "keywords": "local-vs-hosted llm",
+      "text": "A desktop tool that runs open-weight LLMs locally on your laptop with zero internet or rate limits."
+    },
+    {
+      "id": 265,
+      "kind": "term",
+      "title": "Out of scope",
+      "page": "Glossary",
+      "url": "glossary/#out-of-scope",
+      "keywords": "user-story context-engineering",
+      "text": "An explicit list of features you will not build so agents and teammates do not add unrequested work."
+    },
+    {
+      "id": 266,
+      "kind": "term",
+      "title": "OWASP Top 10 for LLM Apps",
+      "page": "Glossary",
+      "url": "glossary/#owasp-llm",
+      "keywords": "prompt-injection xss",
+      "text": "An industry security checklist covering top AI risks such as prompt injection, sensitive data disclosure and insecure output handling."
+    },
+    {
+      "id": 267,
+      "kind": "term",
+      "title": "Parameters",
+      "page": "Glossary",
+      "url": "glossary/#parameters",
+      "keywords": "local-vs-hosted",
+      "text": "The billions of learned weights inside a model (for example 3B fits on an 8 GB laptop)."
+    },
+    {
+      "id": 268,
+      "kind": "term",
+      "title": "Peer user test",
+      "page": "Glossary",
+      "url": "glossary/#peer-user-test",
+      "keywords": "bug-card",
+      "text": "Having another team test your deployed live URL on real tasks and logging issues in BUGS.md."
+    },
+    {
+      "id": 269,
+      "kind": "term",
+      "title": "Pinned version",
+      "page": "Glossary",
+      "url": "glossary/#pinned-version",
+      "keywords": "requirements-txt",
+      "text": "Locking a library to an exact version such as langchain==1.7.0 so updates do not break working code."
+    },
+    {
+      "id": 270,
+      "kind": "term",
+      "title": "Prompt injection",
+      "page": "Glossary",
+      "url": "glossary/#prompt-injection",
+      "keywords": "defence-in-depth least-privilege",
+      "text": "Malicious instructions hidden inside user text or retrieved documents trying to hijack the agent."
+    },
+    {
+      "id": 271,
+      "kind": "term",
+      "title": "promptfoo",
+      "page": "Glossary",
+      "url": "glossary/#promptfoo",
+      "keywords": "eval icontains",
+      "text": "An open-source CLI tool that runs YAML-defined eval suites locally and in GitHub Actions CI."
+    },
+    {
+      "id": 272,
+      "kind": "term",
+      "title": "Published skill pack",
+      "page": "Glossary",
+      "url": "glossary/#published-skill-pack",
+      "keywords": "agent-skill",
+      "text": "A reusable set of skills shared by experts, such as Google's Modern Web Guidance."
+    },
+    {
+      "id": 273,
+      "kind": "term",
+      "title": "Pull request (PR)",
+      "page": "Glossary",
+      "url": "glossary/#pull-request",
+      "keywords": "branch code-review",
+      "text": "A request on GitHub asking teammates to review your branch before merging it into main."
+    },
+    {
+      "id": 274,
+      "kind": "term",
+      "title": "Pydantic",
+      "page": "Glossary",
+      "url": "glossary/#pydantic",
+      "keywords": "structured-output",
+      "text": "A Python library that validates data shapes and catches missing or invalid fields automatically."
+    },
+    {
+      "id": 275,
+      "kind": "term",
+      "title": "pytest",
+      "page": "Glossary",
+      "url": "glossary/#pytest",
+      "keywords": "test-client ci",
+      "text": "A Python testing framework used to run fast automated checks on your backend routes and logic."
+    },
+    {
+      "id": 276,
+      "kind": "term",
+      "title": "RAG (Retrieval-Augmented Generation)",
+      "page": "Glossary",
+      "url": "glossary/#rag",
+      "keywords": "embedding chunk vector-store",
+      "text": "Searching your own documents for relevant chunks and passing them to the LLM so it answers with sources."
+    },
+    {
+      "id": 277,
+      "kind": "term",
+      "title": "Rate limit",
+      "page": "Glossary",
+      "url": "glossary/#rate-limit",
+      "keywords": "http-429 fallback-model",
+      "text": "A provider cap on requests or tokens per minute/day (RPM, RPD, TPM, TPD)."
+    },
+    {
+      "id": 278,
+      "kind": "term",
+      "title": "Regression test",
+      "page": "Glossary",
+      "url": "glossary/#regression-test",
+      "keywords": "pytest ci",
+      "text": "An automated test written to reproduce a bug so that once fixed, the same bug can never silently return."
+    },
+    {
+      "id": 279,
+      "kind": "term",
+      "title": "requirements.txt",
+      "page": "Glossary",
+      "url": "glossary/#requirements-txt",
+      "keywords": "venv pinned-version",
+      "text": "The list of Python packages and exact versions needed to run the app on any machine."
+    },
+    {
+      "id": 280,
+      "kind": "term",
+      "title": "REST API",
+      "page": "Glossary",
+      "url": "glossary/#rest-api",
+      "keywords": "monolith status-code",
+      "text": "A standard way for a browser to talk to a backend using HTTP verbs (GET, POST, PATCH) and JSON."
+    },
+    {
+      "id": 281,
+      "kind": "term",
+      "title": "Semantic HTML",
+      "page": "Glossary",
+      "url": "glossary/#semantic-html",
+      "keywords": "wcag focus-ring",
+      "text": "Using meaningful HTML tags (<main>, <nav>, <button>, <label>) instead of generic <div> elements."
+    },
+    {
+      "id": 282,
+      "kind": "term",
+      "title": "SKILL.md",
+      "page": "Glossary",
+      "url": "glossary/#skill-md",
+      "keywords": "agent-skill frontmatter",
+      "text": "The instruction file inside an agent skill, containing YAML frontmatter and detailed guidelines."
+    },
+    {
+      "id": 283,
+      "kind": "term",
+      "title": "Source citation",
+      "page": "Glossary",
+      "url": "glossary/#citation",
+      "keywords": "rag grounded-answer",
+      "text": "Showing the exact document filename that supported a RAG answer."
+    },
+    {
+      "id": 284,
+      "kind": "term",
+      "title": "Spacing scale",
+      "page": "Glossary",
+      "url": "glossary/#spacing-scale",
+      "keywords": "design-token",
+      "text": "A small fixed set of spacing steps (4, 8, 16, 24, 32, 48, 64 px) that keeps layouts balanced."
+    },
+    {
+      "id": 285,
+      "kind": "term",
+      "title": "Specification (SPEC.md)",
+      "page": "Glossary",
+      "url": "glossary/#specification",
+      "keywords": "acceptance-criteria out-of-scope",
+      "text": "A clear written document defining users, goals, non-goals and testable acceptance criteria before coding."
+    },
+    {
+      "id": 286,
+      "kind": "term",
+      "title": "Speech-to-text (STT)",
+      "page": "Glossary",
+      "url": "glossary/#stt",
+      "keywords": "tts whisper",
+      "text": "Converting recorded audio into text, using Groq's whisper-large-v3-turbo in this course."
+    },
+    {
+      "id": 287,
+      "kind": "term",
+      "title": "Staff token (X-Api-Token)",
+      "page": "Glossary",
+      "url": "glossary/#staff-token",
+      "keywords": "input-validation",
+      "text": "A secret HTTP header checked on staff-only routes like PATCH /api/requests/{id}, returning 401 if missing."
+    },
+    {
+      "id": 288,
+      "kind": "term",
+      "title": "Stakeholder",
+      "page": "Glossary",
+      "url": "glossary/#stakeholder",
+      "keywords": "functional-requirement",
+      "text": "Any person affected by the software, such as students, office clerks and HODs."
+    },
+    {
+      "id": 289,
+      "kind": "term",
+      "title": "stdio transport",
+      "page": "Glossary",
+      "url": "glossary/#stdio",
+      "keywords": "mcp",
+      "text": "Running an MCP server as a local subprocess that talks over standard input and output."
+    },
+    {
+      "id": 290,
+      "kind": "term",
+      "title": "Streaming",
+      "page": "Glossary",
+      "url": "glossary/#streaming",
+      "keywords": "llm ui-states",
+      "text": "Sending LLM tokens to the browser incrementally as they are generated rather than waiting for the full reply."
+    },
+    {
+      "id": 291,
+      "kind": "term",
+      "title": "Structured output",
+      "page": "Glossary",
+      "url": "glossary/#structured-output",
+      "keywords": "pydantic langchain",
+      "text": "Forcing an LLM to return validated JSON matching a schema such as a Pydantic model."
+    },
+    {
+      "id": 292,
+      "kind": "term",
+      "title": "System prompt",
+      "page": "Glossary",
+      "url": "glossary/#system-prompt",
+      "keywords": "message-roles prompt-injection",
+      "text": "Instructions set by your code defining the model's Role, Scope, Rules, Style and Safety."
+    },
+    {
+      "id": 293,
+      "kind": "term",
+      "title": "Temperature",
+      "page": "Glossary",
+      "url": "glossary/#temperature",
+      "keywords": "message-roles",
+      "text": "A setting controlling randomness: low (0.0 to 0.2) gives consistent facts; higher values give more varied wording."
+    },
+    {
+      "id": 294,
+      "kind": "term",
+      "title": "TestClient",
+      "page": "Glossary",
+      "url": "glossary/#test-client",
+      "keywords": "pytest fastapi",
+      "text": "FastAPI's built-in helper that lets pytest call your HTTP routes in memory without starting a live server."
+    },
+    {
+      "id": 295,
+      "kind": "term",
+      "title": "Text-to-speech (TTS)",
+      "page": "Glossary",
+      "url": "glossary/#tts",
+      "keywords": "stt",
+      "text": "Reading an assistant's reply aloud using the browser's built-in speechSynthesis API."
+    },
+    {
+      "id": 296,
+      "kind": "term",
+      "title": "Think-aloud test",
+      "page": "Glossary",
+      "url": "glossary/#think-aloud",
+      "keywords": "throwaway-prototype user-story",
+      "text": "A usability test where a user narrates what they expect while completing real tasks without hints."
+    },
+    {
+      "id": 297,
+      "kind": "term",
+      "title": "thread_id",
+      "page": "Glossary",
+      "url": "glossary/#thread-id",
+      "keywords": "checkpointer",
+      "text": "An identifier linking a user's conversation turns and paused approval state in the checkpointer."
+    },
+    {
+      "id": 298,
+      "kind": "term",
+      "title": "Throwaway prototype",
+      "page": "Glossary",
+      "url": "glossary/#throwaway-prototype",
+      "keywords": "vibe-coding think-aloud",
+      "text": "A fast, rough mockup built only to test an idea with users and then discarded."
+    },
+    {
+      "id": 299,
+      "kind": "term",
+      "title": "Token",
+      "page": "Glossary",
+      "url": "glossary/#token",
+      "keywords": "context-window rate-limit",
+      "text": "A chunk of text a model reads or writes, roughly three-quarters of an English word."
+    },
+    {
+      "id": 300,
+      "kind": "term",
+      "title": "Tool",
+      "page": "Glossary",
+      "url": "glossary/#tool",
+      "keywords": "tool-calling agent",
+      "text": "A Python function described to an LLM by name, docstring and typed arguments so the model can ask to run it."
+    },
+    {
+      "id": 301,
+      "kind": "term",
+      "title": "Tool calling",
+      "page": "Glossary",
+      "url": "glossary/#tool-calling",
+      "keywords": "tool agent",
+      "text": "When a model replies with structured JSON requesting a function call instead of plain text; your code runs it."
+    },
+    {
+      "id": 302,
+      "kind": "term",
+      "title": "User story",
+      "page": "Glossary",
+      "url": "glossary/#user-story",
+      "keywords": "acceptance-criteria out-of-scope",
+      "text": "A short requirement written from a user's point of view: As a [role], I want [goal], so that [benefit]."
+    },
+    {
+      "id": 303,
+      "kind": "term",
+      "title": "Vector store",
+      "page": "Glossary",
+      "url": "glossary/#vector-store",
+      "keywords": "chromadb embedding",
+      "text": "A database that stores embeddings and finds the closest matching chunks by meaning."
+    },
+    {
+      "id": 304,
+      "kind": "term",
+      "title": "Vibe coding",
+      "page": "Glossary",
+      "url": "glossary/#vibe-coding",
+      "keywords": "throwaway-prototype ai-first",
+      "text": "Prompting AI for whole screens without reading the code. Useful for throwaway prototypes, unsafe for production."
+    },
+    {
+      "id": 305,
+      "kind": "term",
+      "title": "Virtual environment (.venv)",
+      "page": "Glossary",
+      "url": "glossary/#venv",
+      "keywords": "requirements-txt pinned-version",
+      "text": "An isolated Python folder per project so packages do not clash across projects."
+    },
+    {
+      "id": 306,
+      "kind": "term",
+      "title": "WCAG 2.2 AA",
+      "page": "Glossary",
+      "url": "glossary/#wcag",
+      "keywords": "contrast-ratio focus-ring",
+      "text": "The international Web Content Accessibility Guidelines standard for contrast, keyboard access and readable structure."
+    },
+    {
+      "id": 307,
+      "kind": "term",
+      "title": "Whisper",
+      "page": "Glossary",
+      "url": "glossary/#whisper",
+      "keywords": "stt",
+      "text": "Open speech recognition model hosted on Groq as whisper-large-v3-turbo for fast voice input."
+    },
+    {
+      "id": 308,
+      "kind": "term",
+      "title": "Working folder",
+      "page": "Glossary",
+      "url": "glossary/#working-folder",
+      "keywords": "branch clone",
+      "text": "The directory on your laptop where you edit files before staging them in Git."
+    },
+    {
+      "id": 309,
+      "kind": "tool",
+      "title": "Git, GitHub and GitHub CLI",
+      "page": "Tools",
+      "url": "tools/#tool-git-github",
+      "keywords": "git-and-github",
+      "text": "Version control, teamwork, pull requests and sign-in.. Free public and private repositories on GitHub; Git and GitHub CLI are open source."
+    },
+    {
+      "id": 310,
+      "kind": "tool",
+      "title": "GitHub Education (Student Developer Pack)",
+      "page": "Tools",
+      "url": "tools/#tool-github-education",
+      "keywords": "setup context-and-skills",
+      "text": "Free GitHub Copilot and student developer benefits.. Free for verified students using a college email and ID card."
+    },
+    {
+      "id": 311,
+      "kind": "tool",
+      "title": "Visual Studio Code",
+      "page": "Tools",
+      "url": "tools/#tool-vscode",
+      "keywords": "setup",
+      "text": "Primary code editor with Python extension and terminal.. Free desktop editor from Microsoft."
+    },
+    {
+      "id": 312,
+      "kind": "tool",
+      "title": "Python 3.12 / 3.13 (3.11+), venv and pip",
+      "page": "Tools",
+      "url": "tools/#tool-python",
+      "keywords": "secrets how-web-apps-work",
+      "text": "Backend programming language, virtual environments and packages.. Free and open source."
+    },
+    {
+      "id": 313,
+      "kind": "tool",
+      "title": "Node.js LTS (v22+), npm and npx",
+      "page": "Tools",
+      "url": "tools/#tool-nodejs",
+      "keywords": "mcp-and-safety evals",
+      "text": "Runs MCP Inspector and promptfoo evals without global installs.. Free and open source."
+    },
+    {
+      "id": 314,
+      "kind": "tool",
+      "title": "ChatGPT, Gemini and Claude (browser chats)",
+      "page": "Tools",
+      "url": "tools/#tool-free-chats",
+      "keywords": "requirements-and-specs context-and-skills",
+      "text": "Drafting prototypes, SPEC/DESIGN/TASKS and route B for every build step.. Free web tiers with daily or rolling message limits; switch between them if one hits a limit."
+    },
+    {
+      "id": 315,
+      "kind": "tool",
+      "title": "Google Stitch",
+      "page": "Tools",
+      "url": "tools/#tool-stitch",
+      "keywords": "requirements-and-specs",
+      "text": "Quick UI mockups from text prompts for the throwaway prototype.. Free with a daily credit allowance resetting every 24 hours; sign in with Google."
+    },
+    {
+      "id": 316,
+      "kind": "tool",
+      "title": "Google Antigravity",
+      "page": "Tools",
+      "url": "tools/#tool-antigravity",
+      "keywords": "context-and-skills ui-quality",
+      "text": "Main AI coding agent IDE (route A) from Day 3 onward.. Free plan with a weekly quota using Gemini models; sign in with a personal Google account."
+    },
+    {
+      "id": 317,
+      "kind": "tool",
+      "title": "GitHub Copilot (Agent mode) in VS Code",
+      "page": "Tools",
+      "url": "tools/#tool-copilot",
+      "keywords": "context-and-skills",
+      "text": "Optional second AI coding agent inside VS Code.. Free via GitHub Student Developer Pack or limited free plan."
+    },
+    {
+      "id": 318,
+      "kind": "tool",
+      "title": "Modern Web Guidance skill pack",
+      "page": "Tools",
+      "url": "tools/#tool-modern-web-guidance",
+      "keywords": "context-and-skills ui-quality",
+      "text": "Published skill pack for current HTML, CSS and browser API practices.. Free open-source skill repository."
+    },
+    {
+      "id": 319,
+      "kind": "tool",
+      "title": "FastAPI, Uvicorn, SQLite, pytest and httpx",
+      "page": "Tools",
+      "url": "tools/#tool-fastapi-stack",
+      "keywords": "how-web-apps-work testing-and-ci",
+      "text": "Web backend, local database and automated API tests.. Free open-source Python packages (pinned in requirements.txt)."
+    },
+    {
+      "id": 320,
+      "kind": "tool",
+      "title": "GitHub Actions",
+      "page": "Tools",
+      "url": "tools/#tool-github-actions",
+      "keywords": "testing-and-ci evals",
+      "text": "Continuous integration running pytest tests and promptfoo evals on every push and PR.. Free for public repositories and generous monthly minutes for private repos."
+    },
+    {
+      "id": 321,
+      "kind": "tool",
+      "title": "Groq (gpt-oss-20b, gpt-oss-120b, whisper-large-v3-turbo)",
+      "page": "Tools",
+      "url": "tools/#tool-groq",
+      "keywords": "llms-from-code rag ai-ux",
+      "text": "Fast hosted LLMs and speech-to-text transcription.. Free plan with no card; roughly 1,000 requests and 200,000 tokens per day per model (check your console limits page)."
+    },
+    {
+      "id": 322,
+      "kind": "tool",
+      "title": "Ollama (llama3.2:3b, qwen3.5:4b, gemma4:e2b)",
+      "page": "Tools",
+      "url": "tools/#tool-ollama",
+      "keywords": "setup llms-from-code",
+      "text": "Runs open AI models locally on your laptop with no internet and no key.. Free and open source; requires about 13 GB disk space for all three models."
+    },
+    {
+      "id": 323,
+      "kind": "tool",
+      "title": "LangChain 1.x, langchain-groq and langchain-ollama",
+      "page": "Tools",
+      "url": "tools/#tool-langchain",
+      "keywords": "llms-from-code rag agents-and-tools",
+      "text": "Unified interface for calling local and hosted models and structured output.. Free open-source Python libraries (pinned to langchain==1.7.0)."
+    },
+    {
+      "id": 324,
+      "kind": "tool",
+      "title": "ChromaDB with all-MiniLM-L6-v2",
+      "page": "Tools",
+      "url": "tools/#tool-chromadb",
+      "keywords": "rag",
+      "text": "Local vector store and built-in embedding model for RAG.. Free open-source library (pinned to chromadb==1.5.9, tokenizers==0.23.3)."
+    },
+    {
+      "id": 325,
+      "kind": "tool",
+      "title": "LangGraph, MCP Python SDK and langchain-mcp-adapters",
+      "page": "Tools",
+      "url": "tools/#tool-langgraph-mcp",
+      "keywords": "agents-and-tools mcp-and-safety",
+      "text": "Agent execution loop, FastMCP tool server and client adapters.. Free open-source libraries (langgraph==1.3.3, mcp==1.30.0)."
+    },
+    {
+      "id": 326,
+      "kind": "tool",
+      "title": "MCP Inspector",
+      "page": "Tools",
+      "url": "tools/#tool-mcp-inspector",
+      "keywords": "mcp-and-safety",
+      "text": "Browser tool to test an MCP server directly without an LLM.. Free via npx @modelcontextprotocol/inspector."
+    },
+    {
+      "id": 327,
+      "kind": "tool",
+      "title": "Google AI Studio and Gemini (gemini-3.8-flash)",
+      "page": "Tools",
+      "url": "tools/#tool-google-ai-studio",
+      "keywords": "rate-limits-and-fallbacks",
+      "text": "Backup LLM provider when Groq returns HTTP 429.. Free API tier with no credit card; tight daily limits on Flash models."
+    },
+    {
+      "id": 328,
+      "kind": "tool",
+      "title": "promptfoo",
+      "page": "Tools",
+      "url": "tools/#tool-promptfoo",
+      "keywords": "evals",
+      "text": "Automated LLM evals using plain-text checks locally and in CI.. Free open-source CLI via npx promptfoo."
+    },
+    {
+      "id": 329,
+      "kind": "tool",
+      "title": "Render (Free Web Service)",
+      "page": "Tools",
+      "url": "tools/#tool-render",
+      "keywords": "deployment",
+      "text": "Hosts the FastAPI app at a public HTTPS URL.. 750 free hours/month per workspace, 512 MB RAM, spins down after 15 min idle, ephemeral disk."
+    },
+    {
+      "id": 330,
+      "kind": "tool",
+      "title": "sentence-transformers",
+      "page": "Tools",
+      "url": "tools/#tool-sentence-transformers",
+      "keywords": "rag",
+      "text": "Optional alternative local embedding library (laptop only).. Free open-source Python library; large download, not needed on Render free tier."
+    },
+    {
+      "id": 331,
+      "kind": "tool",
+      "title": "GitHub Spec Kit, Langfuse, Learn Git Branching, React + Vite",
+      "page": "Tools",
+      "url": "tools/#tool-bonus-ecosystem",
+      "keywords": "git-and-github requirements-and-specs evals ui-quality",
+      "text": "Go-further tools for spec automation, observability, Git practice and frontend frameworks.. Free open-source tools or free hobby tiers."
+    },
+    {
+      "id": 332,
+      "kind": "lab",
+      "title": "Lab 1, Part 0: Accounts you will need this week",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "setup/#part-c",
+      "keywords": "lab 1 part 0 day-1",
+      "text": "Setup, Git and GitHub Basics - Accounts you will need this week"
+    },
+    {
+      "id": 333,
+      "kind": "lab",
+      "title": "Lab 1, Part 1: Install the tools (Git, VS Code, Python, GitHub CLI)",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "setup/#part-b",
+      "keywords": "lab 1 part 1 day-1",
+      "text": "Setup, Git and GitHub Basics - Install the tools (Git, VS Code, Python, GitHub CLI)"
+    },
+    {
+      "id": 334,
+      "kind": "lab",
+      "title": "Lab 1, Part 2: Tell Git who you are (git config)",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "setup/#part-b",
+      "keywords": "lab 1 part 2 day-1",
+      "text": "Setup, Git and GitHub Basics - Tell Git who you are (git config)"
+    },
+    {
+      "id": 335,
+      "kind": "lab",
+      "title": "Lab 1, Part 3: Your first repository, step by step",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "topics/git-and-github/#build-first-repo",
+      "keywords": "lab 1 part 3 day-1",
+      "text": "Setup, Git and GitHub Basics - Your first repository, step by step"
+    },
+    {
+      "id": 336,
+      "kind": "lab",
+      "title": "Lab 1, Part 4: Create your team's repository",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "topics/git-and-github/#build-team-repo",
+      "keywords": "lab 1 part 4 day-1",
+      "text": "Setup, Git and GitHub Basics - Create your team's repository"
+    },
+    {
+      "id": 337,
+      "kind": "lab",
+      "title": "Lab 1, Part 5: Branches and pull requests (REQUIREMENTS.md)",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "topics/git-and-github/#build-branches-pr",
+      "keywords": "lab 1 part 5 day-1",
+      "text": "Setup, Git and GitHub Basics - Branches and pull requests (REQUIREMENTS.md)"
+    },
+    {
+      "id": 338,
+      "kind": "lab",
+      "title": "Lab 1, Part 6: Git as your safety net with AI",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "topics/git-and-github/#learn-safety-net",
+      "keywords": "lab 1 part 6 day-1",
+      "text": "Setup, Git and GitHub Basics - Git as your safety net with AI"
+    },
+    {
+      "id": 339,
+      "kind": "lab",
+      "title": "Lab 1, Part 7: Set up your AI model keys (.env and hello_groq.py)",
+      "page": "Lab 1: Setup, Git and GitHub Basics",
+      "url": "topics/secrets/#build-it",
+      "keywords": "lab 1 part 7 day-1",
+      "text": "Setup, Git and GitHub Basics - Set up your AI model keys (.env and hello_groq.py)"
+    },
+    {
+      "id": 340,
+      "kind": "lab",
+      "title": "Lab 2, Part 1: Build a throwaway prototype (Stitch, chat HTML, or paper)",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/requirements-and-specs/#build-it",
+      "keywords": "lab 2 part 1 day-2",
+      "text": "Prototyping, Requirements and Specs - Build a throwaway prototype (Stitch, chat HTML, or paper)"
+    },
+    {
+      "id": 341,
+      "kind": "lab",
+      "title": "Lab 2, Part 2: Test the prototype on a real user (think-aloud)",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/requirements-and-specs/#learn-user-testing",
+      "keywords": "lab 2 part 2 day-2",
+      "text": "Prototyping, Requirements and Specs - Test the prototype on a real user (think-aloud)"
+    },
+    {
+      "id": 342,
+      "kind": "lab",
+      "title": "Lab 2, Part 3: How the spec, design and tasks fit together",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/requirements-and-specs/#learn-spec-design-tasks",
+      "keywords": "lab 2 part 3 day-2",
+      "text": "Prototyping, Requirements and Specs - How the spec, design and tasks fit together"
+    },
+    {
+      "id": 343,
+      "kind": "lab",
+      "title": "Lab 2, Part 4: Write SPEC.md",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/requirements-and-specs/#build-it",
+      "keywords": "lab 2 part 4 day-2",
+      "text": "Prototyping, Requirements and Specs - Write SPEC.md"
+    },
+    {
+      "id": 344,
+      "kind": "lab",
+      "title": "Lab 2, Part 5: Write DESIGN.md (architecture diagram and API contract)",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/how-web-apps-work/#build-it",
+      "keywords": "lab 2 part 5 day-2",
+      "text": "Prototyping, Requirements and Specs - Write DESIGN.md (architecture diagram and API contract)"
+    },
+    {
+      "id": 345,
+      "kind": "lab",
+      "title": "Lab 2, Part 6: Write TASKS.md",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/requirements-and-specs/#build-it",
+      "keywords": "lab 2 part 6 day-2",
+      "text": "Prototyping, Requirements and Specs - Write TASKS.md"
+    },
+    {
+      "id": 346,
+      "kind": "lab",
+      "title": "Lab 2, Part 7: Merge today's work through a pull request",
+      "page": "Lab 2: Prototyping, Requirements and Specs",
+      "url": "topics/git-and-github/#build-branches-pr",
+      "keywords": "lab 2 part 7 day-2",
+      "text": "Prototyping, Requirements and Specs - Merge today's work through a pull request"
+    },
+    {
+      "id": 347,
+      "kind": "lab",
+      "title": "Lab 3, Part 1: Set up the project folders and Day 3 libraries",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/context-and-skills/#build-it",
+      "keywords": "lab 3 part 1 day-3",
+      "text": "Building the Web App with AI Coding Agents - Set up the project folders and Day 3 libraries"
+    },
+    {
+      "id": 348,
+      "kind": "lab",
+      "title": "Lab 3, Part 2: Give the agent its context (AGENTS.md and SKILL.md)",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/context-and-skills/#build-it",
+      "keywords": "lab 3 part 2 day-3",
+      "text": "Building the Web App with AI Coding Agents - Give the agent its context (AGENTS.md and SKILL.md)"
+    },
+    {
+      "id": 349,
+      "kind": "lab",
+      "title": "Lab 3, Part 3: Before and after: does the design skill matter?",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/ui-quality/#build-it",
+      "keywords": "lab 3 part 3 day-3",
+      "text": "Building the Web App with AI Coding Agents - Before and after: does the design skill matter?"
+    },
+    {
+      "id": 350,
+      "kind": "lab",
+      "title": "Lab 3, Part 4: Build the backend, one task at a time (FastAPI + SQLite)",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/how-web-apps-work/#build-it",
+      "keywords": "lab 3 part 4 day-3",
+      "text": "Building the Web App with AI Coding Agents - Build the backend, one task at a time (FastAPI + SQLite)"
+    },
+    {
+      "id": 351,
+      "kind": "lab",
+      "title": "Lab 3, Part 5: Build the frontend following the design-system skill",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/ui-quality/#build-it",
+      "keywords": "lab 3 part 5 day-3",
+      "text": "Building the Web App with AI Coding Agents - Build the frontend following the design-system skill"
+    },
+    {
+      "id": 352,
+      "kind": "lab",
+      "title": "Lab 3, Part 6: Tests from acceptance criteria (pytest)",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/testing-and-ci/#build-it",
+      "keywords": "lab 3 part 6 day-3",
+      "text": "Building the Web App with AI Coding Agents - Tests from acceptance criteria (pytest)"
+    },
+    {
+      "id": 353,
+      "kind": "lab",
+      "title": "Lab 3, Part 7: Continuous integration with GitHub Actions",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "topics/testing-and-ci/#build-it",
+      "keywords": "lab 3 part 7 day-3",
+      "text": "Building the Web App with AI Coding Agents - Continuous integration with GitHub Actions"
+    },
+    {
+      "id": 354,
+      "kind": "lab",
+      "title": "Lab 3, Part 8: End-of-day setup check (scripts/check_setup.py)",
+      "page": "Lab 3: Building the Web App with AI Coding Agents",
+      "url": "setup/#part-d",
+      "keywords": "lab 3 part 8 day-3",
+      "text": "Building the Web App with AI Coding Agents - End-of-day setup check (scripts/check_setup.py)"
+    },
+    {
+      "id": 355,
+      "kind": "lab",
+      "title": "Lab 4, Part 1: Install Day 4 libraries (LangChain, ChromaDB)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/llms-from-code/#build-it",
+      "keywords": "lab 4 part 1 day-4",
+      "text": "Adding an LLM, RAG and Voice - Install Day 4 libraries (LangChain, ChromaDB)"
+    },
+    {
+      "id": 356,
+      "kind": "lab",
+      "title": "Lab 4, Part 2: Local vs hosted models (scripts/compare_models.py)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/llms-from-code/#build-it",
+      "keywords": "lab 4 part 2 day-4",
+      "text": "Adding an LLM, RAG and Voice - Local vs hosted models (scripts/compare_models.py)"
+    },
+    {
+      "id": 357,
+      "kind": "lab",
+      "title": "Lab 4, Part 3: A raw API call, and what the settings do",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/llms-from-code/#learn-roles-temp",
+      "keywords": "lab 4 part 3 day-4",
+      "text": "Adding an LLM, RAG and Voice - A raw API call, and what the settings do"
+    },
+    {
+      "id": 358,
+      "kind": "lab",
+      "title": "Lab 4, Part 4: Write the app's system prompt (app/prompts.py)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/system-prompts/#build-it",
+      "keywords": "lab 4 part 4 day-4",
+      "text": "Adding an LLM, RAG and Voice - Write the app's system prompt (app/prompts.py)"
+    },
+    {
+      "id": 359,
+      "kind": "lab",
+      "title": "Lab 4, Part 5: Structured output (CertificateRequest with Pydantic)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/llms-from-code/#learn-structured-output",
+      "keywords": "lab 4 part 5 day-4",
+      "text": "Adding an LLM, RAG and Voice - Structured output (CertificateRequest with Pydantic)"
+    },
+    {
+      "id": 360,
+      "kind": "lab",
+      "title": "Lab 4, Part 6: RAG: answer from your own documents (app/rag.py)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/rag/#build-it",
+      "keywords": "lab 4 part 6 day-4",
+      "text": "Adding an LLM, RAG and Voice - RAG: answer from your own documents (app/rag.py)"
+    },
+    {
+      "id": 361,
+      "kind": "lab",
+      "title": "Lab 4, Part 7: The chat route and the chat page",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/rag/#build-it",
+      "keywords": "lab 4 part 7 day-4",
+      "text": "Adding an LLM, RAG and Voice - The chat route and the chat page"
+    },
+    {
+      "id": 362,
+      "kind": "lab",
+      "title": "Lab 4, Part 8: Voice input and output (Whisper and speechSynthesis)",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/ai-ux/#build-it",
+      "keywords": "lab 4 part 8 day-4",
+      "text": "Adding an LLM, RAG and Voice - Voice input and output (Whisper and speechSynthesis)"
+    },
+    {
+      "id": 363,
+      "kind": "lab",
+      "title": "Lab 4, Part 9: Tests, commit and PR",
+      "page": "Lab 4: Adding an LLM, RAG and Voice",
+      "url": "topics/system-prompts/#build-it",
+      "keywords": "lab 4 part 9 day-4",
+      "text": "Adding an LLM, RAG and Voice - Tests, commit and PR"
+    },
+    {
+      "id": 364,
+      "kind": "lab",
+      "title": "Lab 5, Part 1: Set up Day 5 libraries (langgraph, mcp, langchain-mcp-adapters)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/agents-and-tools/#build-it",
+      "keywords": "lab 5 part 1 day-5",
+      "text": "Agents, Tools and MCP - Set up Day 5 libraries (langgraph, mcp, langchain-mcp-adapters)"
+    },
+    {
+      "id": 365,
+      "kind": "lab",
+      "title": "Lab 5, Part 2: Tools and tool calling",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/agents-and-tools/#learn-tool-calling",
+      "keywords": "lab 5 part 2 day-5",
+      "text": "Agents, Tools and MCP - Tools and tool calling"
+    },
+    {
+      "id": 366,
+      "kind": "lab",
+      "title": "Lab 5, Part 3: The MCP server (helpdesk_mcp.py and MCP Inspector)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/mcp-and-safety/#build-it",
+      "keywords": "lab 5 part 3 day-5",
+      "text": "Agents, Tools and MCP - The MCP server (helpdesk_mcp.py and MCP Inspector)"
+    },
+    {
+      "id": 367,
+      "kind": "lab",
+      "title": "Lab 5, Part 4: The agent's system prompt (AGENT_PROMPT)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/system-prompts/#learn-agent-prompt",
+      "keywords": "lab 5 part 4 day-5",
+      "text": "Agents, Tools and MCP - The agent's system prompt (AGENT_PROMPT)"
+    },
+    {
+      "id": 368,
+      "kind": "lab",
+      "title": "Lab 5, Part 5: Build the agent (app/agent.py, chat.py, chat.js)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/agents-and-tools/#build-it",
+      "keywords": "lab 5 part 5 day-5",
+      "text": "Agents, Tools and MCP - Build the agent (app/agent.py, chat.py, chat.js)"
+    },
+    {
+      "id": 369,
+      "kind": "lab",
+      "title": "Lab 5, Part 6: Try the agent (conversational form-filling and navigation)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/ai-ux/#build-it",
+      "keywords": "lab 5 part 6 day-5",
+      "text": "Agents, Tools and MCP - Try the agent (conversational form-filling and navigation)"
+    },
+    {
+      "id": 370,
+      "kind": "lab",
+      "title": "Lab 5, Part 7: Prompt-injection test (notice-board.md)",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/mcp-and-safety/#build-it",
+      "keywords": "lab 5 part 7 day-5",
+      "text": "Agents, Tools and MCP - Prompt-injection test (notice-board.md)"
+    },
+    {
+      "id": 371,
+      "kind": "lab",
+      "title": "Lab 5, Part 8: Commit and PR",
+      "page": "Lab 5: Agents, Tools and MCP",
+      "url": "topics/git-and-github/#build-branches-pr",
+      "keywords": "lab 5 part 8 day-5",
+      "text": "Agents, Tools and MCP - Commit and PR"
+    },
+    {
+      "id": 372,
+      "kind": "lab",
+      "title": "Lab 6, Part 1: Accounts and keys (Gemini API key, Render, staff token)",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/deployment/#build-it",
+      "keywords": "lab 6 part 1 day-6",
+      "text": "Production Readiness and Deployment - Accounts and keys (Gemini API key, Render, staff token)"
+    },
+    {
+      "id": 373,
+      "kind": "lab",
+      "title": "Lab 6, Part 2: Rate limits and a backup model (429 and Gemini fallback)",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/rate-limits-and-fallbacks/#build-it",
+      "keywords": "lab 6 part 2 day-6",
+      "text": "Production Readiness and Deployment - Rate limits and a backup model (429 and Gemini fallback)"
+    },
+    {
+      "id": 374,
+      "kind": "lab",
+      "title": "Lab 6, Part 3: Protect staff actions with a token (X-Api-Token)",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/security/#build-it",
+      "keywords": "lab 6 part 3 day-6",
+      "text": "Production Readiness and Deployment - Protect staff actions with a token (X-Api-Token)"
+    },
+    {
+      "id": 375,
+      "kind": "lab",
+      "title": "Lab 6, Part 4: Evals: testing the AI's answers (promptfoo in CI)",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/evals/#build-it",
+      "keywords": "lab 6 part 4 day-6",
+      "text": "Production Readiness and Deployment - Evals: testing the AI's answers (promptfoo in CI)"
+    },
+    {
+      "id": 376,
+      "kind": "lab",
+      "title": "Lab 6, Part 5: Deploy to Render",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/deployment/#build-it",
+      "keywords": "lab 6 part 5 day-6",
+      "text": "Production Readiness and Deployment - Deploy to Render"
+    },
+    {
+      "id": 377,
+      "kind": "lab",
+      "title": "Lab 6, Part 6: Peer user test and the bug list (BUGS.md)",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/security/#build-it",
+      "keywords": "lab 6 part 6 day-6",
+      "text": "Production Readiness and Deployment - Peer user test and the bug list (BUGS.md)"
+    },
+    {
+      "id": 378,
+      "kind": "lab",
+      "title": "Lab 6, Part 7: Security checklist",
+      "page": "Lab 6: Production Readiness and Deployment",
+      "url": "topics/security/#learn-checklist",
+      "keywords": "lab 6 part 7 day-6",
+      "text": "Production Readiness and Deployment - Security checklist"
+    }
+  ]
+}

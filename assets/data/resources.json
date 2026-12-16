@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Learn Git Branching (interactive sandbox)",
+    "url": "https://learngitbranching.js.org/",
+    "source": "Learn Git Branching",
+    "topic": "git-and-github",
+    "level": "beginner",
+    "reason": "Visual practice for commits, branches, merges and rebases in the browser."
+  },
+  {
+    "title": "GitHub Docs: About pull requests",
+    "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+    "source": "GitHub Docs",
+    "topic": "git-and-github",
+    "level": "beginner",
+    "reason": "Clear reference on proposing, reviewing and merging team changes."
+  },
+  {
+    "title": "roadmap.sh: Full Stack Developer Roadmap",
+    "url": "https://roadmap.sh/full-stack",
+    "source": "roadmap.sh",
+    "topic": "how-web-apps-work",
+    "level": "intermediate",
+    "reason": "See how FastAPI + SQLite compares with MERN, Django, Next.js and Spring Boot."
+  },
+  {
+    "title": "FastAPI Official Tutorial",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "source": "FastAPI",
+    "topic": "how-web-apps-work",
+    "level": "beginner",
+    "reason": "Step-by-step guide to routes, Pydantic models and status codes."
+  },
+  {
+    "title": "web.dev: Learn Accessibility",
+    "url": "https://web.dev/learn/accessibility",
+    "source": "Google web.dev",
+    "topic": "ui-quality",
+    "level": "beginner",
+    "reason": "Practical guide to keyboard navigation, contrast and semantic HTML."
+  },
+  {
+    "title": "WebAIM Contrast Checker",
+    "url": "https://webaim.org/resources/contrastchecker/",
+    "source": "WebAIM",
+    "topic": "ui-quality",
+    "level": "beginner",
+    "reason": "Verify WCAG 2.2 AA 4.5:1 text contrast on any colour pair."
+  },
+  {
+    "title": "pytest Getting Started",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "source": "pytest",
+    "topic": "testing-and-ci",
+    "level": "beginner",
+    "reason": "Official introduction to writing assertions and fixtures in Python."
+  },
+  {
+    "title": "LangChain Python Overview (v1.x)",
+    "url": "https://docs.langchain.com/oss/python/langchain/overview",
+    "source": "LangChain Docs",
+    "topic": "llms-from-code",
+    "level": "intermediate",
+    "reason": "Always check current v1.x imports here so coding agents do not write outdated code."
+  },
+  {
+    "title": "Groq Rate Limits Documentation",
+    "url": "https://console.groq.com/docs/rate-limits",
+    "source": "Groq",
+    "topic": "rate-limits-and-fallbacks",
+    "level": "beginner",
+    "reason": "Current free-plan RPM, RPD, TPM and TPD limits per model."
+  },
+  {
+    "title": "ChromaDB Getting Started",
+    "url": "https://docs.trychroma.com/docs/overview/getting-started",
+    "source": "Chroma",
+    "topic": "rag",
+    "level": "beginner",
+    "reason": "How collections, embeddings and similarity queries work in ChromaDB."
+  },
+  {
+    "title": "Model Context Protocol (MCP) Introduction",
+    "url": "https://modelcontextprotocol.io/introduction",
+    "source": "MCP",
+    "topic": "mcp-and-safety",
+    "level": "intermediate",
+    "reason": "Official specification explaining hosts, clients, servers and stdio transport."
+  },
+  {
+    "title": "OWASP Top 10 for LLM Applications",
+    "url": "https://genai.owasp.org/llm-top-10/",
+    "source": "OWASP",
+    "topic": "security",
+    "level": "advanced",
+    "reason": "Industry catalogue of prompt injection, sensitive data leaks and excessive agency."
+  },
+  {
+    "title": "promptfoo Getting Started",
+    "url": "https://www.promptfoo.dev/docs/getting-started/",
+    "source": "promptfoo",
+    "topic": "evals",
+    "level": "intermediate",
+    "reason": "Reference for YAML eval configs, assertions and CI integration."
+  },
+  {
+    "title": "Render Free Web Services Documentation",
+    "url": "https://render.com/docs/free",
+    "source": "Render",
+    "topic": "deployment",
+    "level": "beginner",
+    "reason": "Exact rules for cold starts, ephemeral disks and monthly free instance hours."
+  },
+  {
+    "title": "KIOT Campus Helpdesk Worked Example",
+    "url": "https://github.com/WalterVetrivel/campus_assistant_demo",
+    "source": "Course Repository",
+    "topic": "capstone",
+    "level": "beginner",
+    "reason": "Complete reference codebase tagged day-1 through day-6."
+  }
+]

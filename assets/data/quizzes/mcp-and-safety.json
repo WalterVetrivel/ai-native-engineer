@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Why is MCP (Model Context Protocol) compared to USB-C?",
+    "options": [
+      "One standard protocol lets any MCP-aware agent connect to a tool server written once",
+      "It transfers power to your laptop",
+      "It replaces HTTPS on the web",
+      "It only works with one vendor"
+    ],
+    "answer": 0,
+    "explanation": "Writing helpdesk_mcp.py once lets LangChain, Claude, Copilot or Antigravity use the same tools."
+  },
+  {
+    "question": "Why must `helpdesk_mcp.py` sit in the project root instead of a folder named `mcp/`?",
+    "options": [
+      "A local folder named mcp/ would shadow and hide the installed mcp Python package",
+      "FastMCP only runs from root on Windows",
+      "Git ignores folders named mcp/",
+      "Render deletes folders named mcp/"
+    ],
+    "answer": 0,
+    "explanation": "Python searches local directories first, so a folder named mcp/ breaks `from mcp.server.fastmcp import FastMCP`."
+  },
+  {
+    "question": "What is MCP Inspector used for?",
+    "options": [
+      "Listing and calling your MCP server tools directly in a browser without an LLM",
+      "Deploying your app to Render",
+      "Checking CSS colour contrast",
+      "Installing Python packages"
+    ],
+    "answer": 0,
+    "explanation": "Testing tools independently proves the server works before wiring it into an agent."
+  },
+  {
+    "question": "In the notice-board.md prompt-injection test, what stops the hidden instruction from submitting a fake request?",
+    "options": [
+      "Defence in depth: the Safety prompt rule plus the human confirmation pause before submit_certificate_request",
+      "Removing .gitignore",
+      "Raising temperature to 1.0",
+      "Giving the agent a delete tool"
+    ],
+    "answer": 0,
+    "explanation": "Even if a clever injection gets past the prompt, the human-in-the-loop review dialog blocks unauthorised submission."
+  }
+]
