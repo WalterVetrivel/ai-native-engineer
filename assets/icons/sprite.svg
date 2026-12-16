@@ -87,5 +87,26 @@
     <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
       <polyline points="6 9 12 15 18 9"/>
     </symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><line x1="6" y1="7.5" x2="6" y2="16.5"/><path d="M18 9.5c0 5-12 3-12 7"/>
+    </symbol>
+    <symbol id="i-commit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <circle cx="12" cy="12" r="3.5"/><line x1="2" y1="12" x2="8.5" y2="12"/><line x1="15.5" y1="12" x2="22" y2="12"/>
+    </symbol>
+    <symbol id="i-merge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><line x1="6" y1="7.5" x2="6" y2="16.5"/><path d="M6 7.5c0 4 6 4.5 9.5 4.5"/>
+    </symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <path d="M4 15v5h16v-5"/><polyline points="7,9 12,4 17,9"/><line x1="12" y1="4" x2="12" y2="16"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="miter">
+      <polygon points="7,4 20,12 7,20"/>
+    </symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <polyline points="16,3 20,7 16,11"/><line x1="4" y1="7" x2="20" y2="7"/><polyline points="8,21 4,17 8,13"/><line x1="20" y1="17" x2="4" y2="17"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square">
+      <circle cx="12" cy="12" r="9"/><polyline points="12,7 12,12 15.5,14"/>
+    </symbol>
   </defs>
 </svg>

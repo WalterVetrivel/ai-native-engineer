@@ -32,6 +32,7 @@
   </div>
   <nav class="header-pages" aria-label="Main pages">
     <ul>
+      <li><a href="../../">Home</a></li>
       <li><a href="../../setup/">Setup</a></li>
       <li><a href="../../labs/">Labs</a></li>
       <li><a href="../../capstone/">Capstone</a></li>
@@ -122,7 +123,7 @@
     </div>
   </nav>
   <div class="sidebar-credits">
-    <p>Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
+    <p>Built by <strong>Walter Vetrivel S</strong>, AP/CSE, <strong>Knowledge Institute of Technology</strong>, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     <div class="sidebar-credits-links">
       <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-github"></use></svg>
@@ -139,10 +140,6 @@
 
     <main id="main" class="site-main" tabindex="-1">
       <header class="page-header">
-  <div class="page-header-meta">
-    <span class="badge badge-blue">AI-powered development</span>
-    <span class="badge badge-yellow">CO3</span>
-  </div>
   <h1>UI quality and accessibility</h1>
   <p class="page-goal">Prevent generic AI-slop interfaces by giving your agent a clear design skill and checking layout, contrast and keyboard accessibility.</p>
   <div class="able-to-box">
@@ -174,28 +171,39 @@
   <p><a href="../../glossary/#wcag" data-term="wcag">WCAG 2.2 AA</a> requires a contrast ratio of at least <strong>4.5:1</strong> for normal body text and <strong>3:1</strong> for large headings and UI borders. Try different foreground and background pairs below:</p>
   <div class="playground-box" data-playground="contrast">
   <div class="playground-head">
-    <strong>Contrast Checker</strong>
+    <strong>WCAG contrast checker</strong>
     <span class="badge badge-simulated">Simulated</span>
   </div>
   <div class="playground-grid">
     <div class="playground-controls">
-      <div class="playground-field">
-        <label for="pg-fg">Text colour</label>
-        <input id="pg-fg" type="color" value="#101010" data-c="fg">
+      <div class="pg-colour-row">
+        <div class="playground-field">
+          <label for="pg-topics-ui-quality-contrast-fg">Text colour <strong data-c="fg-val">#101010</strong></label>
+          <input id="pg-topics-ui-quality-contrast-fg" type="color" value="#101010" data-c="fg">
+        </div>
+        <div class="playground-field">
+          <label for="pg-topics-ui-quality-contrast-bg">Background <strong data-c="bg-val">#fcd23f</strong></label>
+          <input id="pg-topics-ui-quality-contrast-bg" type="color" value="#fcd23f" data-c="bg">
+        </div>
+        <button type="button" class="btn btn-sm" data-c="swap"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-swap"></use></svg><span>Swap</span></button>
       </div>
-      <div class="playground-field">
-        <label for="pg-bg">Background colour</label>
-        <input id="pg-bg" type="color" value="#fcd23f" data-c="bg">
-      </div>
-      <div class="card-footer">
-        <button type="button" class="btn btn-sm" data-preset-fg="#101010" data-preset-bg="#f5f1e8">Brutalist paper</button>
-        <button type="button" class="btn btn-sm" data-preset-fg="#101010" data-preset-bg="#fc5c8e">Brutalist pink</button>
-        <button type="button" class="btn btn-sm" data-preset-fg="#888888" data-preset-bg="#ffffff">Low contrast grey</button>
+      <p class="pg-label">Try a common helpdesk UI pair</p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-sm" data-preset-fg="#101010" data-preset-bg="#fcd23f"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>Dark text on yellow button</span></button>
+        <button type="button" class="btn btn-sm" data-preset-fg="#ffffff" data-preset-bg="#fcd23f"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>White text on yellow button</span></button>
+        <button type="button" class="btn btn-sm" data-preset-fg="#9ca3af" data-preset-bg="#ffffff"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>Grey placeholder text</span></button>
+        <button type="button" class="btn btn-sm" data-preset-fg="#1d4ed8" data-preset-bg="#ffffff"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>Blue link on white</span></button>
+        <button type="button" class="btn btn-sm" data-preset-fg="#f5f1e8" data-preset-bg="#111111"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>Dark mode body text</span></button>
       </div>
     </div>
     <div class="playground-output">
-      <div class="contrast-preview" data-c="preview">Sample campus helpdesk answer text</div>
-      <p><strong data-c="ratio">13.07:1</strong> <span class="badge badge-green" data-c="badge">Passes WCAG AA (4.5:1)</span></p>
+      <div class="contrast-preview" data-c="preview">
+        <p class="cp-large">Bonafide certificate</p>
+        <p class="cp-small">There is no fee. Collect it from the office counter in 2 working days.</p>
+      </div>
+      <p class="cp-ratio"><strong data-c="ratio">13.07:1</strong></p>
+      <ul class="cp-checks" data-c="checks"></ul>
+      <code class="pg-code" data-c="css"></code>
     </div>
   </div>
 </div>
@@ -224,7 +232,7 @@
   </ul>
 </div>
 </section>
-<section id="key-points" data-group="revise" data-keywords="summary key points revision">
+<section id="key-points" class="key-points" data-group="revise" data-keywords="summary key points revision">
   <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-keypoints"></use></svg> Key points</h2>
   <ul>
     <li>A short design-system SKILL.md eliminates generic AI-slop layouts and keeps teammates consistent.</li>
@@ -233,8 +241,8 @@
   </ul>
 </section>
 
-<section id="quiz" data-group="revise" data-keywords="quiz check understanding test">
-  <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-quiz"></use></svg> Check your understanding</h2>
+<section id="quiz" class="quiz-section" data-group="revise" data-keywords="quiz check understanding test">
+  <div class="quiz-head"><h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-quiz"></use></svg> Quiz</h2></div>
   <div data-quiz="ui-quality">
     <p>Enable JavaScript to take the interactive 4-question check for this topic.</p>
   </div>
@@ -279,8 +287,7 @@
     </a>
     <div class="footer-text">
       <p class="footer-title">From Prompt to Production: Becoming an AI-Native Engineer</p>
-      <p class="footer-credits">Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
-      <p class="footer-note">Static companion site. No cookies, no trackers, no third-party requests.</p>
+      <p class="footer-credits">Built by <strong>Walter Vetrivel S</strong>, AP/CSE, <strong>Knowledge Institute of Technology</strong>, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     </div>
     <div class="footer-links">
       <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">

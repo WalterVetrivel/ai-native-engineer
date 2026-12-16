@@ -56,3 +56,39 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   Content on bright accent blocks
+   Accent backgrounds stay bright in dark mode, so anything placed on them
+   (text, inline code, headings, links, borders) must switch back to dark ink.
+   Re-scoping the tokens fixes every child at once.
+   ========================================================================== */
+.callout.tip,
+.callout.note,
+.callout.warn,
+.callout.see,
+.key-points,
+.quiz-head,
+.quiz-option-label.is-correct,
+.quiz-option-label.is-wrong,
+.dialog-head,
+th {
+  --ink: #101010;
+  --ink-muted: #2e2e2c;
+  --border-color: #101010;
+  --bg-subtle: rgb(255 255 255 / 0.55);
+  --focus-ring: #101010;
+  color: #101010;
+}
+
+/* Inline code on an accent block: a light translucent chip with dark text */
+:is(.callout.tip, .callout.note, .callout.warn, .callout.see, .key-points) code {
+  background: rgb(255 255 255 / 0.6);
+  color: #101010;
+  border-color: rgb(16 16 16 / 0.35);
+}
+
+/* Buttons inside an accent block keep the site's normal surface colours */
+:is(.callout, .key-points) .btn {
+  --ink: inherit;
+}

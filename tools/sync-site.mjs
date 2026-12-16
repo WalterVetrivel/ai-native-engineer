@@ -59,6 +59,7 @@ function escapeHtml(str) {
 }
 
 const TOP_LINKS = [
+  { path: "", title: "Home" },
   { path: "setup/", title: "Setup" },
   { path: "labs/", title: "Labs" },
   { path: "capstone/", title: "Capstone" },

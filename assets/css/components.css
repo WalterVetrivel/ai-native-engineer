@@ -986,3 +986,229 @@ ul.checklist li > label {
     overflow-x: auto;
   }
 }
+
+/* ==========================================================================
+   Key points and Quiz (revision blocks at the end of each topic)
+   ========================================================================== */
+.key-points {
+  background: var(--accent-yellow);
+  border: var(--border-w) solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  padding: var(--s-4) var(--s-4) var(--s-3);
+  margin-top: var(--s-6);
+}
+
+[data-theme="dark"] .key-points {
+  box-shadow: 6px 6px 0 #f5f1e8;
+}
+
+.key-points h2,
+.quiz-head h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: 0 0 var(--s-3);
+}
+
+.key-points h2 .icon,
+.quiz-head h2 .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.key-points ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.key-points li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: var(--s-3);
+}
+
+.key-points li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.55em;
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+}
+
+.quiz-section {
+  margin-top: var(--s-5);
+  background: var(--bg-surface);
+  border: var(--border-w) solid var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+.quiz-head {
+  background: #a3e635;
+  border-bottom: var(--border-w) solid #101010;
+  padding: var(--s-3) var(--s-4);
+}
+
+.quiz-head h2 {
+  margin: 0;
+}
+
+.quiz-section > [data-quiz] {
+  padding: var(--s-4);
+}
+
+.quiz-section .quiz-card {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.quiz-progress {
+  text-transform: none;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.quiz-question {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.quiz-option-label {
+  align-items: center;
+  gap: var(--s-3);
+  padding: 12px var(--s-3);
+  background: var(--bg-surface);
+  transition: background-color var(--dur-fast) var(--ease-snap), transform var(--dur-fast) var(--ease-snap);
+}
+
+.quiz-option-label:hover {
+  background: var(--bg-subtle);
+  transform: translateX(2px);
+}
+
+.quiz-option-label input[type="radio"] {
+  appearance: none;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.quiz-option-label input[type="radio"]::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ink);
+  transform: scale(0);
+  transition: transform var(--dur-fast) var(--ease-snap);
+}
+
+.quiz-option-label input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+
+.quiz-option-label:has(input:checked) {
+  outline: 2px solid var(--ink);
+  outline-offset: -4px;
+}
+
+.quiz-option-label.is-correct input[type="radio"],
+.quiz-option-label.is-wrong input[type="radio"] {
+  background: #ffffff;
+  border-color: #101010;
+}
+
+/* ==========================================================================
+   Glossary cards pop on hover and turn blue
+   ========================================================================== */
+.glossary-item {
+  transition: transform var(--dur-base) var(--ease-snap), box-shadow var(--dur-base) var(--ease-snap), background-color var(--dur-base) var(--ease-snap);
+}
+
+.glossary-item:hover,
+.glossary-item:focus-within {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-lg);
+  background: var(--accent-blue);
+  --ink: #101010;
+  --ink-muted: #1f2937;
+  --border-color: #101010;
+  color: #101010;
+}
+
+.glossary-item:hover .card-meta a,
+.glossary-item:focus-within .card-meta a {
+  color: #101010;
+}
+
+/* Glossary card heading as a yellow tag-like title */
+.glossary-item h3 {
+  align-self: flex-start;
+  background: var(--accent-yellow);
+  color: #101010;
+  border: 2px solid #101010;
+  padding: 0 8px;
+  font-size: var(--text-lg);
+  margin-bottom: var(--s-2);
+}
+
+/* ==========================================================================
+   Home: hero and course outcome cards
+   ========================================================================== */
+.home-hero .hero-title {
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  text-transform: uppercase;
+  line-height: 1.12;
+  letter-spacing: 0.02em;
+  margin: 0 0 var(--s-3);
+  max-width: 32ch;
+}
+
+.co-topics {
+  padding-top: var(--s-3);
+  border-top: 2px solid var(--bg-subtle);
+}
+
+.co-topics-title {
+  margin: 0 0 var(--s-2);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.badge-topic {
+  background: var(--bg-paper);
+  color: var(--ink);
+}
+
+a.badge-topic:hover {
+  background: var(--accent-blue);
+  color: #101010;
+}
+
+/* Capstone idea cards */
+.idea-grid .card {
+  grid-template-rows: auto 1fr;
+}
+
+.glossary-item:hover .btn,
+.glossary-item:focus-within .btn {
+  background: #ffffff;
+  color: #101010;
+  border-color: #101010;
+}

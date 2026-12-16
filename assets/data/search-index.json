@@ -90,7 +90,7 @@
       "page": "Home &middot; AI-Native Engineer",
       "url": "#outcomes",
       "keywords": "course outcomes syllabus objectives CO1 CO2 CO3 CO4 CO5",
-      "text": "Every topic page, lab manual and capstone requirement maps directly to these five course outcomes. CO1 Collaborate through Git and GitHub and manage AI-assisted code changes safely. The AI-native engi"
+      "text": "Every topic page, lab manual and capstone requirement maps directly to these five course outcomes. CO1 Collaborate through Git and GitHub and manage AI-assisted code changes safely. Topics The AI-nati"
     },
     {
       "id": 10,
@@ -189,7 +189,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-git",
       "keywords": "git branch commit merge conflict simulator",
-      "text": "Practise creating feature branches, committing changes, merging pull requests and resolving conflicts. Used in Git and GitHub . Git Branching Visualiser Simulated Create branch Commit change Merge PR "
+      "text": "Practise creating feature branches, committing changes, merging pull requests and resolving conflicts. Used in Git and GitHub . Git branching simulator Simulated Each button is one step of the team wo"
     },
     {
       "id": 21,
@@ -198,7 +198,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-contrast",
       "keywords": "wcag contrast ratio accessibility colour picker",
-      "text": "Test text and background colour pairs against the WCAG 2.2 AA 4.5:1 ratio. Used in UI quality and accessibility . Contrast Checker Simulated Text colour Background colour Brutalist paper Brutalist pin"
+      "text": "Test text and background colour pairs against the WCAG 2.2 AA 4.5:1 ratio. Used in UI quality and accessibility . WCAG contrast checker Simulated Text colour #101010 Background #fcd23f Swap Try a comm"
     },
     {
       "id": 22,
@@ -207,7 +207,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-prompt",
       "keywords": "system prompt role scope rules style safety workbench",
-      "text": "Toggle the five sections of a production system prompt to see how missing rules cause hallucinations or prompt injection. Used in System prompts . System Prompt 5-Part Workbench Simulated 1. Role 2. S"
+      "text": "Toggle the five sections of a production system prompt to see how missing rules cause hallucinations or prompt injection. Used in System prompts . System prompt workbench Simulated Student question: \""
     },
     {
       "id": 23,
@@ -216,7 +216,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-chunking",
       "keywords": "rag chunk size overlap splitter",
-      "text": "Adjust chunk size and overlap to see how a campus policy document splits before indexing. Used in RAG . Chunking Playground Simulated Chunk size: 220 chars Chunk overlap: 40 chars Course default in La"
+      "text": "Adjust chunk size and overlap to see how a campus policy document splits before indexing. Used in RAG . Chunking playground Simulated chunk_size 300 chars chunk_overlap 50 chars RecursiveCharacterText"
     },
     {
       "id": 24,
@@ -225,7 +225,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-similarity",
       "keywords": "embeddings vector cosine similarity keyword trap",
-      "text": "Compare how vector search finds relevant chunks even when the user uses different words from the document. Used in RAG . Embedding Similarity Explorer Simulated How much does a bonafide certificate co"
+      "text": "Compare how vector search finds relevant chunks even when the user uses different words from the document. Used in RAG . Embedding similarity explorer Simulated Pick a student question. The retriever "
     },
     {
       "id": 25,
@@ -234,7 +234,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-tokens",
       "keywords": "tokens context window budget calculator",
-      "text": "Estimate how many input and output tokens one RAG chat turn uses. Used in LLMs from code and RAG . Token Budget Calculator Simulated Retrieved chunks (k): 4 Chunk size: 800 chars System prompt: 250 to"
+      "text": "Estimate how many input and output tokens one RAG chat turn uses. Used in LLMs from code and RAG . Token budget calculator Simulated Retrieved chunks (k) 4 Chunk size 800 chars System prompt 250 token"
     },
     {
       "id": 26,
@@ -243,7 +243,7 @@
       "page": "Playground &middot; AI-Native Engineer",
       "url": "playground/#pg-ratelimit",
       "keywords": "429 rate limit fallback gemini backoff simulator",
-      "text": "Fire requests until the primary Groq bucket hits HTTP 429 and watch automatic Gemini fallback keep the app alive. Used in Rate limits and fallbacks . Rate Limit and Fallback Simulator Simulated Send r"
+      "text": "Fire requests until the primary Groq bucket hits HTTP 429 and watch automatic Gemini fallback keep the app alive. Used in Rate limits and fallbacks . Rate limit and fallback simulator Simulated The si"
     },
     {
       "id": 27,
@@ -500,7 +500,7 @@
     {
       "id": 55,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Agents and tools &middot; AI-Native Engineer",
       "url": "topics/agents-and-tools/#quiz",
       "keywords": "quiz check understanding test",
@@ -572,7 +572,7 @@
     {
       "id": 63,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "The AI-native engineer &middot; AI-Native Engineer",
       "url": "topics/ai-native-engineer/#quiz",
       "keywords": "quiz check understanding test",
@@ -635,7 +635,7 @@
     {
       "id": 70,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "AI features users notice &middot; AI-Native Engineer",
       "url": "topics/ai-ux/#quiz",
       "keywords": "quiz check understanding test",
@@ -698,7 +698,7 @@
     {
       "id": 77,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Context engineering and agent skills &middot; AI-Native Engineer",
       "url": "topics/context-and-skills/#quiz",
       "keywords": "quiz check understanding test",
@@ -761,7 +761,7 @@
     {
       "id": 84,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Deploying your app &middot; AI-Native Engineer",
       "url": "topics/deployment/#quiz",
       "keywords": "quiz check understanding test",
@@ -815,7 +815,7 @@
     {
       "id": 90,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Evals &middot; AI-Native Engineer",
       "url": "topics/evals/#quiz",
       "keywords": "quiz check understanding test",
@@ -873,7 +873,7 @@
       "page": "Git and GitHub &middot; AI-Native Engineer",
       "url": "topics/git-and-github/#branching-playground",
       "keywords": "branch merge pull request conflict simulator",
-      "text": "Never code directly on main in a team project. Create a branch for each task, commit there, push the branch and open a pull request so a teammate reviews your work. Git Branching Visualiser Simulated "
+      "text": "Never code directly on main in a team project. Create a branch for each task, commit there, push the branch and open a pull request so a teammate reviews your work. Git branching simulator Simulated E"
     },
     {
       "id": 97,
@@ -914,7 +914,7 @@
     {
       "id": 101,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Git and GitHub &middot; AI-Native Engineer",
       "url": "topics/git-and-github/#quiz",
       "keywords": "quiz check understanding test",
@@ -986,7 +986,7 @@
     {
       "id": 109,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "How web apps work &middot; AI-Native Engineer",
       "url": "topics/how-web-apps-work/#quiz",
       "keywords": "quiz check understanding test",
@@ -1058,7 +1058,7 @@
     {
       "id": 117,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "LLMs from code &middot; AI-Native Engineer",
       "url": "topics/llms-from-code/#quiz",
       "keywords": "quiz check understanding test",
@@ -1121,7 +1121,7 @@
     {
       "id": 124,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "MCP and safe agents &middot; AI-Native Engineer",
       "url": "topics/mcp-and-safety/#quiz",
       "keywords": "quiz check understanding test",
@@ -1170,7 +1170,7 @@
       "page": "RAG: answers from your documents &middot; AI-Native Engineer",
       "url": "topics/rag/#learn-embeddings",
       "keywords": "embeddings vector cosine similarity keyword trap minilm",
-      "text": "Embeddings map text to numbers by meaning, not exact spelling. ChromaDB's built-in all-MiniLM-L6-v2 model (384 dimensions) runs locally via ONNX Runtime with no extra API key. Embedding Similarity Exp"
+      "text": "Embeddings map text to numbers by meaning, not exact spelling. ChromaDB's built-in all-MiniLM-L6-v2 model (384 dimensions) runs locally via ONNX Runtime with no extra API key. Embedding similarity exp"
     },
     {
       "id": 130,
@@ -1193,7 +1193,7 @@
     {
       "id": 132,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "RAG: answers from your documents &middot; AI-Native Engineer",
       "url": "topics/rag/#quiz",
       "keywords": "quiz check understanding test",
@@ -1256,7 +1256,7 @@
     {
       "id": 139,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Rate limits and fallbacks &middot; AI-Native Engineer",
       "url": "topics/rate-limits-and-fallbacks/#quiz",
       "keywords": "quiz check understanding test",
@@ -1337,7 +1337,7 @@
     {
       "id": 148,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Requirements, prototypes and specs &middot; AI-Native Engineer",
       "url": "topics/requirements-and-specs/#quiz",
       "keywords": "quiz check understanding test",
@@ -1409,7 +1409,7 @@
     {
       "id": 156,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Keeping secrets safe &middot; AI-Native Engineer",
       "url": "topics/secrets/#quiz",
       "keywords": "quiz check understanding test",
@@ -1472,7 +1472,7 @@
     {
       "id": 163,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Security checklist &middot; AI-Native Engineer",
       "url": "topics/security/#quiz",
       "keywords": "quiz check understanding test",
@@ -1535,7 +1535,7 @@
     {
       "id": 170,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "System prompts &middot; AI-Native Engineer",
       "url": "topics/system-prompts/#quiz",
       "keywords": "quiz check understanding test",
@@ -1598,7 +1598,7 @@
     {
       "id": 177,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "Testing and CI &middot; AI-Native Engineer",
       "url": "topics/testing-and-ci/#quiz",
       "keywords": "quiz check understanding test",
@@ -1638,7 +1638,7 @@
       "page": "UI quality and accessibility &middot; AI-Native Engineer",
       "url": "topics/ui-quality/#learn-contrast",
       "keywords": "wcag 2.2 aa contrast ratio 4.5:1 accessibility colour",
-      "text": "WCAG 2.2 AA requires a contrast ratio of at least 4.5:1 for normal body text and 3:1 for large headings and UI borders. Try different foreground and background pairs below: Contrast Checker Simulated "
+      "text": "WCAG 2.2 AA requires a contrast ratio of at least 4.5:1 for normal body text and 3:1 for large headings and UI borders. Try different foreground and background pairs below: WCAG contrast checker Simul"
     },
     {
       "id": 182,
@@ -1670,7 +1670,7 @@
     {
       "id": 185,
       "kind": "section",
-      "title": "Check your understanding",
+      "title": "Quiz",
       "page": "UI quality and accessibility &middot; AI-Native Engineer",
       "url": "topics/ui-quality/#quiz",
       "keywords": "quiz check understanding test",

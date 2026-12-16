@@ -32,6 +32,7 @@
   </div>
   <nav class="header-pages" aria-label="Main pages">
     <ul>
+      <li><a href="../../">Home</a></li>
       <li><a href="../../setup/">Setup</a></li>
       <li><a href="../../labs/">Labs</a></li>
       <li><a href="../../capstone/">Capstone</a></li>
@@ -122,7 +123,7 @@
     </div>
   </nav>
   <div class="sidebar-credits">
-    <p>Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
+    <p>Built by <strong>Walter Vetrivel S</strong>, AP/CSE, <strong>Knowledge Institute of Technology</strong>, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     <div class="sidebar-credits-links">
       <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-github"></use></svg>
@@ -139,10 +140,6 @@
 
     <main id="main" class="site-main" tabindex="-1">
       <header class="page-header">
-  <div class="page-header-meta">
-    <span class="badge badge-blue">Production readiness</span>
-    <span class="badge badge-yellow">CO5</span>
-  </div>
   <h1>Rate limits and fallbacks</h1>
   <p class="page-goal">Keep your AI app online when free-tier API quotas fill up by catching HTTP 429 errors and automatically falling back from Groq to Gemini.</p>
   <div class="able-to-box">
@@ -159,17 +156,30 @@
   <p>Free-tier APIs enforce <a href="../../glossary/#rate-limit" data-term="rate-limit">rate limits</a> measured in requests per minute (RPM) and tokens per minute (TPM). When a whole classroom demos at once, Groq may reply with <strong>HTTP 429 Too Many Requests</strong>. Test what happens with and without a fallback below:</p>
   <div class="playground-box" data-playground="ratelimit">
   <div class="playground-head">
-    <strong>Rate Limit and Fallback Simulator</strong>
+    <strong>Rate limit and fallback simulator</strong>
     <span class="badge badge-simulated">Simulated</span>
   </div>
-  <div class="card-footer">
-    <button type="button" class="btn btn-primary btn-sm" data-rl="send">Send request</button>
-    <button type="button" class="btn btn-sm" data-rl="reset">Reset</button>
-    <label><input type="checkbox" data-rl="fallback" checked> Enable Gemini fallback</label>
-    <label><input type="checkbox" data-rl="backoff"> Simulate backoff wait</label>
+  <p class="pg-intro">The simulated Groq key allows 4 requests per minute. Send requests until it returns HTTP 429, then compare the app with and without a Gemini fallback.</p>
+  <div class="pg-toolbar">
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary btn-sm" data-rl="send"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-play"></use></svg><span>Send a question</span></button>
+      <button type="button" class="btn btn-sm" data-rl="wait"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-clock"></use></svg><span>Wait 60 seconds</span></button>
+      <label class="pg-check"><input type="checkbox" data-rl="fallback" checked> Gemini fallback</label>
+      <label class="pg-check"><input type="checkbox" data-rl="backoff"> Retry once with backoff</label>
+    </div>
+    <button type="button" class="btn btn-sm btn-restart" data-rl="reset"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-reset"></use></svg><span>Start over</span></button>
   </div>
-  <p data-rl="meter">Groq simulated bucket: 0 / 5 requests used</p>
-  <div class="sim-log" data-rl="log"></div>
+  <div class="rl-meter" data-rl="meter-wrap"><span class="rl-meter-label" data-rl="meter">Groq quota: 0 of 4 requests used this minute</span><span class="rl-meter-bar"><span data-rl="bar"></span></span></div>
+  <div class="pg-split">
+    <div class="pg-panel pg-terminal">
+      <div class="pg-panel-title">Server log</div>
+      <pre class="sim-log" data-rl="log" tabindex="0" aria-label="Simulated server log"></pre>
+    </div>
+    <div class="pg-panel pg-terminal">
+      <div class="pg-panel-title">The code behind it (app/llm.py)</div>
+      <pre class="sim-log" data-rl="code"></pre>
+    </div>
+  </div>
 </div>
 </section>
 
@@ -189,7 +199,7 @@ def get_resilient_llm():
   <p>Print or log whether Groq or Gemini served the request so you can verify your fallback actually triggered during testing.</p>
 </aside>
 </section>
-<section id="key-points" data-group="revise" data-keywords="summary key points revision">
+<section id="key-points" class="key-points" data-group="revise" data-keywords="summary key points revision">
   <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-keypoints"></use></svg> Key points</h2>
   <ul>
     <li>HTTP 429 means you hit a provider's RPM or TPM quota, not a syntax bug in your code.</li>
@@ -198,8 +208,8 @@ def get_resilient_llm():
   </ul>
 </section>
 
-<section id="quiz" data-group="revise" data-keywords="quiz check understanding test">
-  <h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-quiz"></use></svg> Check your understanding</h2>
+<section id="quiz" class="quiz-section" data-group="revise" data-keywords="quiz check understanding test">
+  <div class="quiz-head"><h2><svg class="icon section-heading-icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-quiz"></use></svg> Quiz</h2></div>
   <div data-quiz="rate-limits-and-fallbacks">
     <p>Enable JavaScript to take the interactive 4-question check for this topic.</p>
   </div>
@@ -242,8 +252,7 @@ def get_resilient_llm():
     </a>
     <div class="footer-text">
       <p class="footer-title">From Prompt to Production: Becoming an AI-Native Engineer</p>
-      <p class="footer-credits">Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
-      <p class="footer-note">Static companion site. No cookies, no trackers, no third-party requests.</p>
+      <p class="footer-credits">Built by <strong>Walter Vetrivel S</strong>, AP/CSE, <strong>Knowledge Institute of Technology</strong>, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     </div>
     <div class="footer-links">
       <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
