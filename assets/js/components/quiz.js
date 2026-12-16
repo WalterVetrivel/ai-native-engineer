@@ -1,3 +1,18 @@
+// Buttons always carry an icon next to their label
+function setButtonContent(btn, rootPath, iconId, label) {
+  const svgNS = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(svgNS, "svg");
+  svg.setAttribute("class", "icon");
+  svg.setAttribute("aria-hidden", "true");
+  const use = document.createElementNS(svgNS, "use");
+  use.setAttribute("href", `${rootPath}assets/icons/sprite.svg#${iconId}`);
+  svg.appendChild(use);
+  const span = document.createElement("span");
+  span.textContent = label;
+  btn.textContent = "";
+  btn.append(svg, span);
+}
+
 export function initQuizzes(rootPath) {
   document.querySelectorAll("[data-quiz]").forEach(async (host) => {
     const slug = host.getAttribute("data-quiz");
@@ -34,7 +49,7 @@ export function initQuizzes(rootPath) {
         const restartBtn = document.createElement("button");
         restartBtn.type = "button";
         restartBtn.className = "btn btn-primary";
-        restartBtn.textContent = "Start again";
+        setButtonContent(restartBtn, rootPath, "i-reset", "Start again");
         restartBtn.addEventListener("click", () => {
           current = 0;
           score = 0;
@@ -92,18 +107,18 @@ export function initQuizzes(rootPath) {
       const checkBtn = document.createElement("button");
       checkBtn.type = "submit";
       checkBtn.className = "btn btn-primary";
-      checkBtn.textContent = "Check answer";
+      setButtonContent(checkBtn, rootPath, "i-check", "Check answer");
 
       const nextBtn = document.createElement("button");
       nextBtn.type = "button";
       nextBtn.className = "btn btn-secondary";
-      nextBtn.textContent = current === questions.length - 1 ? "See score" : "Next question";
+      setButtonContent(nextBtn, rootPath, "i-arrow-right", current === questions.length - 1 ? "See score" : "Next question");
       nextBtn.setAttribute("hidden", "");
 
       const resetBtn = document.createElement("button");
       resetBtn.type = "button";
       resetBtn.className = "btn";
-      resetBtn.textContent = "Start again";
+      setButtonContent(resetBtn, rootPath, "i-reset", "Start again");
       resetBtn.addEventListener("click", () => {
         current = 0;
         score = 0;

@@ -18,18 +18,28 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: var(--text-base);
-  line-height: 1.62;
+  line-height: 1.65;
+  font-size-adjust: from-font;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--font-heading);
-  font-weight: 800;
-  line-height: 1.2;
+  font-weight: 700;
+  line-height: 1.25;
   margin-top: 0;
   color: var(--ink);
-  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+/* Big headings use the Erica One display face. It ships one weight only,
+   so keep font-weight at 400 to avoid faux bold. */
+h1, h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
 }
 
 h1 { font-size: var(--text-2xl); margin-bottom: var(--s-3); }
@@ -53,16 +63,28 @@ li {
   margin-bottom: var(--s-2);
 }
 
+/* Links in running text: a quiet underline that firms up on hover.
+   UI links (buttons, badges, nav, cards, rows) opt out below. */
 a {
   color: var(--ink);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.22em;
+  text-decoration-skip-ink: auto;
+  transition: background-color var(--dur-fast) var(--ease-snap), text-decoration-color var(--dur-fast) var(--ease-snap);
 }
 
 a:hover {
+  text-decoration-color: currentColor;
   background-color: var(--accent-yellow);
   color: var(--accent-yellow-ink);
+}
+
+:is(.btn, .badge, .icon-btn, .brand-link, .sidebar-link, .toc-link, .prev-next-link,
+  .resource-row, .search-result-link, .credit-link, .link-row, .footer-logo-link, .skip-link,
+  .header-pages a) {
+  text-decoration: none;
 }
 
 :focus-visible {
@@ -70,12 +92,16 @@ a:hover {
   outline-offset: 2px;
 }
 
-code {
+code, kbd, pre, samp {
   font-family: var(--font-mono);
-  font-size: 0.9em;
+}
+
+code {
+  font-size: 0.875em;
   background: var(--bg-subtle);
-  border: 1px solid var(--border-color);
-  padding: 1px 5px;
+  border: 1px solid color-mix(in srgb, var(--border-color) 35%, transparent);
+  padding: 0.1em 0.35em;
+  overflow-wrap: anywhere;
 }
 
 pre code {
@@ -111,7 +137,7 @@ th {
   background: var(--accent-yellow);
   color: var(--accent-yellow-ink);
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .table-scroll {
@@ -146,7 +172,7 @@ th {
   box-shadow: var(--shadow-sm);
   padding: var(--s-2) var(--s-3);
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 700;
   text-decoration: none;
 }
 

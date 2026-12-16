@@ -63,36 +63,53 @@ function initThemeAndMotion() {
 }
 
 function initSidebar() {
+  const html = document.documentElement;
   const toggleBtn = document.querySelector("[data-sidebar-toggle]");
-  const backdrop = document.querySelector("[data-sidebar-backdrop]");
+  const backdrops = document.querySelectorAll("[data-sidebar-backdrop]");
   if (!toggleBtn) return;
 
-  const isMobile = () => window.matchMedia("(max-width: 820px)").matches;
+  const mobileQuery = window.matchMedia("(max-width: 820px)");
+
+  const syncExpanded = () => {
+    const expanded = mobileQuery.matches
+      ? document.body.classList.contains("drawer-open")
+      : html.getAttribute("data-sidebar") !== "collapsed";
+    toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+  };
+
+  const closeDrawer = () => {
+    document.body.classList.remove("drawer-open");
+    syncExpanded();
+  };
 
   toggleBtn.addEventListener("click", () => {
-    if (isMobile()) {
-      const open = document.body.classList.toggle("drawer-open");
-      toggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (mobileQuery.matches) {
+      document.body.classList.toggle("drawer-open");
     } else {
-      const collapsed = document.body.classList.toggle("sidebar-collapsed");
-      toggleBtn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      const collapse = html.getAttribute("data-sidebar") !== "collapsed";
+      if (collapse) html.setAttribute("data-sidebar", "collapsed");
+      else html.removeAttribute("data-sidebar");
+      try { localStorage.setItem("ane_sidebar", collapse ? "collapsed" : "open"); } catch (e) { /* ignore */ }
     }
+    syncExpanded();
   });
 
-  if (backdrop) {
-    backdrop.addEventListener("click", () => {
-      document.body.classList.remove("drawer-open");
-      toggleBtn.setAttribute("aria-expanded", "false");
-    });
-  }
+  backdrops.forEach((el) => el.addEventListener("click", closeDrawer));
+
+  // Leaving phone width with the drawer open would otherwise leave it stuck open
+  mobileQuery.addEventListener("change", () => {
+    document.body.classList.remove("drawer-open");
+    syncExpanded();
+  });
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && document.body.classList.contains("drawer-open")) {
-      document.body.classList.remove("drawer-open");
-      toggleBtn.setAttribute("aria-expanded", "false");
+      closeDrawer();
       toggleBtn.focus();
     }
   });
+
+  syncExpanded();
 }
 
 function initOnThisPage() {
@@ -183,19 +200,49 @@ function initOnThisPage() {
 
   const mobileBtn = document.querySelector("[data-mobile-toc-toggle]");
   if (mobileBtn) {
+    const closeToc = () => {
+      tocNav.classList.remove("is-open");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    };
     mobileBtn.addEventListener("click", () => {
       const open = tocNav.classList.toggle("is-open");
       mobileBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    // Picking a section, pressing Escape or clicking elsewhere closes the floating menu
+    tocNav.addEventListener("click", (e) => {
+      if (e.target.closest("a")) closeToc();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && tocNav.classList.contains("is-open")) {
+        closeToc();
+        mobileBtn.focus();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (tocNav.classList.contains("is-open") && !tocNav.contains(e.target) && !mobileBtn.contains(e.target)) {
+        closeToc();
+      }
     });
   }
 }
 
 function initBackToTop() {
-  document.querySelectorAll("[data-back-to-top]").forEach((btn) => {
+  const buttons = document.querySelectorAll("[data-back-to-top]");
+  buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const reduce = document.documentElement.getAttribute("data-reduce-motion") === "true" ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      const main = document.getElementById("main");
+      if (main) main.focus({ preventScroll: true });
     });
   });
+  const sync = () => {
+    const hidden = window.scrollY < 400;
+    buttons.forEach((btn) => btn.classList.toggle("is-hidden", hidden));
+  };
+  window.addEventListener("scroll", sync, { passive: true });
+  sync();
 }
 
 function initGlossaryFilter() {

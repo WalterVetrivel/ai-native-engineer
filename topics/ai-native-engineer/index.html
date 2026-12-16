@@ -8,6 +8,7 @@
   <title>The AI-native engineer &middot; AI-Native Engineer</title>
   <meta name="description" content="Why AI-native engineering relies on specs, context, diff review and verification rather than vibe coding.">
   <script src="../../assets/js/theme.js"></script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/css/tokens.css">
   <link rel="stylesheet" href="../../assets/css/themes.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
@@ -25,12 +26,20 @@
       <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-sidebar"></use></svg>
     </button>
     <a class="brand-link" href="../../">
-      <span class="brand-logo-wrap">
-        <img class="brand-logo" src="../../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
-      </span>
-      <span>AI-Native Engineer</span>
+      <span class="brand-mark" aria-hidden="true">&gt;_</span>
+      <span class="brand-name">AI-Native Engineer</span>
     </a>
   </div>
+  <nav class="header-pages" aria-label="Main pages">
+    <ul>
+      <li><a href="../../setup/">Setup</a></li>
+      <li><a href="../../labs/">Labs</a></li>
+      <li><a href="../../capstone/">Capstone</a></li>
+      <li><a href="../../playground/">Playground</a></li>
+      <li><a href="../../glossary/">Glossary</a></li>
+      <li><a href="../../resources/">Resources</a></li>
+    </ul>
+  </nav>
   <div class="header-actions">
     <form class="header-search-form" role="search" action="../../search/" method="get">
       <label class="sr-only" for="top-search-q">Search site</label>
@@ -38,7 +47,7 @@
       <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
         <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-search"></use></svg>
         <span class="search-label-text">Search</span>
-        <span class="search-kbd" aria-hidden="true">/</span>
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </button>
     </form>
     <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
@@ -57,7 +66,6 @@
 
   <div class="site-shell">
     <!-- layout:sidebar:start -->
-<div class="sidebar-backdrop" data-sidebar-backdrop></div>
 <aside class="site-sidebar" id="site-sidebar" aria-label="Course navigation">
   <nav class="sidebar-nav">
         <div class="sidebar-group">
@@ -114,8 +122,7 @@
     </div>
   </nav>
   <div class="sidebar-credits">
-    <strong>AI-Native Engineer</strong>
-    <div>Knowledge Institute of Technology (Autonomous), Salem</div>
+    <p>Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     <div class="sidebar-credits-links">
       <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-github"></use></svg>
@@ -124,10 +131,6 @@
       <a class="credit-link" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
-      </a>
-      <a class="credit-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>KIOT</span>
       </a>
     </div>
   </div>
@@ -282,33 +285,25 @@
 </section>
       <!-- layout:prevnext:start -->
 <nav class="prev-next" aria-label="Previous and next pages">
-  <a class="prev-next-link" href="../../setup/"><span class="prev-next-dir">Previous</span><span class="prev-next-title">Get set up</span></a>
-  <a class="prev-next-link is-next" href="../../topics/git-and-github/"><span class="prev-next-dir">Next</span><span class="prev-next-title">Git and GitHub</span></a>
+  <a class="prev-next-link" href="../../setup/"><span class="prev-next-dir"><svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-left"></use></svg>Previous</span><span class="prev-next-title">Get set up</span></a>
+  <a class="prev-next-link is-next" href="../../topics/git-and-github/"><span class="prev-next-dir">Next<svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-right"></use></svg></span><span class="prev-next-title">Git and GitHub</span></a>
 </nav>
 <!-- layout:prevnext:end -->
     </main>
     <aside class="on-this-page" aria-label="On this page"></aside>
   </div>
 
-  <div class="floating-controls">
-    <button type="button" class="btn btn-sm mobile-toc-btn" data-mobile-toc-toggle aria-expanded="false">On this page</button>
-    <button type="button" class="btn btn-sm" data-back-to-top aria-label="Back to top">
-      <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-up"></use></svg>
-      <span>Top</span>
-    </button>
-  </div>
 
   <!-- layout:footer:start -->
 <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-brand">
-      <span class="brand-logo-wrap">
-        <img class="footer-logo" src="../../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="190" height="36" loading="lazy">
-      </span>
-      <div>
-        <strong>From Prompt to Production: Becoming an AI-Native Engineer</strong>
-        <div class="stat-source">Static companion site. No cookies, no trackers, no third-party requests.</div>
-      </div>
+    <a class="footer-logo-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
+      <img class="footer-logo" src="../../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem (opens the college website)" width="190" height="36" loading="lazy">
+    </a>
+    <div class="footer-text">
+      <p class="footer-title">From Prompt to Production: Becoming an AI-Native Engineer</p>
+      <p class="footer-credits">Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
+      <p class="footer-note">Static companion site. No cookies, no trackers, no third-party requests.</p>
     </div>
     <div class="footer-links">
       <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
@@ -318,14 +313,6 @@
       <a class="btn btn-sm" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
-      </a>
-      <a class="btn btn-sm" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>kiot.ac.in</span>
-      </a>
-      <a class="btn btn-sm" href="#top">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../../assets/icons/sprite.svg#i-arrow-up"></use></svg>
-        <span>Top</span>
       </a>
     </div>
   </div>

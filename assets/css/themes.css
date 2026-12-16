@@ -4,13 +4,13 @@
    ========================================================================== */
 
 [data-theme="dark"] {
-  --bg-paper: #111111;
-  --bg-surface: #1a1a1a;
-  --bg-subtle: #242422;
+  --bg-paper: #0b0b0b;
+  --bg-surface: #161616;
+  --bg-subtle: #242424;
   --ink: #f5f1e8;
   --ink-muted: #c2bdb2;
   --border-color: #e6e0d4;
-  --shadow-color: #46443e;
+  --shadow-color: #fcd23f; /* accent offset shadows read better than grey on near-black */
 
   --accent-yellow: #fcd23f;
   --accent-yellow-ink: #101010;
@@ -31,12 +31,7 @@
   --focus-bg: #111111;
 }
 
-/* Invert KIOT logo container cleanly in dark mode by keeping a crisp light plate */
-[data-theme="dark"] .brand-logo-wrap {
-  background: #ffffff;
-  padding: 2px 6px;
-  border: 2px solid var(--border-color);
-}
+/* The college logo is full colour on a white plate in both themes (see .footer-logo-link) */
 
 /* Cross-document View Transitions (progressive enhancement) */
 @view-transition {

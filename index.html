@@ -8,6 +8,7 @@
   <title>Home &middot; AI-Native Engineer</title>
   <meta name="description" content="Companion website for From Prompt to Production: Becoming an AI-Native Engineer at Knowledge Institute of Technology (Autonomous), Salem.">
   <script src="./assets/js/theme.js"></script>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/css/tokens.css">
   <link rel="stylesheet" href="./assets/css/themes.css">
   <link rel="stylesheet" href="./assets/css/base.css">
@@ -25,12 +26,20 @@
       <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-sidebar"></use></svg>
     </button>
     <a class="brand-link" href="./">
-      <span class="brand-logo-wrap">
-        <img class="brand-logo" src="./assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
-      </span>
-      <span>AI-Native Engineer</span>
+      <span class="brand-mark" aria-hidden="true">&gt;_</span>
+      <span class="brand-name">AI-Native Engineer</span>
     </a>
   </div>
+  <nav class="header-pages" aria-label="Main pages">
+    <ul>
+      <li><a href="./setup/">Setup</a></li>
+      <li><a href="./labs/">Labs</a></li>
+      <li><a href="./capstone/">Capstone</a></li>
+      <li><a href="./playground/">Playground</a></li>
+      <li><a href="./glossary/">Glossary</a></li>
+      <li><a href="./resources/">Resources</a></li>
+    </ul>
+  </nav>
   <div class="header-actions">
     <form class="header-search-form" role="search" action="./search/" method="get">
       <label class="sr-only" for="top-search-q">Search site</label>
@@ -38,7 +47,7 @@
       <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
         <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-search"></use></svg>
         <span class="search-label-text">Search</span>
-        <span class="search-kbd" aria-hidden="true">/</span>
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </button>
     </form>
     <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
@@ -57,7 +66,6 @@
 
   <div class="site-shell">
     <!-- layout:sidebar:start -->
-<div class="sidebar-backdrop" data-sidebar-backdrop></div>
 <aside class="site-sidebar" id="site-sidebar" aria-label="Course navigation">
   <nav class="sidebar-nav">
         <div class="sidebar-group">
@@ -114,8 +122,7 @@
     </div>
   </nav>
   <div class="sidebar-credits">
-    <strong>AI-Native Engineer</strong>
-    <div>Knowledge Institute of Technology (Autonomous), Salem</div>
+    <p>Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     <div class="sidebar-credits-links">
       <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-github"></use></svg>
@@ -125,60 +132,57 @@
         <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
       </a>
-      <a class="credit-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>KIOT</span>
-      </a>
     </div>
   </div>
 </aside>
 <!-- layout:sidebar:end -->
 
     <main id="main" class="site-main" tabindex="-1">
-      <header class="page-header">
+      <header class="page-header home-hero">
   <div class="page-header-meta">
     <span class="badge badge-yellow">Value-Added Course</span>
     <span class="badge badge-blue">Knowledge Institute of Technology (Autonomous), Salem</span>
   </div>
-  <h1>From Prompt to Production: Becoming an AI-Native Engineer</h1>
-  <p class="page-goal">To enable students to build, test and deploy a working AI-powered web app using AI tools the way a professional engineer does: with clear specifications, the right context, review and verification.</p>
+  <h1 class="hero-title"><span class="hero-line">From Prompt</span> <span class="hero-line">to <span class="hl">Production</span></span></h1>
+  <p class="hero-sub">Becoming an <span class="hl hl-alt">AI-Native</span> Engineer</p>
+  <p class="page-goal">Build, test and deploy a working AI-powered web app using AI tools the way a professional engineer does: with clear specifications, the right context, review and verification.</p>
   <form class="search-input-row" data-home-search action="./search/" method="get" role="search">
     <label class="sr-only" for="home-search">Search the course site</label>
-    <input id="home-search" class="brutal-input" type="search" name="q" placeholder="Search topics, errors (e.g. 429), commands (git restore), or terms...">
-    <button type="submit" class="btn btn-primary">Search</button>
+    <input id="home-search" class="brutal-input" type="search" name="q" placeholder="Search topics, errors (e.g. 429), commands (git restore), or terms">
+    <button type="submit" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-search"></use></svg><span>Search</span></button>
   </form>
-  <div class="card-footer">
-    <a class="btn btn-primary" href="./setup/">Start with Get set up</a>
-    <a class="btn btn-secondary" href="./labs/">Open the Lab map</a>
-    <a class="btn" href="./capstone/">View Capstone guide</a>
+  <div class="btn-row">
+    <a class="btn btn-primary" href="./setup/"><svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-check"></use></svg><span>Start with Get set up</span></a>
+    <a class="btn btn-secondary" href="./labs/"><svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-list"></use></svg><span>Open the Lab map</span></a>
+    <a class="btn" href="./capstone/"><svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-book"></use></svg><span>View Capstone guide</span></a>
   </div>
 </header>
 
 <section id="outcomes" data-group="learn" data-keywords="course outcomes syllabus objectives CO1 CO2 CO3 CO4 CO5">
   <h2>Course outcomes</h2>
   <p>Every topic page, lab manual and capstone requirement maps directly to these five course outcomes.</p>
-  <div class="card-grid">
-    <div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">CO1</span></div>
+  <div class="card-grid card-grid-subgrid">
+    <article class="card co-card">
+  <h3 class="co-title"><span class="badge badge-yellow">CO1</span></h3>
   <p class="card-body">Collaborate through Git and GitHub and manage AI-assisted code changes safely.</p>
-  <div class="card-footer"><a class="badge badge-blue" href="./topics/ai-native-engineer/">ai native engineer</a> <a class="badge badge-blue" href="./topics/git-and-github/">git and github</a> <a class="badge badge-blue" href="./topics/secrets/">secrets</a> <a class="badge badge-blue" href="./topics/testing-and-ci/">testing and ci</a></div>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">CO2</span></div>
+  <footer class="card-tags"><a class="badge badge-blue" href="./topics/ai-native-engineer/">The AI-native engineer</a> <a class="badge badge-blue" href="./topics/git-and-github/">Git and GitHub</a> <a class="badge badge-blue" href="./topics/secrets/">Keeping secrets safe</a> <a class="badge badge-blue" href="./topics/testing-and-ci/">Testing and CI</a></footer>
+</article><article class="card co-card">
+  <h3 class="co-title"><span class="badge badge-yellow">CO2</span></h3>
   <p class="card-body">Turn a prototype and user feedback into a specification, design and task list.</p>
-  <div class="card-footer"><a class="badge badge-blue" href="./topics/ai-native-engineer/">ai native engineer</a> <a class="badge badge-blue" href="./topics/requirements-and-specs/">requirements and specs</a> <a class="badge badge-blue" href="./topics/how-web-apps-work/">how web apps work</a></div>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">CO3</span></div>
+  <footer class="card-tags"><a class="badge badge-blue" href="./topics/ai-native-engineer/">The AI-native engineer</a> <a class="badge badge-blue" href="./topics/requirements-and-specs/">Requirements, prototypes and specs</a> <a class="badge badge-blue" href="./topics/how-web-apps-work/">How web apps work</a></footer>
+</article><article class="card co-card">
+  <h3 class="co-title"><span class="badge badge-yellow">CO3</span></h3>
   <p class="card-body">Guide AI coding agents with context and skills to build a tested, accessible UI.</p>
-  <div class="card-footer"><a class="badge badge-blue" href="./topics/context-and-skills/">context and skills</a> <a class="badge badge-blue" href="./topics/ui-quality/">ui quality</a> <a class="badge badge-blue" href="./topics/testing-and-ci/">testing and ci</a> <a class="badge badge-blue" href="./topics/mcp-and-safety/">mcp and safety</a></div>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">CO4</span></div>
+  <footer class="card-tags"><a class="badge badge-blue" href="./topics/context-and-skills/">Context engineering and agent skills</a> <a class="badge badge-blue" href="./topics/ui-quality/">UI quality and accessibility</a> <a class="badge badge-blue" href="./topics/testing-and-ci/">Testing and CI</a> <a class="badge badge-yellow" href="./topics/mcp-and-safety/">MCP and safe agents</a></footer>
+</article><article class="card co-card">
+  <h3 class="co-title"><span class="badge badge-yellow">CO4</span></h3>
   <p class="card-body">Build LLM features: chat, RAG with sources, voice and agents with MCP tools.</p>
-  <div class="card-footer"><a class="badge badge-blue" href="./topics/llms-from-code/">llms from code</a> <a class="badge badge-blue" href="./topics/system-prompts/">system prompts</a> <a class="badge badge-blue" href="./topics/rag/">rag</a> <a class="badge badge-blue" href="./topics/agents-and-tools/">agents and tools</a> <a class="badge badge-blue" href="./topics/mcp-and-safety/">mcp and safety</a> <a class="badge badge-blue" href="./topics/ai-ux/">ai ux</a></div>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">CO5</span></div>
+  <footer class="card-tags"><a class="badge badge-yellow" href="./topics/llms-from-code/">LLMs from code</a> <a class="badge badge-yellow" href="./topics/system-prompts/">System prompts</a> <a class="badge badge-yellow" href="./topics/rag/">RAG: answers from your documents</a> <a class="badge badge-yellow" href="./topics/agents-and-tools/">Agents and tools</a> <a class="badge badge-yellow" href="./topics/mcp-and-safety/">MCP and safe agents</a> <a class="badge badge-yellow" href="./topics/ai-ux/">AI features users notice</a></footer>
+</article><article class="card co-card">
+  <h3 class="co-title"><span class="badge badge-yellow">CO5</span></h3>
   <p class="card-body">Deploy an AI app securely with fallbacks, automated evals in CI and a security checklist.</p>
-  <div class="card-footer"><a class="badge badge-blue" href="./topics/secrets/">secrets</a> <a class="badge badge-blue" href="./topics/deployment/">deployment</a> <a class="badge badge-blue" href="./topics/rate-limits-and-fallbacks/">rate limits and fallbacks</a> <a class="badge badge-blue" href="./topics/evals/">evals</a> <a class="badge badge-blue" href="./topics/security/">security</a></div>
-</div>
+  <footer class="card-tags"><a class="badge badge-blue" href="./topics/secrets/">Keeping secrets safe</a> <a class="badge badge-pink" href="./topics/deployment/">Deploying your app</a> <a class="badge badge-pink" href="./topics/rate-limits-and-fallbacks/">Rate limits and fallbacks</a> <a class="badge badge-pink" href="./topics/evals/">Evals</a> <a class="badge badge-pink" href="./topics/security/">Security checklist</a></footer>
+</article>
   </div>
 </section>
 
@@ -186,40 +190,40 @@
   <h2>How the course is organised</h2>
   <p>Work through the 18 topics in three stages. First learn the engineering workflow for AI-assisted coding, then build real AI features in Python and FastAPI, and finish by deploying, testing and securing your app.</p>
   <div class="card-grid">
-    <div class="card">
-  <div class="card-tags"><span class="badge badge-blue">Part 1</span></div>
+    <article class="card part-card">
+  <header class="card-tags"><span class="badge badge-blue">Part 1</span></header>
   <h3 class="card-title">AI-powered development</h3>
-  <ul>
-      <li><a href="./topics/ai-native-engineer/"><strong>The AI-native engineer</strong></a></li>
-      <li><a href="./topics/git-and-github/"><strong>Git and GitHub</strong></a></li>
-      <li><a href="./topics/secrets/"><strong>Keeping secrets safe</strong></a></li>
-      <li><a href="./topics/requirements-and-specs/"><strong>Requirements, prototypes and specs</strong></a></li>
-      <li><a href="./topics/how-web-apps-work/"><strong>How web apps work</strong></a></li>
-      <li><a href="./topics/context-and-skills/"><strong>Context engineering and agent skills</strong></a></li>
-      <li><a href="./topics/ui-quality/"><strong>UI quality and accessibility</strong></a></li>
-      <li><a href="./topics/testing-and-ci/"><strong>Testing and CI</strong></a></li>
+  <ul class="link-list">
+    <li><a class="link-row" href="./topics/ai-native-engineer/"><span>The AI-native engineer</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/git-and-github/"><span>Git and GitHub</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/secrets/"><span>Keeping secrets safe</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/requirements-and-specs/"><span>Requirements, prototypes and specs</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/how-web-apps-work/"><span>How web apps work</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/context-and-skills/"><span>Context engineering and agent skills</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/ui-quality/"><span>UI quality and accessibility</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/testing-and-ci/"><span>Testing and CI</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
   </ul>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-yellow">Part 2</span></div>
+</article><article class="card part-card">
+  <header class="card-tags"><span class="badge badge-yellow">Part 2</span></header>
   <h3 class="card-title">Building AI-powered apps</h3>
-  <ul>
-      <li><a href="./topics/llms-from-code/"><strong>LLMs from code</strong></a></li>
-      <li><a href="./topics/system-prompts/"><strong>System prompts</strong></a></li>
-      <li><a href="./topics/rag/"><strong>RAG: answers from your documents</strong></a></li>
-      <li><a href="./topics/agents-and-tools/"><strong>Agents and tools</strong></a></li>
-      <li><a href="./topics/mcp-and-safety/"><strong>MCP and safe agents</strong></a></li>
-      <li><a href="./topics/ai-ux/"><strong>AI features users notice</strong></a></li>
+  <ul class="link-list">
+    <li><a class="link-row" href="./topics/llms-from-code/"><span>LLMs from code</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/system-prompts/"><span>System prompts</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/rag/"><span>RAG: answers from your documents</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/agents-and-tools/"><span>Agents and tools</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/mcp-and-safety/"><span>MCP and safe agents</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/ai-ux/"><span>AI features users notice</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
   </ul>
-</div><div class="card">
-  <div class="card-tags"><span class="badge badge-pink">Part 3</span></div>
+</article><article class="card part-card">
+  <header class="card-tags"><span class="badge badge-pink">Part 3</span></header>
   <h3 class="card-title">Production readiness</h3>
-  <ul>
-      <li><a href="./topics/deployment/"><strong>Deploying your app</strong></a></li>
-      <li><a href="./topics/rate-limits-and-fallbacks/"><strong>Rate limits and fallbacks</strong></a></li>
-      <li><a href="./topics/evals/"><strong>Evals</strong></a></li>
-      <li><a href="./topics/security/"><strong>Security checklist</strong></a></li>
+  <ul class="link-list">
+    <li><a class="link-row" href="./topics/deployment/"><span>Deploying your app</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/rate-limits-and-fallbacks/"><span>Rate limits and fallbacks</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/evals/"><span>Evals</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
+    <li><a class="link-row" href="./topics/security/"><span>Security checklist</span><svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></a></li>
   </ul>
-</div>
+</article>
   </div>
 </section>
 
@@ -234,30 +238,23 @@
       <!-- layout:prevnext:start -->
 <nav class="prev-next" aria-label="Previous and next pages">
   <span></span>
-  <a class="prev-next-link is-next" href="./setup/"><span class="prev-next-dir">Next</span><span class="prev-next-title">Get set up</span></a>
+  <a class="prev-next-link is-next" href="./setup/"><span class="prev-next-dir">Next<svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-right"></use></svg></span><span class="prev-next-title">Get set up</span></a>
 </nav>
 <!-- layout:prevnext:end -->
     </main>
   </div>
 
-  <div class="floating-controls">
-    <button type="button" class="btn btn-sm" data-back-to-top aria-label="Back to top">
-      <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-up"></use></svg>
-      <span>Top</span>
-    </button>
-  </div>
 
   <!-- layout:footer:start -->
 <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-brand">
-      <span class="brand-logo-wrap">
-        <img class="footer-logo" src="./assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="190" height="36" loading="lazy">
-      </span>
-      <div>
-        <strong>From Prompt to Production: Becoming an AI-Native Engineer</strong>
-        <div class="stat-source">Static companion site. No cookies, no trackers, no third-party requests.</div>
-      </div>
+    <a class="footer-logo-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
+      <img class="footer-logo" src="./assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem (opens the college website)" width="190" height="36" loading="lazy">
+    </a>
+    <div class="footer-text">
+      <p class="footer-title">From Prompt to Production: Becoming an AI-Native Engineer</p>
+      <p class="footer-credits">Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
+      <p class="footer-note">Static companion site. No cookies, no trackers, no third-party requests.</p>
     </div>
     <div class="footer-links">
       <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
@@ -267,14 +264,6 @@
       <a class="btn btn-sm" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
-      </a>
-      <a class="btn btn-sm" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>kiot.ac.in</span>
-      </a>
-      <a class="btn btn-sm" href="#top">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="./assets/icons/sprite.svg#i-arrow-up"></use></svg>
-        <span>Top</span>
       </a>
     </div>
   </div>

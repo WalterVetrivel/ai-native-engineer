@@ -348,6 +348,13 @@ export function initSearch(rootPath) {
 
   input.addEventListener("input", handleInput);
   input.addEventListener("keydown", (e) => {
+    // A type="search" input swallows the first Escape to clear its text,
+    // so close the dialog ourselves: Escape always closes the search.
+    if (e.key === "Escape") {
+      e.preventDefault();
+      dialog.close();
+      return;
+    }
     if (!currentLinks.length) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();

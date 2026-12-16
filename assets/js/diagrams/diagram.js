@@ -21,6 +21,7 @@ export function initDiagrams(rootPath) {
     if (textAlt && textBtn) {
       textAlt.setAttribute("hidden", "");
       textBtn.setAttribute("aria-expanded", "false");
+      textBtn.textContent = "Show as text";
       textBtn.addEventListener("click", () => {
         const isHidden = textAlt.hasAttribute("hidden");
         if (isHidden) {

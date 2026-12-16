@@ -8,6 +8,7 @@
   <title>Glossary &middot; AI-Native Engineer</title>
   <meta name="description" content="Plain-English glossary of all 93 technical terms in the AI-Native Engineer course.">
   <script src="../assets/js/theme.js"></script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/themes.css">
   <link rel="stylesheet" href="../assets/css/base.css">
@@ -25,12 +26,20 @@
       <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-sidebar"></use></svg>
     </button>
     <a class="brand-link" href="../">
-      <span class="brand-logo-wrap">
-        <img class="brand-logo" src="../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
-      </span>
-      <span>AI-Native Engineer</span>
+      <span class="brand-mark" aria-hidden="true">&gt;_</span>
+      <span class="brand-name">AI-Native Engineer</span>
     </a>
   </div>
+  <nav class="header-pages" aria-label="Main pages">
+    <ul>
+      <li><a href="../setup/">Setup</a></li>
+      <li><a href="../labs/">Labs</a></li>
+      <li><a href="../capstone/">Capstone</a></li>
+      <li><a href="../playground/">Playground</a></li>
+      <li><a href="../glossary/" aria-current="page">Glossary</a></li>
+      <li><a href="../resources/">Resources</a></li>
+    </ul>
+  </nav>
   <div class="header-actions">
     <form class="header-search-form" role="search" action="../search/" method="get">
       <label class="sr-only" for="top-search-q">Search site</label>
@@ -38,7 +47,7 @@
       <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
         <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-search"></use></svg>
         <span class="search-label-text">Search</span>
-        <span class="search-kbd" aria-hidden="true">/</span>
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </button>
     </form>
     <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
@@ -57,7 +66,6 @@
 
   <div class="site-shell">
     <!-- layout:sidebar:start -->
-<div class="sidebar-backdrop" data-sidebar-backdrop></div>
 <aside class="site-sidebar" id="site-sidebar" aria-label="Course navigation">
   <nav class="sidebar-nav">
         <div class="sidebar-group">
@@ -114,8 +122,7 @@
     </div>
   </nav>
   <div class="sidebar-credits">
-    <strong>AI-Native Engineer</strong>
-    <div>Knowledge Institute of Technology (Autonomous), Salem</div>
+    <p>Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
     <div class="sidebar-credits-links">
       <a class="credit-link" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-github"></use></svg>
@@ -124,10 +131,6 @@
       <a class="credit-link" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
-      </a>
-      <a class="credit-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>KIOT</span>
       </a>
     </div>
   </div>
@@ -155,759 +158,659 @@
     <article class="glossary-item" id="dotenv">
   <h3>.env</h3>
   <p>A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub.</p>
-  <p>A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub.</p>
   <p class="card-meta">Related: <a href="#dotenv-example">dotenv example</a>, <a href="#environment-variable">environment variable</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="dotenv-example">
   <h3>.env.example</h3>
   <p>A committed template showing which environment variable names the app needs, with empty values.</p>
-  <p>A committed template showing which environment variable names the app needs, with empty values.</p>
   <p class="card-meta">Related: <a href="#dotenv">dotenv</a>, <a href="#environment-variable">environment variable</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="gitignore">
   <h3>.gitignore</h3>
   <p>A file listing paths (such as .env and .venv/) that Git must never track or commit.</p>
   <p>Add .env to .gitignore before creating your first secret key.</p>
   <p class="card-meta">Related: <a href="#dotenv">dotenv</a>, <a href="#api-key">api key</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="acceptance-criteria">
   <h3>Acceptance criteria (Given/When/Then)</h3>
   <p>Testable rules stating exactly when a user story is complete.</p>
-  <p>Testable rules stating exactly when a user story is complete.</p>
   <p class="card-meta">Related: <a href="#user-story">user story</a>, <a href="#fixture">fixture</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="agent">
   <h3>Agent</h3>
   <p>An LLM running in a loop that decides which tools to call, reads their results and repeats until the task is done.</p>
-  <p>An LLM running in a loop that decides which tools to call, reads their results and repeats until the task is done.</p>
   <p class="card-meta">Related: <a href="#create-agent">create agent</a>, <a href="#langgraph">langgraph</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="agent-skill">
   <h3>Agent skill</h3>
   <p>A focused folder with a SKILL.md file loaded only when the current task matches its description.</p>
-  <p>A focused folder with a SKILL.md file loaded only when the current task matches its description.</p>
   <p class="card-meta">Related: <a href="#skill-md">skill md</a>, <a href="#frontmatter">frontmatter</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="agents-md">
   <h3>AGENTS.md</h3>
   <p>A short root file loaded at the start of every coding agent chat with project rules and links to the spec.</p>
-  <p>A short root file loaded at the start of every coding agent chat with project rules and links to the spec.</p>
   <p class="card-meta">Related: <a href="#skill-md">skill md</a>, <a href="#mcp">mcp</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ai-slop">
   <h3>AI slop</h3>
   <p>Generic, unreviewed AI UI patterns: purple gradients, emoji icons, identical card grids and glassmorphism everywhere.</p>
-  <p>Generic, unreviewed AI UI patterns: purple gradients, emoji icons, identical card grids and glassmorphism everywhere.</p>
   <p class="card-meta">Related: <a href="#design-token">design token</a>, <a href="#ui-states">ui states</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ai-first">
   <h3>AI-first, not AI-only</h3>
   <p>Using AI to draft faster while humans specify, review, test and own every change.</p>
-  <p>Using AI to draft faster while humans specify, review, test and own every change.</p>
   <p class="card-meta">Related: <a href="#vibe-coding">vibe coding</a>, <a href="#context-engineering">context engineering</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-native-engineer/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-native-engineer/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="api-key">
   <h3>API key</h3>
   <p>A secret token that identifies your app to an external API such as Groq or Gemini.</p>
   <p>Keep API keys in .env or server environment variables. Never commit them to Git or expose them in browser JavaScript.</p>
   <p class="card-meta">Related: <a href="#dotenv">dotenv</a>, <a href="#key-rotation">key rotation</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="authentication">
   <h3>Authentication</h3>
   <p>Verifying who is making a request before allowing access to protected routes.</p>
   <p>In Lab 6, staff-only endpoints check the X-Api-Token header against STAFF_API_TOKEN using hmac.compare_digest.</p>
   <p class="card-meta">Related: <a href="#staff-token">staff token</a>, <a href="#hmac">hmac</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="backend">
   <h3>Backend</h3>
   <p>The server-side Python code (FastAPI) that holds secrets, talks to databases and calls LLMs.</p>
   <p>Separating the backend from the browser frontend keeps API keys safe and enforces input validation.</p>
   <p class="card-meta">Related: <a href="#frontend">frontend</a>, <a href="#fastapi">fastapi</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="branch">
   <h3>Branch</h3>
   <p>A separate line of work in Git so you can build a feature without breaking main.</p>
-  <p>A separate line of work in Git so you can build a feature without breaking main.</p>
   <p class="card-meta">Related: <a href="#pull-request">pull request</a>, <a href="#merge-conflict">merge conflict</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="bug-card">
   <h3>Bug card</h3>
   <p>A short entry in BUGS.md recording what happened, steps to reproduce, expected behaviour and severity.</p>
-  <p>A short entry in BUGS.md recording what happened, steps to reproduce, expected behaviour and severity.</p>
   <p class="card-meta">Related: <a href="#peer-user-test">peer user test</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="checkpointer">
   <h3>Checkpointer</h3>
   <p>Saves an agent&#x27;s state at each step so it can pause for human approval and resume later.</p>
-  <p>Saves an agent&#x27;s state at each step so it can pause for human approval and resume later.</p>
   <p class="card-meta">Related: <a href="#thread-id">thread id</a>, <a href="#human-in-the-loop">human in the loop</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="chromadb">
   <h3>ChromaDB</h3>
   <p>The lightweight local vector store used in this course to index and search team documents.</p>
-  <p>The lightweight local vector store used in this course to index and search team documents.</p>
   <p class="card-meta">Related: <a href="#vector-store">vector store</a>, <a href="#rag">rag</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="chunk">
   <h3>Chunk and overlap</h3>
   <p>Splitting long documents into small pieces (800 chars) with shared overlap (100 chars) so sentences are not cut in half.</p>
-  <p>Splitting long documents into small pieces (800 chars) with shared overlap (100 chars) so sentences are not cut in half.</p>
   <p class="card-meta">Related: <a href="#rag">rag</a>, <a href="#embedding">embedding</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="clone">
   <h3>Clone</h3>
   <p>Downloading a full copy of a GitHub repository and its commit history to your laptop.</p>
-  <p>Downloading a full copy of a GitHub repository and its commit history to your laptop.</p>
   <p class="card-meta">Related: <a href="#working-folder">working folder</a>, <a href="#branch">branch</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="code-review">
   <h3>Code review</h3>
   <p>Reading a teammate&#x27;s or AI agent&#x27;s diff line by line to catch bugs before merging.</p>
-  <p>Reading a teammate&#x27;s or AI agent&#x27;s diff line by line to catch bugs before merging.</p>
   <p class="card-meta">Related: <a href="#pull-request">pull request</a>, <a href="#git-restore">git restore</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="coding-agent">
   <h3>Coding agent</h3>
   <p>An AI assistant that reads repository files, edits code and runs terminal commands under your supervision.</p>
   <p>Works best when guided by AGENTS.md, SPEC.md, SKILL.md and small tasks verified with git diff and pytest.</p>
   <p class="card-meta">Related: <a href="#agents-md">agents md</a>, <a href="#agent-skill">agent skill</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-native-engineer/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-native-engineer/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="cold-start">
   <h3>Cold start</h3>
   <p>The 30 to 60 second delay when a free web service wakes up after 15 minutes of inactivity.</p>
-  <p>The 30 to 60 second delay when a free web service wakes up after 15 minutes of inactivity.</p>
   <p class="card-meta">Related: <a href="#deployment">deployment</a>, <a href="#ephemeral-disk">ephemeral disk</a></p>
-  <p><a class="badge badge-blue" href="../topics/deployment/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/deployment/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="commit">
   <h3>Commit</h3>
   <p>A saved snapshot of staged changes in Git with a short message describing why they were made.</p>
   <p>Make a clean commit before asking an AI agent for large edits so you always have a safe rollback point.</p>
   <p class="card-meta">Related: <a href="#git">git</a>, <a href="#branch">branch</a>, <a href="#diff">diff</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="hmac">
   <h3>Constant-time comparison (hmac.compare_digest)</h3>
   <p>A Python function that compares two secret strings without leaking timing clues.</p>
   <p>Use hmac.compare_digest instead of == when checking API tokens on the server.</p>
   <p class="card-meta">Related: <a href="#authentication">authentication</a>, <a href="#staff-token">staff token</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="context-engineering">
   <h3>Context engineering</h3>
   <p>Giving an AI agent the right files, specs and rules in its context window instead of guessing magic prompts.</p>
-  <p>Giving an AI agent the right files, specs and rules in its context window instead of guessing magic prompts.</p>
   <p class="card-meta">Related: <a href="#context-window">context window</a>, <a href="#agents-md">agents md</a>, <a href="#skill-md">skill md</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="context-window">
   <h3>Context window</h3>
   <p>The fixed amount of text an AI model can read at once; stuffing irrelevant files reduces quality.</p>
-  <p>The fixed amount of text an AI model can read at once; stuffing irrelevant files reduces quality.</p>
   <p class="card-meta">Related: <a href="#context-engineering">context engineering</a>, <a href="#token">token</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ci">
   <h3>Continuous Integration (CI)</h3>
   <p>Automatically running tests and checks on every push and pull request so broken code cannot merge.</p>
-  <p>Automatically running tests and checks on every push and pull request so broken code cannot merge.</p>
   <p class="card-meta">Related: <a href="#github-actions">github actions</a>, <a href="#eval">eval</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="contrast-ratio">
   <h3>Contrast ratio</h3>
   <p>The measured brightness difference between text and its background.</p>
   <p>WCAG 2.2 AA requires at least 4.5:1 for normal body text and 3:1 for large headings and UI borders.</p>
   <p class="card-meta">Related: <a href="#wcag">wcag</a>, <a href="#design-token">design token</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="conversational-form">
   <h3>Conversational form-filling</h3>
   <p>An AI-UX pattern where the agent asks for missing fields one at a time, then shows a review dialog.</p>
-  <p>An AI-UX pattern where the agent asks for missing fields one at a time, then shows a review dialog.</p>
   <p class="card-meta">Related: <a href="#human-in-the-loop">human in the loop</a>, <a href="#nl-navigation">nl navigation</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="create-agent">
   <h3>create_agent</h3>
   <p>LangChain 1.x helper that builds an agent loop with tools, prompt and middleware on top of LangGraph.</p>
-  <p>LangChain 1.x helper that builds an agent loop with tools, prompt and middleware on top of LangGraph.</p>
   <p class="card-meta">Related: <a href="#agent">agent</a>, <a href="#langgraph">langgraph</a>, <a href="#interrupt-on">interrupt on</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="xss">
   <h3>Cross-Site Scripting (XSS)</h3>
   <p>A vulnerability where untrusted text is injected as executable HTML or JavaScript in a user&#x27;s browser.</p>
   <p>Prevent XSS by rendering LLM and user text with textContent or safe DOM creation instead of innerHTML.</p>
   <p class="card-meta">Related: <a href="#owasp-llm">owasp llm</a>, <a href="#input-validation">input validation</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="defence-in-depth">
   <h3>Defence in depth</h3>
   <p>Layering multiple safeguards (system prompt rules, input validation, least privilege, human confirmation) so no single failure causes harm.</p>
-  <p>Layering multiple safeguards (system prompt rules, input validation, least privilege, human confirmation) so no single failure causes harm.</p>
   <p class="card-meta">Related: <a href="#prompt-injection">prompt injection</a>, <a href="#least-privilege">least privilege</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="deployment">
   <h3>Deployment</h3>
   <p>Running your app on a public host such as Render so anyone can open it via HTTPS.</p>
-  <p>Running your app on a public host such as Render so anyone can open it via HTTPS.</p>
   <p class="card-meta">Related: <a href="#cold-start">cold start</a>, <a href="#ephemeral-disk">ephemeral disk</a></p>
-  <p><a class="badge badge-blue" href="../topics/deployment/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/deployment/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="design-token">
   <h3>Design token</h3>
   <p>A named CSS custom property for colour, spacing, font or border reused consistently across the UI.</p>
-  <p>A named CSS custom property for colour, spacing, font or border reused consistently across the UI.</p>
   <p class="card-meta">Related: <a href="#spacing-scale">spacing scale</a>, <a href="#ai-slop">ai slop</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="diff">
   <h3>Diff</h3>
   <p>A line-by-line comparison showing exactly what was added or removed in your files.</p>
   <p>Run git diff after every AI edit and reject unrequested changes before committing.</p>
   <p class="card-meta">Related: <a href="#commit">commit</a>, <a href="#code-review">code review</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="embedding">
   <h3>Embedding</h3>
   <p>A list of numbers (for example 384 floats from all-MiniLM-L6-v2) capturing a text&#x27;s meaning.</p>
-  <p>A list of numbers (for example 384 floats from all-MiniLM-L6-v2) capturing a text&#x27;s meaning.</p>
   <p class="card-meta">Related: <a href="#vector-store">vector store</a>, <a href="#chunk">chunk</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ui-states">
   <h3>Empty, loading and error states</h3>
   <p>The three screens users see when there is no data yet, while waiting, or when a request fails.</p>
-  <p>The three screens users see when there is no data yet, while waiting, or when a request fails.</p>
   <p class="card-meta">Related: <a href="#ai-slop">ai slop</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="environment-variable">
   <h3>Environment variable</h3>
   <p>A key-value setting supplied by the host or .env at runtime so secrets stay out of source code.</p>
-  <p>A key-value setting supplied by the host or .env at runtime so secrets stay out of source code.</p>
   <p class="card-meta">Related: <a href="#dotenv">dotenv</a>, <a href="#key-rotation">key rotation</a></p>
-  <p><a class="badge badge-blue" href="../topics/deployment/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/deployment/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ephemeral-disk">
   <h3>Ephemeral disk</h3>
   <p>Temporary storage on free hosts that wipes on sleep or redeploy, so SQLite data resets.</p>
-  <p>Temporary storage on free hosts that wipes on sleep or redeploy, so SQLite data resets.</p>
   <p class="card-meta">Related: <a href="#deployment">deployment</a>, <a href="#cold-start">cold start</a></p>
-  <p><a class="badge badge-blue" href="../topics/deployment/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/deployment/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="eval">
   <h3>Eval</h3>
   <p>An automated quality check for LLM answers that verifies meaning or required facts rather than exact strings.</p>
-  <p>An automated quality check for LLM answers that verifies meaning or required facts rather than exact strings.</p>
   <p class="card-meta">Related: <a href="#promptfoo">promptfoo</a>, <a href="#icontains">icontains</a></p>
-  <p><a class="badge badge-blue" href="../topics/evals/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/evals/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="backoff">
   <h3>Exponential backoff</h3>
   <p>Waiting progressively longer between retries (for example 1s, 2s, 4s) after a rate-limit error.</p>
   <p>Prevents hammering a busy API and pairs cleanly with a fallback model when handling HTTP 429.</p>
   <p class="card-meta">Related: <a href="#http-429">http 429</a>, <a href="#fallback-model">fallback model</a></p>
-  <p><a class="badge badge-blue" href="../topics/rate-limits-and-fallbacks/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rate-limits-and-fallbacks/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="fallback-model">
   <h3>Fallback model</h3>
   <p>A backup LLM provider (such as Gemini) automatically tried when the primary provider (Groq) fails.</p>
-  <p>A backup LLM provider (such as Gemini) automatically tried when the primary provider (Groq) fails.</p>
   <p class="card-meta">Related: <a href="#http-429">http 429</a>, <a href="#rate-limit">rate limit</a></p>
-  <p><a class="badge badge-blue" href="../topics/rate-limits-and-fallbacks/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rate-limits-and-fallbacks/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="fastapi">
   <h3>FastAPI</h3>
   <p>A modern Python web framework for building JSON APIs with automatic Pydantic validation and /docs.</p>
   <p>Used as the course backend framework, served locally with uvicorn and deployed on Render.</p>
   <p class="card-meta">Related: <a href="#pydantic">pydantic</a>, <a href="#rest-api">rest api</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="fixture">
   <h3>Fixture</h3>
   <p>A reusable pytest setup function that prepares a fresh test database or client before each test.</p>
-  <p>A reusable pytest setup function that prepares a fresh test database or client before each test.</p>
   <p class="card-meta">Related: <a href="#ci">ci</a>, <a href="#acceptance-criteria">acceptance criteria</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="focus-ring">
   <h3>Focus ring</h3>
   <p>A clear visible outline around the currently focused link, button or input during keyboard navigation.</p>
   <p>Never remove focus outlines without replacing them with a high-contrast :focus-visible style.</p>
   <p class="card-meta">Related: <a href="#wcag">wcag</a>, <a href="#semantic-html">semantic html</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="frontend">
   <h3>Frontend</h3>
   <p>The HTML, CSS and JavaScript running in the user&#x27;s web browser.</p>
   <p>Talks to the FastAPI backend via fetch() and renders responses safely using textContent and DOM nodes.</p>
   <p class="card-meta">Related: <a href="#backend">backend</a>, <a href="#semantic-html">semantic html</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="frontmatter">
   <h3>Frontmatter</h3>
   <p>YAML metadata between --- lines at the top of SKILL.md defining name and description.</p>
-  <p>YAML metadata between --- lines at the top of SKILL.md defining name and description.</p>
   <p class="card-meta">Related: <a href="#skill-md">skill md</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="functional-requirement">
   <h3>Functional requirement</h3>
   <p>Something visible the app must do, such as submitting a form or showing a status.</p>
-  <p>Something visible the app must do, such as submitting a form or showing a status.</p>
   <p class="card-meta">Related: <a href="#non-functional-requirement">non functional requirement</a>, <a href="#user-story">user story</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="git">
   <h3>Git</h3>
   <p>A local version control system that tracks file history through commits and branches.</p>
   <p>Acts as your safety net when working with AI coding agents and enables team collaboration via GitHub.</p>
   <p class="card-meta">Related: <a href="#github">github</a>, <a href="#commit">commit</a>, <a href="#branch">branch</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="git-restore">
   <h3>git restore</h3>
   <p>Discards uncommitted edits in your working folder and puts a file back to the last commit.</p>
-  <p>Discards uncommitted edits in your working folder and puts a file back to the last commit.</p>
   <p class="card-meta">Related: <a href="#git-revert">git revert</a>, <a href="#working-folder">working folder</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="git-revert">
   <h3>git revert</h3>
   <p>Creates a new commit that safely undoes an earlier bad commit without rewriting shared history.</p>
-  <p>Creates a new commit that safely undoes an earlier bad commit without rewriting shared history.</p>
   <p class="card-meta">Related: <a href="#git-restore">git restore</a>, <a href="#branch">branch</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="github">
   <h3>GitHub</h3>
   <p>A cloud platform for hosting Git repositories, reviewing pull requests and running GitHub Actions CI.</p>
   <p>Verified students receive free Copilot Pro through the GitHub Education Student Developer Pack.</p>
   <p class="card-meta">Related: <a href="#git">git</a>, <a href="#pull-request">pull request</a>, <a href="#github-actions">github actions</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="github-actions">
   <h3>GitHub Actions</h3>
   <p>GitHub&#x27;s built-in automation runner configured via YAML files in .github/workflows/.</p>
-  <p>GitHub&#x27;s built-in automation runner configured via YAML files in .github/workflows/.</p>
   <p class="card-meta">Related: <a href="#ci">ci</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="grounded-answer">
   <h3>Grounded answer</h3>
   <p>A model reply backed strictly by retrieved document chunks, with filenames cited.</p>
-  <p>A model reply backed strictly by retrieved document chunks, with filenames cited.</p>
   <p class="card-meta">Related: <a href="#rag">rag</a>, <a href="#hallucination">hallucination</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="hallucination">
   <h3>Hallucination</h3>
   <p>When an LLM invents plausible-sounding facts, fees or citations that are not true.</p>
-  <p>When an LLM invents plausible-sounding facts, fees or citations that are not true.</p>
   <p class="card-meta">Related: <a href="#rag">rag</a>, <a href="#grounded-answer">grounded answer</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="health-check">
   <h3>Health check</h3>
   <p>A lightweight GET /api/health endpoint the host pings to verify the app started cleanly.</p>
-  <p>A lightweight GET /api/health endpoint the host pings to verify the app started cleanly.</p>
   <p class="card-meta">Related: <a href="#deployment">deployment</a></p>
-  <p><a class="badge badge-blue" href="../topics/deployment/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/deployment/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="http-429">
   <h3>HTTP 429 Too Many Requests</h3>
   <p>The status code returned when your app exceeds a provider&#x27;s rate limit.</p>
-  <p>The status code returned when your app exceeds a provider&#x27;s rate limit.</p>
   <p class="card-meta">Related: <a href="#rate-limit">rate limit</a>, <a href="#fallback-model">fallback model</a></p>
-  <p><a class="badge badge-blue" href="../topics/rate-limits-and-fallbacks/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rate-limits-and-fallbacks/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="status-code">
   <h3>HTTP status code</h3>
   <p>A three-digit number telling the client how a request went, such as 200 OK, 201 Created, 401, 422 or 429.</p>
-  <p>A three-digit number telling the client how a request went, such as 200 OK, 201 Created, 401, 422 or 429.</p>
   <p class="card-meta">Related: <a href="#rest-api">rest api</a>, <a href="#http-429">http 429</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="human-in-the-loop">
   <h3>Human-in-the-loop (HITL)</h3>
   <p>Pausing an agent before a write or risky action so a human reviews and approves it first.</p>
-  <p>Pausing an agent before a write or risky action so a human reviews and approves it first.</p>
   <p class="card-meta">Related: <a href="#interrupt-on">interrupt on</a>, <a href="#least-privilege">least privilege</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="icontains">
   <h3>icontains</h3>
   <p>A promptfoo assertion checking that the model&#x27;s answer contains a required word or phrase, ignoring case.</p>
-  <p>A promptfoo assertion checking that the model&#x27;s answer contains a required word or phrase, ignoring case.</p>
   <p class="card-meta">Related: <a href="#promptfoo">promptfoo</a>, <a href="#eval">eval</a></p>
-  <p><a class="badge badge-blue" href="../topics/evals/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/evals/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="init-chat-model">
   <h3>init_chat_model</h3>
   <p>LangChain 1.x helper that swaps between providers like ollama:llama3.2:3b and groq:openai/gpt-oss-20b in one line.</p>
-  <p>LangChain 1.x helper that swaps between providers like ollama:llama3.2:3b and groq:openai/gpt-oss-20b in one line.</p>
   <p class="card-meta">Related: <a href="#langchain">langchain</a>, <a href="#local-vs-hosted">local vs hosted</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="input-validation">
   <h3>Input validation</h3>
   <p>Checking every request&#x27;s fields and types on the backend before saving or passing to tools.</p>
-  <p>Checking every request&#x27;s fields and types on the backend before saving or passing to tools.</p>
   <p class="card-meta">Related: <a href="#staff-token">staff token</a>, <a href="#pydantic">pydantic</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="interrupt-on">
   <h3>interrupt_on</h3>
   <p>Middleware setting telling the agent which tools (such as submit_certificate_request) must pause for approval.</p>
-  <p>Middleware setting telling the agent which tools (such as submit_certificate_request) must pause for approval.</p>
   <p class="card-meta">Related: <a href="#human-in-the-loop">human in the loop</a>, <a href="#create-agent">create agent</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="key-rotation">
   <h3>Key rotation</h3>
   <p>Revoking a leaked or old API key immediately, creating a new one and updating every environment.</p>
-  <p>Revoking a leaked or old API key immediately, creating a new one and updating every environment.</p>
   <p class="card-meta">Related: <a href="#dotenv">dotenv</a>, <a href="#environment-variable">environment variable</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="langchain">
   <h3>LangChain</h3>
   <p>A Python library providing a consistent interface (such as init_chat_model) across LLM providers.</p>
-  <p>A Python library providing a consistent interface (such as init_chat_model) across LLM providers.</p>
   <p class="card-meta">Related: <a href="#init-chat-model">init chat model</a>, <a href="#langgraph">langgraph</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="langgraph">
   <h3>LangGraph</h3>
   <p>The graph runtime underneath create_agent managing state, model/tool nodes, edges and pause points.</p>
-  <p>The graph runtime underneath create_agent managing state, model/tool nodes, edges and pause points.</p>
   <p class="card-meta">Related: <a href="#checkpointer">checkpointer</a>, <a href="#thread-id">thread id</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="llm">
   <h3>Large Language Model (LLM)</h3>
   <p>A neural network trained on text that predicts tokens to answer questions, write code or call tools.</p>
   <p>In this course you call LLMs via Groq, Ollama and Gemini using LangChain&#x27;s shared ChatModel interface.</p>
   <p class="card-meta">Related: <a href="#token">token</a>, <a href="#temperature">temperature</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="least-privilege">
   <h3>Least privilege</h3>
   <p>Giving an agent only the minimum tools and inputs it needs (for example, no delete tool).</p>
-  <p>Giving an agent only the minimum tools and inputs it needs (for example, no delete tool).</p>
   <p class="card-meta">Related: <a href="#defence-in-depth">defence in depth</a>, <a href="#human-in-the-loop">human in the loop</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="llm-as-judge">
   <h3>LLM-as-judge</h3>
   <p>Using a grading LLM in an eval suite to score whether an app reply is accurate, polite and grounded.</p>
   <p>Complements fast deterministic checks like icontains when valid answers can be phrased in multiple ways.</p>
   <p class="card-meta">Related: <a href="#eval">eval</a>, <a href="#promptfoo">promptfoo</a></p>
-  <p><a class="badge badge-blue" href="../topics/evals/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/evals/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="local-vs-hosted">
   <h3>Local vs hosted model</h3>
   <p>Local models run on your laptop via Ollama (private, offline); hosted models run on remote servers like Groq (faster, larger).</p>
-  <p>Local models run on your laptop via Ollama (private, offline); hosted models run on remote servers like Groq (faster, larger).</p>
   <p class="card-meta">Related: <a href="#parameters">parameters</a>, <a href="#token">token</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="mcp">
   <h3>MCP (Model Context Protocol)</h3>
   <p>An open standard (like USB-C for AI tools) letting any MCP-aware agent talk to a reusable tool server.</p>
-  <p>An open standard (like USB-C for AI tools) letting any MCP-aware agent talk to a reusable tool server.</p>
   <p class="card-meta">Related: <a href="#stdio">stdio</a>, <a href="#mcp-inspector">mcp inspector</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="mcp-inspector">
   <h3>MCP Inspector</h3>
   <p>A visual browser tool for calling and debugging MCP server tools directly without an LLM.</p>
-  <p>A visual browser tool for calling and debugging MCP server tools directly without an LLM.</p>
   <p class="card-meta">Related: <a href="#mcp">mcp</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="merge-conflict">
   <h3>Merge conflict</h3>
   <p>What happens when two branches edit the same lines of a file and Git asks a human to pick.</p>
-  <p>What happens when two branches edit the same lines of a file and Git asks a human to pick.</p>
   <p class="card-meta">Related: <a href="#branch">branch</a>, <a href="#pull-request">pull request</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="message-roles">
   <h3>Message roles (system, user, assistant)</h3>
   <p>The three labelled turns in an LLM chat request separating rules, user input and prior replies.</p>
-  <p>The three labelled turns in an LLM chat request separating rules, user input and prior replies.</p>
   <p class="card-meta">Related: <a href="#system-prompt">system prompt</a>, <a href="#temperature">temperature</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="monolith">
   <h3>Monolith</h3>
   <p>A single web app combining frontend static files, backend routes and database access in one codebase.</p>
-  <p>A single web app combining frontend static files, backend routes and database access in one codebase.</p>
   <p class="card-meta">Related: <a href="#rest-api">rest api</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="nl-navigation">
   <h3>Natural-language navigation</h3>
   <p>Letting a user ask in plain English to open a page, backed by an allow-listed navigate_to tool.</p>
-  <p>Letting a user ask in plain English to open a page, backed by an allow-listed navigate_to tool.</p>
   <p class="card-meta">Related: <a href="#conversational-form">conversational form</a>, <a href="#least-privilege">least privilege</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="non-functional-requirement">
   <h3>Non-functional requirement</h3>
   <p>A quality rule describing how fast, safe, accessible or reliable the app must be.</p>
-  <p>A quality rule describing how fast, safe, accessible or reliable the app must be.</p>
   <p class="card-meta">Related: <a href="#functional-requirement">functional requirement</a>, <a href="#acceptance-criteria">acceptance criteria</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="ollama">
   <h3>Ollama</h3>
   <p>A desktop tool that runs open-weight LLMs locally on your laptop with zero internet or rate limits.</p>
   <p>Course local models: llama3.2:3b, qwen3.5:4b and gemma4:e2b.</p>
   <p class="card-meta">Related: <a href="#local-vs-hosted">local vs hosted</a>, <a href="#llm">llm</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="out-of-scope">
   <h3>Out of scope</h3>
   <p>An explicit list of features you will not build so agents and teammates do not add unrequested work.</p>
-  <p>An explicit list of features you will not build so agents and teammates do not add unrequested work.</p>
   <p class="card-meta">Related: <a href="#user-story">user story</a>, <a href="#context-engineering">context engineering</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="owasp-llm">
   <h3>OWASP Top 10 for LLM Apps</h3>
   <p>An industry security checklist covering top AI risks such as prompt injection, sensitive data disclosure and insecure output handling.</p>
   <p>Guides the Lab 6 security audit alongside BUGS.md peer testing.</p>
   <p class="card-meta">Related: <a href="#prompt-injection">prompt injection</a>, <a href="#xss">xss</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="parameters">
   <h3>Parameters</h3>
   <p>The billions of learned weights inside a model (for example 3B fits on an 8 GB laptop).</p>
-  <p>The billions of learned weights inside a model (for example 3B fits on an 8 GB laptop).</p>
   <p class="card-meta">Related: <a href="#local-vs-hosted">local vs hosted</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="peer-user-test">
   <h3>Peer user test</h3>
   <p>Having another team test your deployed live URL on real tasks and logging issues in BUGS.md.</p>
-  <p>Having another team test your deployed live URL on real tasks and logging issues in BUGS.md.</p>
   <p class="card-meta">Related: <a href="#bug-card">bug card</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="pinned-version">
   <h3>Pinned version</h3>
   <p>Locking a library to an exact version such as langchain==1.7.0 so updates do not break working code.</p>
-  <p>Locking a library to an exact version such as langchain==1.7.0 so updates do not break working code.</p>
   <p class="card-meta">Related: <a href="#requirements-txt">requirements txt</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="prompt-injection">
   <h3>Prompt injection</h3>
   <p>Malicious instructions hidden inside user text or retrieved documents trying to hijack the agent.</p>
-  <p>Malicious instructions hidden inside user text or retrieved documents trying to hijack the agent.</p>
   <p class="card-meta">Related: <a href="#defence-in-depth">defence in depth</a>, <a href="#least-privilege">least privilege</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="promptfoo">
   <h3>promptfoo</h3>
   <p>An open-source CLI tool that runs YAML-defined eval suites locally and in GitHub Actions CI.</p>
-  <p>An open-source CLI tool that runs YAML-defined eval suites locally and in GitHub Actions CI.</p>
   <p class="card-meta">Related: <a href="#eval">eval</a>, <a href="#icontains">icontains</a></p>
-  <p><a class="badge badge-blue" href="../topics/evals/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/evals/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="published-skill-pack">
   <h3>Published skill pack</h3>
   <p>A reusable set of skills shared by experts, such as Google&#x27;s Modern Web Guidance.</p>
-  <p>A reusable set of skills shared by experts, such as Google&#x27;s Modern Web Guidance.</p>
   <p class="card-meta">Related: <a href="#agent-skill">agent skill</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="pull-request">
   <h3>Pull request (PR)</h3>
   <p>A request on GitHub asking teammates to review your branch before merging it into main.</p>
-  <p>A request on GitHub asking teammates to review your branch before merging it into main.</p>
   <p class="card-meta">Related: <a href="#branch">branch</a>, <a href="#code-review">code review</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="pydantic">
   <h3>Pydantic</h3>
   <p>A Python library that validates data shapes and catches missing or invalid fields automatically.</p>
-  <p>A Python library that validates data shapes and catches missing or invalid fields automatically.</p>
   <p class="card-meta">Related: <a href="#structured-output">structured output</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="pytest">
   <h3>pytest</h3>
   <p>A Python testing framework used to run fast automated checks on your backend routes and logic.</p>
   <p>Run pytest -q locally and inside GitHub Actions CI on every pull request.</p>
   <p class="card-meta">Related: <a href="#test-client">test client</a>, <a href="#ci">ci</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="rag">
   <h3>RAG (Retrieval-Augmented Generation)</h3>
   <p>Searching your own documents for relevant chunks and passing them to the LLM so it answers with sources.</p>
-  <p>Searching your own documents for relevant chunks and passing them to the LLM so it answers with sources.</p>
   <p class="card-meta">Related: <a href="#embedding">embedding</a>, <a href="#chunk">chunk</a>, <a href="#vector-store">vector store</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="rate-limit">
   <h3>Rate limit</h3>
   <p>A provider cap on requests or tokens per minute/day (RPM, RPD, TPM, TPD).</p>
-  <p>A provider cap on requests or tokens per minute/day (RPM, RPD, TPM, TPD).</p>
   <p class="card-meta">Related: <a href="#http-429">http 429</a>, <a href="#fallback-model">fallback model</a></p>
-  <p><a class="badge badge-blue" href="../topics/rate-limits-and-fallbacks/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rate-limits-and-fallbacks/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="regression-test">
   <h3>Regression test</h3>
   <p>An automated test written to reproduce a bug so that once fixed, the same bug can never silently return.</p>
   <p>Write the failing test first, verify it fails, then fix the code until it passes.</p>
   <p class="card-meta">Related: <a href="#pytest">pytest</a>, <a href="#ci">ci</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="requirements-txt">
   <h3>requirements.txt</h3>
   <p>The list of Python packages and exact versions needed to run the app on any machine.</p>
-  <p>The list of Python packages and exact versions needed to run the app on any machine.</p>
   <p class="card-meta">Related: <a href="#venv">venv</a>, <a href="#pinned-version">pinned version</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="rest-api">
   <h3>REST API</h3>
   <p>A standard way for a browser to talk to a backend using HTTP verbs (GET, POST, PATCH) and JSON.</p>
-  <p>A standard way for a browser to talk to a backend using HTTP verbs (GET, POST, PATCH) and JSON.</p>
   <p class="card-meta">Related: <a href="#monolith">monolith</a>, <a href="#status-code">status code</a></p>
-  <p><a class="badge badge-blue" href="../topics/how-web-apps-work/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/how-web-apps-work/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="semantic-html">
   <h3>Semantic HTML</h3>
   <p>Using meaningful HTML tags (&lt;main&gt;, &lt;nav&gt;, &lt;button&gt;, &lt;label&gt;) instead of generic &lt;div&gt; elements.</p>
   <p>Gives keyboard navigation, screen readers and form submission for free.</p>
   <p class="card-meta">Related: <a href="#wcag">wcag</a>, <a href="#focus-ring">focus ring</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="skill-md">
   <h3>SKILL.md</h3>
   <p>The instruction file inside an agent skill, containing YAML frontmatter and detailed guidelines.</p>
-  <p>The instruction file inside an agent skill, containing YAML frontmatter and detailed guidelines.</p>
   <p class="card-meta">Related: <a href="#agent-skill">agent skill</a>, <a href="#frontmatter">frontmatter</a></p>
-  <p><a class="badge badge-blue" href="../topics/context-and-skills/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/context-and-skills/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="citation">
   <h3>Source citation</h3>
   <p>Showing the exact document filename that supported a RAG answer.</p>
   <p>Visible citations let students verify answers directly and catch retrieval mistakes early.</p>
   <p class="card-meta">Related: <a href="#rag">rag</a>, <a href="#grounded-answer">grounded answer</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="spacing-scale">
   <h3>Spacing scale</h3>
   <p>A small fixed set of spacing steps (4, 8, 16, 24, 32, 48, 64 px) that keeps layouts balanced.</p>
-  <p>A small fixed set of spacing steps (4, 8, 16, 24, 32, 48, 64 px) that keeps layouts balanced.</p>
   <p class="card-meta">Related: <a href="#design-token">design token</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="specification">
   <h3>Specification (SPEC.md)</h3>
   <p>A clear written document defining users, goals, non-goals and testable acceptance criteria before coding.</p>
   <p>Keeps both teammates and AI coding agents aligned on what &#x27;done&#x27; means.</p>
   <p class="card-meta">Related: <a href="#acceptance-criteria">acceptance criteria</a>, <a href="#out-of-scope">out of scope</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="stt">
   <h3>Speech-to-text (STT)</h3>
   <p>Converting recorded audio into text, using Groq&#x27;s whisper-large-v3-turbo in this course.</p>
-  <p>Converting recorded audio into text, using Groq&#x27;s whisper-large-v3-turbo in this course.</p>
   <p class="card-meta">Related: <a href="#tts">tts</a>, <a href="#whisper">whisper</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="staff-token">
   <h3>Staff token (X-Api-Token)</h3>
   <p>A secret HTTP header checked on staff-only routes like PATCH /api/requests/{id}, returning 401 if missing.</p>
-  <p>A secret HTTP header checked on staff-only routes like PATCH /api/requests/{id}, returning 401 if missing.</p>
   <p class="card-meta">Related: <a href="#input-validation">input validation</a></p>
-  <p><a class="badge badge-blue" href="../topics/security/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/security/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="stakeholder">
   <h3>Stakeholder</h3>
   <p>Any person affected by the software, such as students, office clerks and HODs.</p>
-  <p>Any person affected by the software, such as students, office clerks and HODs.</p>
   <p class="card-meta">Related: <a href="#functional-requirement">functional requirement</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="stdio">
   <h3>stdio transport</h3>
   <p>Running an MCP server as a local subprocess that talks over standard input and output.</p>
-  <p>Running an MCP server as a local subprocess that talks over standard input and output.</p>
   <p class="card-meta">Related: <a href="#mcp">mcp</a></p>
-  <p><a class="badge badge-blue" href="../topics/mcp-and-safety/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/mcp-and-safety/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="streaming">
   <h3>Streaming</h3>
   <p>Sending LLM tokens to the browser incrementally as they are generated rather than waiting for the full reply.</p>
   <p>Reduces perceived wait time and makes chat interfaces feel responsive.</p>
   <p class="card-meta">Related: <a href="#llm">llm</a>, <a href="#ui-states">ui states</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="structured-output">
   <h3>Structured output</h3>
   <p>Forcing an LLM to return validated JSON matching a schema such as a Pydantic model.</p>
-  <p>Forcing an LLM to return validated JSON matching a schema such as a Pydantic model.</p>
   <p class="card-meta">Related: <a href="#pydantic">pydantic</a>, <a href="#langchain">langchain</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="system-prompt">
   <h3>System prompt</h3>
   <p>Instructions set by your code defining the model&#x27;s Role, Scope, Rules, Style and Safety.</p>
-  <p>Instructions set by your code defining the model&#x27;s Role, Scope, Rules, Style and Safety.</p>
   <p class="card-meta">Related: <a href="#message-roles">message roles</a>, <a href="#prompt-injection">prompt injection</a></p>
-  <p><a class="badge badge-blue" href="../topics/system-prompts/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/system-prompts/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="temperature">
   <h3>Temperature</h3>
   <p>A setting controlling randomness: low (0.0 to 0.2) gives consistent facts; higher values give more varied wording.</p>
-  <p>A setting controlling randomness: low (0.0 to 0.2) gives consistent facts; higher values give more varied wording.</p>
   <p class="card-meta">Related: <a href="#message-roles">message roles</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="test-client">
   <h3>TestClient</h3>
   <p>FastAPI&#x27;s built-in helper that lets pytest call your HTTP routes in memory without starting a live server.</p>
   <p>Makes endpoint tests fast, repeatable and easy to run in GitHub Actions.</p>
   <p class="card-meta">Related: <a href="#pytest">pytest</a>, <a href="#fastapi">fastapi</a></p>
-  <p><a class="badge badge-blue" href="../topics/testing-and-ci/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/testing-and-ci/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="tts">
   <h3>Text-to-speech (TTS)</h3>
   <p>Reading an assistant&#x27;s reply aloud using the browser&#x27;s built-in speechSynthesis API.</p>
-  <p>Reading an assistant&#x27;s reply aloud using the browser&#x27;s built-in speechSynthesis API.</p>
   <p class="card-meta">Related: <a href="#stt">stt</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="think-aloud">
   <h3>Think-aloud test</h3>
   <p>A usability test where a user narrates what they expect while completing real tasks without hints.</p>
-  <p>A usability test where a user narrates what they expect while completing real tasks without hints.</p>
   <p class="card-meta">Related: <a href="#throwaway-prototype">throwaway prototype</a>, <a href="#user-story">user story</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="thread-id">
   <h3>thread_id</h3>
   <p>An identifier linking a user&#x27;s conversation turns and paused approval state in the checkpointer.</p>
-  <p>An identifier linking a user&#x27;s conversation turns and paused approval state in the checkpointer.</p>
   <p class="card-meta">Related: <a href="#checkpointer">checkpointer</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="throwaway-prototype">
   <h3>Throwaway prototype</h3>
   <p>A fast, rough mockup built only to test an idea with users and then discarded.</p>
-  <p>A fast, rough mockup built only to test an idea with users and then discarded.</p>
   <p class="card-meta">Related: <a href="#vibe-coding">vibe coding</a>, <a href="#think-aloud">think aloud</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="token">
   <h3>Token</h3>
   <p>A chunk of text a model reads or writes, roughly three-quarters of an English word.</p>
-  <p>A chunk of text a model reads or writes, roughly three-quarters of an English word.</p>
   <p class="card-meta">Related: <a href="#context-window">context window</a>, <a href="#rate-limit">rate limit</a></p>
-  <p><a class="badge badge-blue" href="../topics/llms-from-code/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/llms-from-code/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="tool">
   <h3>Tool</h3>
   <p>A Python function described to an LLM by name, docstring and typed arguments so the model can ask to run it.</p>
-  <p>A Python function described to an LLM by name, docstring and typed arguments so the model can ask to run it.</p>
   <p class="card-meta">Related: <a href="#tool-calling">tool calling</a>, <a href="#agent">agent</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="tool-calling">
   <h3>Tool calling</h3>
   <p>When a model replies with structured JSON requesting a function call instead of plain text; your code runs it.</p>
-  <p>When a model replies with structured JSON requesting a function call instead of plain text; your code runs it.</p>
   <p class="card-meta">Related: <a href="#tool">tool</a>, <a href="#agent">agent</a></p>
-  <p><a class="badge badge-blue" href="../topics/agents-and-tools/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/agents-and-tools/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="user-story">
   <h3>User story</h3>
   <p>A short requirement written from a user&#x27;s point of view: As a [role], I want [goal], so that [benefit].</p>
-  <p>A short requirement written from a user&#x27;s point of view: As a [role], I want [goal], so that [benefit].</p>
   <p class="card-meta">Related: <a href="#acceptance-criteria">acceptance criteria</a>, <a href="#out-of-scope">out of scope</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="vector-store">
   <h3>Vector store</h3>
   <p>A database that stores embeddings and finds the closest matching chunks by meaning.</p>
-  <p>A database that stores embeddings and finds the closest matching chunks by meaning.</p>
   <p class="card-meta">Related: <a href="#chromadb">chromadb</a>, <a href="#embedding">embedding</a></p>
-  <p><a class="badge badge-blue" href="../topics/rag/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/rag/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="vibe-coding">
   <h3>Vibe coding</h3>
   <p>Prompting AI for whole screens without reading the code. Useful for throwaway prototypes, unsafe for production.</p>
-  <p>Prompting AI for whole screens without reading the code. Useful for throwaway prototypes, unsafe for production.</p>
   <p class="card-meta">Related: <a href="#throwaway-prototype">throwaway prototype</a>, <a href="#ai-first">ai first</a></p>
-  <p><a class="badge badge-blue" href="../topics/requirements-and-specs/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/requirements-and-specs/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="venv">
   <h3>Virtual environment (.venv)</h3>
   <p>An isolated Python folder per project so packages do not clash across projects.</p>
-  <p>An isolated Python folder per project so packages do not clash across projects.</p>
   <p class="card-meta">Related: <a href="#requirements-txt">requirements txt</a>, <a href="#pinned-version">pinned version</a></p>
-  <p><a class="badge badge-blue" href="../topics/secrets/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/secrets/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="wcag">
   <h3>WCAG 2.2 AA</h3>
   <p>The international Web Content Accessibility Guidelines standard for contrast, keyboard access and readable structure.</p>
   <p>Key course targets: 4.5:1 text contrast, visible focus rings, semantic landmarks and labelled form controls.</p>
   <p class="card-meta">Related: <a href="#contrast-ratio">contrast ratio</a>, <a href="#focus-ring">focus ring</a></p>
-  <p><a class="badge badge-blue" href="../topics/ui-quality/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ui-quality/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="whisper">
   <h3>Whisper</h3>
   <p>Open speech recognition model hosted on Groq as whisper-large-v3-turbo for fast voice input.</p>
-  <p>Open speech recognition model hosted on Groq as whisper-large-v3-turbo for fast voice input.</p>
   <p class="card-meta">Related: <a href="#stt">stt</a></p>
-  <p><a class="badge badge-blue" href="../topics/ai-ux/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/ai-ux/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article><article class="glossary-item" id="working-folder">
   <h3>Working folder</h3>
   <p>The directory on your laptop where you edit files before staging them in Git.</p>
-  <p>The directory on your laptop where you edit files before staging them in Git.</p>
   <p class="card-meta">Related: <a href="#branch">branch</a>, <a href="#clone">clone</a></p>
-  <p><a class="badge badge-blue" href="../topics/git-and-github/">See topic</a></p>
+  <p><a class="btn btn-sm" href="../topics/git-and-github/"><span>See topic</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></a></p>
 </article>
   </div>
 </section>
       <!-- layout:prevnext:start -->
 <nav class="prev-next" aria-label="Previous and next pages">
-  <a class="prev-next-link" href="../playground/"><span class="prev-next-dir">Previous</span><span class="prev-next-title">Playground</span></a>
-  <a class="prev-next-link is-next" href="../resources/"><span class="prev-next-dir">Next</span><span class="prev-next-title">Resources</span></a>
+  <a class="prev-next-link" href="../playground/"><span class="prev-next-dir"><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-left"></use></svg>Previous</span><span class="prev-next-title">Playground</span></a>
+  <a class="prev-next-link is-next" href="../resources/"><span class="prev-next-dir">Next<svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-right"></use></svg></span><span class="prev-next-title">Resources</span></a>
 </nav>
 <!-- layout:prevnext:end -->
     </main>
   </div>
 
-  <div class="floating-controls">
-    <button type="button" class="btn btn-sm" data-back-to-top aria-label="Back to top">
-      <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-up"></use></svg>
-      <span>Top</span>
-    </button>
-  </div>
 
   <!-- layout:footer:start -->
 <footer class="site-footer">
   <div class="footer-inner">
-    <div class="footer-brand">
-      <span class="brand-logo-wrap">
-        <img class="footer-logo" src="../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="190" height="36" loading="lazy">
-      </span>
-      <div>
-        <strong>From Prompt to Production: Becoming an AI-Native Engineer</strong>
-        <div class="stat-source">Static companion site. No cookies, no trackers, no third-party requests.</div>
-      </div>
+    <a class="footer-logo-link" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
+      <img class="footer-logo" src="../assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem (opens the college website)" width="190" height="36" loading="lazy">
+    </a>
+    <div class="footer-text">
+      <p class="footer-title">From Prompt to Production: Becoming an AI-Native Engineer</p>
+      <p class="footer-credits">Built by Walter Vetrivel S, AP/CSE, Knowledge Institute of Technology, for the Value-Added Course, "From Prompt to Production: Becoming an AI-Native Engineer" using Claude (Anthropic).</p>
+      <p class="footer-note">Static companion site. No cookies, no trackers, no third-party requests.</p>
     </div>
     <div class="footer-links">
       <a class="btn btn-sm" href="https://github.com/WalterVetrivel/" target="_blank" rel="noopener noreferrer">
@@ -917,14 +820,6 @@
       <a class="btn btn-sm" href="https://www.linkedin.com/in/walter-vetrivel-selvakumar/" target="_blank" rel="noopener noreferrer">
         <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-linkedin"></use></svg>
         <span>LinkedIn</span>
-      </a>
-      <a class="btn btn-sm" href="https://kiot.ac.in/" target="_blank" rel="noopener noreferrer">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-globe"></use></svg>
-        <span>kiot.ac.in</span>
-      </a>
-      <a class="btn btn-sm" href="#top">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons/sprite.svg#i-arrow-up"></use></svg>
-        <span>Top</span>
       </a>
     </div>
   </div>

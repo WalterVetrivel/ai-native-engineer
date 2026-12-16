@@ -23,13 +23,15 @@
 
 .diagram-title {
   font-family: var(--font-heading);
-  font-weight: 900;
+  font-weight: 700;
   font-size: var(--text-base);
 }
 
+/* The diagrams are wide flow charts (about 700 x 180), so give the drawing the
+   full width and put the selected step's detail directly under it. */
 .diagram-split {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-3);
   align-items: start;
 }
@@ -66,7 +68,7 @@
 .diagram-node text {
   fill: var(--ink);
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 13px;
   pointer-events: none;
 }
@@ -102,7 +104,7 @@
 
 .diagram-detail-title {
   font-family: var(--font-heading);
-  font-weight: 900;
+  font-weight: 700;
   font-size: var(--text-base);
   margin: 0 0 var(--s-2);
 }
@@ -163,7 +165,7 @@
   display: flex;
   justify-content: space-between;
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 700;
   font-size: var(--text-sm);
   margin-bottom: var(--s-1);
 }
@@ -200,7 +202,7 @@
   border: var(--border-w) solid var(--border-color);
   padding: var(--s-4);
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 700;
   font-size: var(--text-lg);
 }
 
@@ -217,4 +219,22 @@
 
 .sim-log-line {
   margin-bottom: 4px;
+}
+
+/* Keep diagram labels legible on phones: scroll the drawing sideways instead of shrinking it */
+@media (max-width: 640px) {
+  .diagram-stage svg {
+    min-width: 560px;
+  }
+}
+
+/* Grid children may shrink below their content; long code wraps instead of widening the page */
+.playground-grid > * {
+  min-width: 0;
+}
+
+.playground-controls pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
 }

@@ -4,12 +4,15 @@
       <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-sidebar"></use></svg>
     </button>
     <a class="brand-link" href="{{ROOT}}">
-      <span class="brand-logo-wrap">
-        <img class="brand-logo" src="{{ROOT}}assets/img/kiot-logo.png" alt="Knowledge Institute of Technology, Salem" width="160" height="30">
-      </span>
-      <span>AI-Native Engineer</span>
+      <span class="brand-mark" aria-hidden="true">&gt;_</span>
+      <span class="brand-name">AI-Native Engineer</span>
     </a>
   </div>
+  <nav class="header-pages" aria-label="Main pages">
+    <ul>
+{{TOP_LINKS}}
+    </ul>
+  </nav>
   <div class="header-actions">
     <form class="header-search-form" role="search" action="{{ROOT}}search/" method="get">
       <label class="sr-only" for="top-search-q">Search site</label>
@@ -17,7 +20,7 @@
       <button type="submit" class="search-trigger" data-open-search aria-label="Search site (Press / or Ctrl+K)">
         <svg class="icon" aria-hidden="true"><use href="{{ROOT}}assets/icons/sprite.svg#i-search"></use></svg>
         <span class="search-label-text">Search</span>
-        <span class="search-kbd" aria-hidden="true">/</span>
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </button>
     </form>
     <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">

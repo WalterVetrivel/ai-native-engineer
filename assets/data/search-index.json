@@ -72,7 +72,7 @@
       "page": "Glossary &middot; AI-Native Engineer",
       "url": "glossary/#terms",
       "keywords": "glossary definitions terms vocabulary",
-      "text": ".env A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub. A local file holding secret API keys and tokens. Always listed in .gitignore so it never r"
+      "text": ".env A local file holding secret API keys and tokens. Always listed in .gitignore so it never reaches GitHub. Related: dotenv example , environment variable See topic .env.example A committed template"
     },
     {
       "id": 8,
@@ -90,7 +90,7 @@
       "page": "Home &middot; AI-Native Engineer",
       "url": "#outcomes",
       "keywords": "course outcomes syllabus objectives CO1 CO2 CO3 CO4 CO5",
-      "text": "Every topic page, lab manual and capstone requirement maps directly to these five course outcomes. CO1 Collaborate through Git and GitHub and manage AI-assisted code changes safely. ai native engineer"
+      "text": "Every topic page, lab manual and capstone requirement maps directly to these five course outcomes. CO1 Collaborate through Git and GitHub and manage AI-assisted code changes safely. The AI-native engi"
     },
     {
       "id": 10,

@@ -7,6 +7,9 @@
     } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
       root.setAttribute("data-theme", "dark");
     }
+    if (localStorage.getItem("ane_sidebar") === "collapsed") {
+      root.setAttribute("data-sidebar", "collapsed");
+    }
     var savedMotion = localStorage.getItem("ane_reduce_motion");
     if (savedMotion === "true") {
       root.setAttribute("data-reduce-motion", "true");

@@ -1,69 +1,53 @@
 /* ==========================================================================
-   Design Tokens: AI-Native Engineer (Brutalist Slide-Deck Style)
+   Design Tokens: AI-Native Engineer (Brutalist style, matched to the AI/ML study guide)
    Sampled from course slide decks. WCAG 2.2 AA verified (>= 4.5:1 text).
    ========================================================================== */
 
 @font-face {
-  font-family: "Archivo";
-  src: url("../fonts/archivo-latin-700.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Archivo";
-  src: url("../fonts/archivo-latin-800.woff2") format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Archivo";
-  src: url("../fonts/archivo-latin-900.woff2") format("woff2");
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "DM Sans";
-  src: url("../fonts/dm-sans-latin-400.woff2") format("woff2");
+  font-family: "Prompt";
+  src: url("../fonts/prompt-latin-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "DM Sans";
-  src: url("../fonts/dm-sans-latin-500.woff2") format("woff2");
+  font-family: "Prompt";
+  src: url("../fonts/prompt-latin-500.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "DM Sans";
-  src: url("../fonts/dm-sans-latin-700.woff2") format("woff2");
+  font-family: "Prompt";
+  src: url("../fonts/prompt-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Prompt";
+  src: url("../fonts/prompt-latin-700.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
-
 @font-face {
-  font-family: "Fira Code";
-  src: url("../fonts/fira-code-latin-400.woff2") format("woff2");
+  font-family: "Erica One";
+  src: url("../fonts/erica-one-latin-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Code";
-  src: url("../fonts/fira-code-latin-500.woff2") format("woff2");
-  font-weight: 500;
+  font-family: "Source Code Pro";
+  src: url("../fonts/source-code-pro-latin-400.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Code";
-  src: url("../fonts/fira-code-latin-600.woff2") format("woff2");
+  font-family: "Source Code Pro";
+  src: url("../fonts/source-code-pro-latin-600.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -101,9 +85,12 @@
   --focus-bg: #fcd23f;
 
   /* Typography */
-  --font-heading: "Archivo", system-ui, -apple-system, sans-serif;
-  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Erica One for big headings (h1, h2, brand), Prompt for body and UI,
+     Source Code Pro for code. All self-hosted (OFL, see fonts/OFL.txt). */
+  --font-display: "Erica One", "Arial Black", Impact, system-ui, sans-serif;
+  --font-heading: "Prompt", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Prompt", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* Type scale */
   --text-xs: 0.8125rem;   /* 13px */
@@ -127,10 +114,11 @@
   --border-w: 3px;
   --border-thin: 2px;
   --radius: 0px;
-  --shadow-sm: 3px 3px 0 var(--shadow-color);
-  --shadow-md: 5px 5px 0 var(--shadow-color);
-  --shadow-lg: 7px 7px 0 var(--shadow-color);
-  --shadow-press: 1px 1px 0 var(--shadow-color);
+  --shadow-sm: 4px 4px 0 var(--shadow-color);
+  --shadow-md: 6px 6px 0 var(--shadow-color);
+  --shadow-lg: 8px 8px 0 var(--shadow-color);
+  --shadow-press: 0 0 0 var(--shadow-color);
+  --control-h: 40px;
 
   /* Layout metrics */
   --header-h: 64px;

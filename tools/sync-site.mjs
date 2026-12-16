@@ -58,6 +58,21 @@ function escapeHtml(str) {
   return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
+const TOP_LINKS = [
+  { path: "setup/", title: "Setup" },
+  { path: "labs/", title: "Labs" },
+  { path: "capstone/", title: "Capstone" },
+  { path: "playground/", title: "Playground" },
+  { path: "glossary/", title: "Glossary" },
+  { path: "resources/", title: "Resources" }
+];
+
+function ensureFavicon(html, rootPrefix) {
+  if (/<link\s+rel="icon"/i.test(html)) return html;
+  const tag = `<link rel="icon" href="${rootPrefix}favicon.svg" type="image/svg+xml">\n  `;
+  return html.replace(/<link rel="stylesheet"/i, tag + '<link rel="stylesheet"');
+}
+
 function main() {
   const nav = JSON.parse(readUtf8("partials/nav.json"));
   const headerTpl = readUtf8("partials/header.html");
@@ -106,7 +121,13 @@ function main() {
       return `    <div class="sidebar-group">\n      <div class="sidebar-heading">${escapeHtml(sec.title)}</div>\n      <ul class="sidebar-list">\n${items}\n      </ul>\n    </div>`;
     }).join("\n");
 
-    const header = headerTpl.replaceAll("{{ROOT}}", rootPrefix);
+    // Top bar page links (desktop only; the sidebar lists every page)
+    const topLinksHtml = TOP_LINKS.map((p) => {
+      const curAttr = p.path === pagePath ? ' aria-current="page"' : "";
+      return `      <li><a href="${rootPrefix}${p.path}"${curAttr}>${escapeHtml(p.title)}</a></li>`;
+    }).join("\n");
+
+    const header = headerTpl.replace("{{TOP_LINKS}}", topLinksHtml).replaceAll("{{ROOT}}", rootPrefix);
     const sidebar = sidebarTpl.replace("{{NAV_GROUPS}}", groupsHtml).replaceAll("{{ROOT}}", rootPrefix);
     const footer = footerTpl.replaceAll("{{ROOT}}", rootPrefix);
 
@@ -117,15 +138,16 @@ function main() {
       const prev = navIdx > 0 ? orderedPages[navIdx - 1] : null;
       const next = navIdx < orderedPages.length - 1 ? orderedPages[navIdx + 1] : null;
       const prevEl = prev
-        ? `<a class="prev-next-link" href="${rootPrefix}${prev.path}"><span class="prev-next-dir">Previous</span><span class="prev-next-title">${escapeHtml(prev.title)}</span></a>`
+        ? `<a class="prev-next-link" href="${rootPrefix}${prev.path}"><span class="prev-next-dir"><svg class="icon icon-sm" aria-hidden="true"><use href="${rootPrefix}assets/icons/sprite.svg#i-arrow-left"></use></svg>Previous</span><span class="prev-next-title">${escapeHtml(prev.title)}</span></a>`
         : `<span></span>`;
       const nextEl = next
-        ? `<a class="prev-next-link is-next" href="${rootPrefix}${next.path}"><span class="prev-next-dir">Next</span><span class="prev-next-title">${escapeHtml(next.title)}</span></a>`
+        ? `<a class="prev-next-link is-next" href="${rootPrefix}${next.path}"><span class="prev-next-dir">Next<svg class="icon icon-sm" aria-hidden="true"><use href="${rootPrefix}assets/icons/sprite.svg#i-arrow-right"></use></svg></span><span class="prev-next-title">${escapeHtml(next.title)}</span></a>`
         : `<span></span>`;
       prevNextHtml = `<nav class="prev-next" aria-label="Previous and next pages">\n  ${prevEl}\n  ${nextEl}\n</nav>`;
     }
 
-    let updated = replaceBlock(orig, "header", header);
+    let updated = ensureFavicon(orig, rootPrefix);
+    updated = replaceBlock(updated, "header", header);
     updated = replaceBlock(updated, "sidebar", sidebar);
     updated = replaceBlock(updated, "prevnext", prevNextHtml);
     updated = replaceBlock(updated, "footer", footer);
