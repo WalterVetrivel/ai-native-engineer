@@ -50,7 +50,7 @@ The repository includes `.nojekyll` so GitHub Pages serves all static files dire
 - `404.html` - Custom 404 page with `/ai-native-engineer/` root links
 - `partials/` - Single source of truth for `nav.json`, `header.html`, `sidebar.html`, `footer.html`
 - `assets/css/` - Brutalist tokens, light/dark themes, base, layout, components, diagrams
-- `assets/fonts/` - Self-hosted Latin WOFF2 files (Prompt for body text, Erica One for big headings, Source Code Pro for code; SIL OFL)
+- `assets/fonts/` - Self-hosted Latin WOFF2 files (Prompt for body text, Black Ops One for big headings, Source Code Pro for code; SIL OFL)
 - `assets/icons/sprite.svg` - Single SVG icon sprite
 - `assets/img/` - KIOT logo (footer, links to kiot.ac.in) and GitHub Education walkthrough screenshots
 - `favicon.svg` - Site favicon (terminal prompt mark)
@@ -108,7 +108,7 @@ Search keywords on a section:
 ## 6. Design system and font licenses
 
 - **Style**: Neo-brutalist (`#f5f1e8` cream paper, `#101010` ink, 3px solid borders, square corners, hard offset shadows, yellow `#fcd23f`, pink `#fc5c8e`, blue `#5a9eff`, plus `#111111` dark theme). All text/background pairs meet WCAG 2.2 AA (>= 4.5:1).
-- **Fonts**: Prompt, Erica One and Source Code Pro are self-hosted in `assets/fonts/` under the SIL Open Font License (OFL 1.1).
+- **Fonts**: Prompt, Black Ops One and Source Code Pro are self-hosted in `assets/fonts/` under the SIL Open Font License (OFL 1.1).
 
 ## 7. Credits
 

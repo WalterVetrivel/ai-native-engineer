@@ -32,8 +32,8 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Erica One";
-  src: url("../fonts/erica-one-latin-400.woff2") format("woff2");
+  font-family: "Black Ops One";
+  src: url("../fonts/black-ops-one-latin-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -85,9 +85,9 @@
   --focus-bg: #fcd23f;
 
   /* Typography */
-  /* Erica One for big headings (h1, h2, brand), Prompt for body and UI,
+  /* Black Ops One for big headings (h1, h2, brand), Prompt for body and UI,
      Source Code Pro for code. All self-hosted (OFL, see fonts/OFL.txt). */
-  --font-display: "Erica One", "Arial Black", Impact, system-ui, sans-serif;
+  --font-display: "Black Ops One", "Arial Black", Impact, system-ui, sans-serif;
   --font-heading: "Prompt", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: "Prompt", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;

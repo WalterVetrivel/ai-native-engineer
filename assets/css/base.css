@@ -33,7 +33,7 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
-/* Big headings use the Erica One display face. It ships one weight only,
+/* Big headings use the Black Ops One display face. It ships one weight only,
    so keep font-weight at 400 to avoid faux bold. */
 h1, h2 {
   font-family: var(--font-display);
